@@ -23,3 +23,6 @@
 - LangGraph: https://langchain-ai.github.io/langgraph/concepts/persistence/ — thread_id 与 checkpoint。
 - OpenMontage: https://github.com/OpenMontageInc/OpenMontage/blob/main/skills/meta/checkpoint-protocol.md — 原版阶段恢复与审批。
 仅借鉴机制，不部署额外 Agent 框架；OpenMontage 使用原版 checkpoint。
+
+## 创意交接恢复
+每次恢复指定视频同时读取私有 Notion 任务正文的最新已确认创意简报和版本，核对源 ID 与 GitHub checkpoint。缺少确认时仅允许素材分析及讨论，不正式渲染；已确认后 Dot 自主优化技术实现，主题实质变更需重新确认。用户无需维护文档。

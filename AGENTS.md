@@ -6,3 +6,6 @@ For every new session, read SYNC.md and records/INDEX.json. Route only project_i
 
 
 MVP: use the private Notion video task table from the private sync hub; user only supplies source link and optional note. Process serially, map Notion ID to internal task ID, update actual status and accessible final artifact link. Use new Actions finalization first; Dot fallback if any stage fails. Do not claim full upstream OpenMontage pipeline or editable independent captions from the basic ShowcaseCard/draft tools. No additional framework.
+
+
+Latest creative gate: user and ChatGPT agree on the per-video creative brief; read its approved revision in the private Notion task row before production. Dot may optimize implementation based on actual footage but must not change the approved creative direction. Source inspection may precede approval. See WORKFLOW.md and records/creative-brief.example.md. Do not assume automatic Dot invocation.
