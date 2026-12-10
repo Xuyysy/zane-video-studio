@@ -8,7 +8,7 @@
   "public_outputs": true,
   "workflow_sha": "e86819b4563fc4df2315e7585caad3085bea955a",
   "run_id": 48465942224,
-  "next_action": "Verify render run at render.request_sha (do not resubmit), download output, inspect video, captions, audio and hashes, and deliver for review. If re-download hash changes, compare original-byte provenance; do not bypass hash check.",
+  "next_action": "Locate revision 2 run by render.request_sha; do not resubmit. Verify SHA-256, decode, review caption layout at 1, 8, 16 and 25 s. Deliver V2 MP4, cover and bilingual SRT in ChatGPT; do not release V1. Set Notion to 待审核. Native Jianying relink required.",
   "prepare": {
     "run_id": 48465942224,
     "artifact_id": 16363765842,
@@ -17,11 +17,23 @@
     "asr_cues": 30
   },
   "render": {
+    "request_sha": "4545152ec471c89ba259f46f3ca13572491e29f9",
+    "clip_seconds": [
+      15.42,
+      43.5
+    ],
+    "revision": 2,
+    "burn_in": "Chinese only; provide timed bilingual SRT separately"
+  },
+  "render_preview": {
     "request_sha": "b2ae25b33b6e9609f06e540d08b1cd18e3d2baac",
     "clip_seconds": [
       15.42,
       43.5
     ],
-    "run_id": 48466286552
+    "run_id": 48466286552,
+    "artifact_id": 16363084281,
+    "final_sha256": "e128c365449821b6041f2237f64a7ac5afd3c0229faf44bca710af8a96b1e819",
+    "qa": "Decoded both tracks and verified 28.069 s and 1080×1920. Hold delivery: AutoClip default wrapping serializes Chinese and English and sometimes leaves English-only segments."
   }
 }
