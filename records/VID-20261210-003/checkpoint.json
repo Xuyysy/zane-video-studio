@@ -1,0 +1,33 @@
+{
+  "project_id": "zane-video-studio",
+  "task_id": "VID-20261210-003",
+  "status": "waiting_approval",
+  "stage": "review",
+  "source": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+  "source_policy": "Official page footnote restricts republication of Mazda assets. The clip uses only independently drawn explanatory schematics and a synthesized soundtrack; no source image, recording, footage or underlying Mazda data was copied. It is not a reproduction of CFD.",
+  "editorial": {
+    "hook": "A lower local pressure deficit did not lower whole-vehicle drag.",
+    "boundaries": "12.8% is the local pressure deficit reduction, not the drag increase/decrease on the whole vehicle. 9.3% is the estimated drag reduction for a different combined design in simulation. No road test or production claim."
+  },
+  "render": {
+    "execution": "Dot cloud",
+    "tools": [
+      "Python",
+      "NumPy",
+      "Pillow",
+      "FFmpeg"
+    ],
+    "duration": 20,
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "video_codec": "H.264",
+    "audio_codec": "stereo AAC",
+    "integrated_loudness_lufs": -18.75,
+    "true_peak_dbtp": -4.71,
+    "video_sha256": "06ab80a952dc5a90b7a6b6f9b19e210823e2aba0e63c7d1135cbe08e45fccb19",
+    "asset_zip_sha256": "6a0b06588340abf0fd122fa7ffe26b4362dfb2c8ff95d7e3672d75cb9969d157",
+    "quality_check": "Full audio/video decode succeeded and reviewed output frames across all five visual beats. Original instrumental accents, no speech or subtitles needed; text is burned in."
+  },
+  "next_action": "Await user review; no automatic platform publication."
+}
