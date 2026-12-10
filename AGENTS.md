@@ -6,3 +6,6 @@
 
 
 Daily topic radar: Dot runs its own recurring daily discovery task per WORKFLOW.md; prioritize newest 24h overseas video/podcast clips, verify sources and rank concise recommendations. Candidate discovery is not authorization to produce or publish. Do not claim a schedule is enabled without actual confirmation.
+
+
+HD quality gate: daily recommendations normally require verified native Full HD (1080p) or higher source availability. Deliver at least 1920x1080 landscape or 1080x1920 portrait, verify actual source and output stream dimensions and visual quality. Do not misrepresent upscaled low-resolution footage as native HD; disclose limitations and obtain approval for exceptions. See WORKFLOW.md. Existing finished tasks are not automatically rerendered.
