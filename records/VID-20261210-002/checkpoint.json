@@ -47,10 +47,11 @@
     "resolution": "720x1280",
     "cfr_fps": 30,
     "duration_sec_approx": 16.6,
-    "sha256": "b769c193ae874fbb4d248d3ec16afe7cda6cf2ff4533478d34e48a057d06da60",
-    "qa": "Bitstream SHA-256 of original final video track unchanged after replacing audio. Both full-quality MP4 and Notion review MP4 fully decoded with no errors.",
-    "revision": "source-audio",
-    "audio": "Original developer's audio at the existing cuts; no added music. AAC stereo 48 kHz; -15.54 LUFS, -1.69 dBTP."
+    "sha256": "9b1b30cd7dfd693a7bd467d31e1c4e8a3fd926346f5acac6d6f56d8b5a33f5a1",
+    "qa": "Seven synchronized Simplified Chinese captions burned in and delivered as SRT; AAC packet data unchanged from source-audio revision. Both editions fully decoded; five caption frames inspected.",
+    "revision": "source-audio-zh-captions",
+    "audio": "Original developer's audio at the existing cuts; no added music. AAC stereo 48 kHz; -15.54 LUFS, -1.69 dBTP.",
+    "subtitle_sha256": "cc98147660b1f1b3442f0313b5fab16b06325f0e1d55ccd479b2848abff36d00"
   },
   "render_preview": {
     "execution": "Dot cloud",
@@ -78,5 +79,34 @@
     "duration_sec_approx": 16.6,
     "sha256": "af42cbb9147be0351c24bebbb81e719c6aab6bf56f28be37b388ecd82a9e419c",
     "qa": "Two cut variants compared, selected hybrid C. Original composition retained, sampled dense source and final sequences; H.264/AAC fully decoded cleanly; -22.78 LUFS and -3.45 dBTP. Original synthesized score; no speech captions or third-party inserts. Timeline and ASS separate; no native Jianying project claimed."
+  },
+  "render_audio_only": {
+    "execution": "Dot cloud",
+    "tools": [
+      "yt-dlp pinned 518fb6b14aceebb8c674a93946150ae71ff01b06",
+      "FFmpeg 7.1.6",
+      "Python with NumPy and Pillow"
+    ],
+    "span_seconds": [
+      [
+        18.27,
+        20.5
+      ],
+      [
+        34.93,
+        41.33
+      ],
+      [
+        113.2,
+        121.2
+      ]
+    ],
+    "resolution": "720x1280",
+    "cfr_fps": 30,
+    "duration_sec_approx": 16.6,
+    "sha256": "b769c193ae874fbb4d248d3ec16afe7cda6cf2ff4533478d34e48a057d06da60",
+    "qa": "Bitstream SHA-256 of original final video track unchanged after replacing audio. Both full-quality MP4 and Notion review MP4 fully decoded with no errors.",
+    "revision": "source-audio",
+    "audio": "Original developer's audio at the existing cuts; no added music. AAC stereo 48 kHz; -15.54 LUFS, -1.69 dBTP."
   }
 }
