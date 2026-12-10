@@ -18,3 +18,6 @@ Latest retention and deliverable rule: use engaging truthful hooks, selective re
 
 
 Continuous craft learning: on existing daily discovery and before editing, proactively watch and analyze verified high-performing domestic and international edits in this project's niche (AI/tech/business/entrepreneur interviews, podcast clips, human-narrated explainers, product demos and Bilibili long-form). Study actual hooks, narrative rhythm, narrator/original-audio interplay, audiovisual craft and payoff, adapt methods in real productions and persist observations plus genuine retention feedback privately. No fabricated metrics or unauthorized copying; no new scheduled task required. See WORKFLOW.md.
+
+
+Pre-edited short source rule: X links often already contain curated highlights; inspect the actual source regardless of platform. Default one best vertical edit for a coherent pre-edited short, preserve its core footage, original context and payoff, avoid unnecessary splitting or arbitrary shortening. Improve with selective authorized human narration, truthful hooks, aesthetic polish and pacing only where helpful; no forced long-form counterpart. Raw long interviews still use thematic slicing and separate suitable Bilibili long-form. See WORKFLOW.md.
