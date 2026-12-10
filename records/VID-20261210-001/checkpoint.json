@@ -1,14 +1,14 @@
 {
   "project_id": "zane-video-studio",
   "task_id": "VID-20261210-001",
-  "status": "in_progress",
-  "stage": "render",
+  "status": "waiting_approval",
+  "stage": "review",
   "source": "https://x.com/upon258/status/2130561559307190759",
   "authorized": true,
   "public_outputs": true,
   "workflow_sha": "e86819b4563fc4df2315e7585caad3085bea955a",
   "run_id": 48465942224,
-  "next_action": "Locate revision 2 run by render.request_sha; do not resubmit. Verify SHA-256, decode, review caption layout at 1, 8, 16 and 25 s. Deliver V2 MP4, cover and bilingual SRT in ChatGPT; do not release V1. Set Notion to 待审核. Native Jianying relink required.",
+  "next_action": "User review only; do not publish automatically.",
   "prepare": {
     "run_id": 48465942224,
     "artifact_id": 16363765842,
@@ -24,7 +24,15 @@
     ],
     "revision": 2,
     "burn_in": "Chinese only; provide timed bilingual SRT separately",
-    "run_id": 48466783012
+    "run_id": 48466783012,
+    "artifact_id": 16363139708,
+    "artifact_sha256": "sha256:0861d2015495bb63b9d3a50c309f59330b3e9bbcca0c93c004ec2d7b83f2c529",
+    "artifact_expires_at": "2026-12-24T03:48:04Z",
+    "artifact_url": "https://github.com/Xuyysy/zane-video-studio/actions/runs/48466783012/artifacts/16363139708",
+    "final_sha256": "b718f5fedd3af59307d2a7f4fdce4dba166a7b8719d609b0aecf86a5fbaa3287",
+    "validated_duration_sec": 28.069,
+    "validated_resolution": "1080x1920",
+    "quality_check": "ZIP and final video SHA-256 verified. Complete H.264 and AAC decode and four visual snapshots checked; Chinese captions visible without English-only interruptions at sampled times. Verified zero AutoClip model calls, HotClip stitch and draft, OpenMontage ShowcaseCard, and FFmpeg packaging. Native draft import not tested; relink media."
   },
   "render_preview": {
     "request_sha": "b2ae25b33b6e9609f06e540d08b1cd18e3d2baac",
