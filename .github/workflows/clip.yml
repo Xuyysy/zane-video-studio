@@ -1,4 +1,4 @@
-name: Cloud video clipping (no LLM API)
+name: AutoClip original zero-key cloud pipeline
 on:
   workflow_dispatch:
   push:
@@ -25,7 +25,7 @@ jobs:
           from pathlib import Path
           from urllib.parse import urlsplit
           req=json.loads(Path('requests/current.json').read_text())
-          assert req['authorized'] is True and req['public_outputs'] is True, 'Explicit public processing and output permission required'
+          assert req['authorized'] is True and req['public_outputs'] is True
           url=req['source']
           p=urlsplit(url)
           assert p.scheme=='https' and p.hostname in {'youtube.com','www.youtube.com','m.youtube.com','youtu.be','x.com','www.x.com','twitter.com','www.twitter.com'} and not p.username and not p.password and not any(c.isspace() for c in url)
@@ -39,27 +39,60 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-      - name: Install original media tools
+      - name: Install original upstream tools
         run: |
-          git submodule update --init upstream/yt-dlp
-          python -m pip install './upstream/yt-dlp[default]'
+          git submodule update --init upstream/yt-dlp upstream/autoclip
+          python -m pip install ./upstream/autoclip
+          python -m venv "$RUNNER_TEMP/downloader"
+          "$RUNNER_TEMP/downloader/bin/pip" install './upstream/yt-dlp[default]'
           sudo apt-get update
           sudo apt-get install -y ffmpeg fonts-noto-cjk
           if [ "$STAGE" = prepare ]; then
             git submodule update --init upstream/faster-whisper
             python -m pip install ./upstream/faster-whisper
           fi
-      - name: Download authorized public source
+      - name: Download authorized source
         run: |
-          mkdir -p "$RUNNER_TEMP/media"
-          yt-dlp --no-playlist --restrict-filenames -f 'bv*[height<=1080]+ba/b[height<=1080]' --merge-output-format mp4 --remux-video mp4 -o "$RUNNER_TEMP/media/source.%(ext)s" -- "$SOURCE_URL"
+          mkdir -p "$RUNNER_TEMP/media" "$RUNNER_TEMP/outputs"
+          "$RUNNER_TEMP/downloader/bin/yt-dlp" --no-playlist --restrict-filenames -f 'bv*[height<=1080]+ba/b[height<=1080]' --merge-output-format mp4 --remux-video mp4 -o "$RUNNER_TEMP/media/source.%(ext)s" -- "$SOURCE_URL"
           test -s "$RUNNER_TEMP/media/source.mp4"
-      - name: Run original media engines
+      - name: Original AutoClip ingest and transcript
+        if: env.STAGE == 'prepare'
         run: |
-          python scripts/cloud_media.py "$STAGE" "$RUNNER_TEMP/media/source.mp4" requests/current.json "$RUNNER_TEMP/outputs"
+          autoclip --data-dir "$RUNNER_TEMP/autoclip" ingest "$RUNNER_TEMP/media/source.mp4" --keyframes > "$RUNNER_TEMP/prepare.json"
+          jq -e '.ok and .llm_calls == 0 and .cue_count > 0' "$RUNNER_TEMP/prepare.json" >/dev/null
+          cp "$(jq -r .srt_path "$RUNNER_TEMP/prepare.json")" "$RUNNER_TEMP/outputs/source.srt"
+          jq --arg hash "$(sha256sum "$RUNNER_TEMP/media/source.mp4" | cut -d' ' -f1)" --arg source "$SOURCE_URL" '{source:$source,source_sha256:$hash,duration_sec,cue_count,transcription_engine,llm_calls}' "$RUNNER_TEMP/prepare.json" > "$RUNNER_TEMP/outputs/source.json"
+          mkdir -p "$RUNNER_TEMP/outputs/keyframes"
+          jq -r '.keyframes[]' "$RUNNER_TEMP/prepare.json" | while IFS= read -r frame; do cp "$frame" "$RUNNER_TEMP/outputs/keyframes/"; done
+      - name: Pass approved bilingual subtitles and original plan to AutoClip
+        if: env.STAGE == 'render'
+        run: |
+          python - <<'PY'
+          import os,json,hashlib
+          from pathlib import Path
+          req=json.loads(Path('requests/current.json').read_text())
+          root=Path(os.environ['RUNNER_TEMP'])
+          with (root/'media/source.mp4').open('rb') as f:
+              assert hashlib.file_digest(f,'sha256').hexdigest()==req['source_sha256'], 'Source changed; prepare again'
+          srt=req['bilingual_srt']
+          assert isinstance(srt,str) and 0<len(srt.encode())<=4*1024*1024
+          (root/'bilingual.srt').write_text(srt,encoding='utf-8')
+          plan=req['plan']
+          assert 1<=len(plan['clips'])<=3
+          assert set(plan.get('platforms',['douyin']))<= {'douyin','xiaohongshu','bilibili'}
+          (root/'plan.json').write_text(json.dumps(plan,ensure_ascii=False),encoding='utf-8')
+          PY
+          autoclip --data-dir "$RUNNER_TEMP/autoclip" ingest "$RUNNER_TEMP/media/source.mp4" --srt "$RUNNER_TEMP/bilingual.srt" > "$RUNNER_TEMP/prepare.json"
+          jq -e '.ok and .llm_calls == 0 and .cue_count > 0' "$RUNNER_TEMP/prepare.json" >/dev/null
+          autoclip --data-dir "$RUNNER_TEMP/autoclip" render "$(jq -r .project_id "$RUNNER_TEMP/prepare.json")" --plan "$RUNNER_TEMP/plan.json" > "$RUNNER_TEMP/render.json"
+          jq -e '.ok and .llm_calls == 0 and .clip_count > 0' "$RUNNER_TEMP/render.json" >/dev/null
+          jq -r '.outputs[] | .video_path,.cover_path,.kit_path | select(type=="string" and length>0)' "$RUNNER_TEMP/render.json" | while IFS= read -r file; do test -s "$file"; cp "$file" "$RUNNER_TEMP/outputs/"; done
+          cp "$RUNNER_TEMP/bilingual.srt" "$RUNNER_TEMP/outputs/source-bilingual.srt"
+          cp "$RUNNER_TEMP/render.json" "$RUNNER_TEMP/outputs/render.json"
       - uses: actions/upload-artifact@v4
         with:
-          name: cloud-${{ env.STAGE }}
+          name: autoclip-${{ env.STAGE }}
           path: ${{ runner.temp }}/outputs/
           if-no-files-found: error
           retention-days: 3

@@ -45,11 +45,31 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: |
+      - name: Original AutoClip zero-key render with synthetic media
+        run: |
           git submodule update --init upstream/autoclip
           python -m pip install ./upstream/autoclip
-          autoclip --version
-          autoclip produce --help
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-cjk
+          mkdir -p smoke
+          ffmpeg -hide_banner -loglevel error -f lavfi -i testsrc2=size=640x360:rate=25 -f lavfi -i sine=frequency=440 -t 8 -c:v libx264 -c:a aac -pix_fmt yuv420p smoke/source.mp4
+          printf '1\n00:00:00,500 --> 00:00:04,500\n云端测试\nCloud test\n' > smoke/source.srt
+          printf '%s\n' '{"clips":[{"title":"云端测试","start":0,"end":6,"hook":"Cloud test","cover_title":"云端测试","caption":"Synthetic test only","tags":["test"]}],"platforms":["douyin"]}' > smoke/plan.json
+          autoclip --data-dir "$RUNNER_TEMP/autoclip" ingest smoke/source.mp4 --srt smoke/source.srt > smoke/ingest.json
+          jq -e '.ok and .llm_calls == 0 and .cue_count > 0' smoke/ingest.json
+          autoclip --data-dir "$RUNNER_TEMP/autoclip" render "$(jq -r .project_id smoke/ingest.json)" --plan smoke/plan.json > smoke/render.json
+          jq -e '.ok and .llm_calls == 0 and .clip_count > 0' smoke/render.json
+          mkdir -p smoke/outputs
+          jq -r '.outputs[] | .video_path,.cover_path,.kit_path | select(type=="string" and length>0)' smoke/render.json | while IFS= read -r file; do test -s "$file"; cp "$file" smoke/outputs/; done
+          test -s "$(find smoke/outputs -name '*.mp4' -print -quit)"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: autoclip-zero-key-smoke
+          path: |
+            smoke/outputs/
+            smoke/ingest.json
+            smoke/render.json
+          retention-days: 3
   hotclip:
     runs-on: ubuntu-latest
     timeout-minutes: 25
@@ -65,4 +85,11 @@ jobs:
           npm install -g pnpm@10
           cd upstream/hotclip
           pnpm install --frozen-lockfile
-          pnpm cli --help
+          set +e
+          pnpm cli --help > "$RUNNER_TEMP/hotclip-help.txt" 2>&1
+          code=$?
+          set -e
+          cat "$RUNNER_TEMP/hotclip-help.txt"
+          test "$code" -le 1
+          grep -q 'pnpm cli transcribe' "$RUNNER_TEMP/hotclip-help.txt"
+          grep -q 'pnpm cli clip' "$RUNNER_TEMP/hotclip-help.txt"

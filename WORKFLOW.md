@@ -1,19 +1,17 @@
-# 纯云端、无额外模型 API 的海外视频剪辑
+# Dot 主导的纯云端 AI 视频剪辑
 
-## 入口与职责
+目标：最新商业、科技、AI、访谈、播客的授权素材 → 国内平台中文短视频。仅使用原版高星项目能力，无额外模型 API，无本机安装。Dot 为主 Agent，Codex Cloud 为可选备援，GitHub Actions 为主要执行环境。
 
-Dot 云端发现热点和协调任务；ChatGPT/Codex Cloud 使用订阅内推理完成内容理解、选片、翻译、标题和审核；GitHub Actions 在标准云端 runner 执行原版 yt-dlp、Faster-Whisper、FFmpeg。保留所有原版子模块，但不强制每次使用全部。原版 AutoClip/HotClip/VideoLingo 等需要 LLM API 的模式不作为默认流程。不要用 ChatGPT 会话 Cookie 或订阅身份冒充 API。
+## 生产步骤
+1. Dot 搜索 YouTube/X 最新内容，核对发布时间、原作者、事件与使用许可。仅允许公开任务、字幕、关键帧及成品的素材进入本公开仓库。
+2. 读取 SKILLS.md 和 AutoClip 原版 skills/autoclip/SKILL.md 的零 API Key 配方。写入 requests/current.json（stage=prepare，参考 example.json），推送 main 触发 Actions，或网页手动运行。原版 yt-dlp 下载；原版 AutoClip ingest（使用本地 ASR）转写、抽帧。取得 source.json、source.srt、关键帧。若下载被拒绝，不绕过平台限制。
+3. Dot 阅读真实完整字幕及关键帧，完成高光筛选、中文翻译、专业术语核查及发布文案。生成源视频时间轴上的双语 SRT 和 AutoClip 原版 ExternalRenderPlan（clips/start/end/title/hook/cover_title/caption/tags、platforms、template 可选）。严禁捏造时间戳；保留原声，默认不配音。先检查选片上下文与许可。
+4. 写入 requests/current.json（stage=render，参考 render.example.json），保留源 SHA-256；Actions 重新下载、验证 SHA-256，调用原版 autoclip ingest --srt 和 autoclip render --plan。AutoClip 原版生成竖屏成片、封面、发布包。字幕用宿主翻译的源 SRT，而非内部 LLM 翻译；实际字幕布局须审片确认。
+5. 获取 Actions artifacts，检查真实成片、音画同步、双语字幕、构图、封面、事实、版权、发布包完整性。若部分产物缺失或未能检查，明确报告。人工确认后发布，不自动发布。
+6. 记录实际 run ID、结果、可公开产物和下一步，不公开秘密或原始长视频。
 
-## 两阶段执行
+## 工具优先级
+AutoClip 原版零 Key ingest/render 为默认。OpenMontage 原版零 Key pipeline 用于复杂包装；HotClip 原版无 LLM 工具用于辅助构图、拼接、质检、剪映草稿（运行前验证）。其他原版项目按需使用。禁止默认启用需模型 API 的功能。Codex Cloud 仅在 Dot 无法完成任务时启用。无需本地安装、无需配置 Codex 才能启动 Actions。
 
-1. 研究 YouTube/X 原始内容，核对发布时间、事件日期、作者与素材使用许可。明确允许公开任务、字幕与剪辑结果。未授权不下载或再发布。
-2. 将公开授权 URL 和两个许可字段写入 requests/current.json（参考 requests/example.json），stage=prepare；通过 main 推送或手动运行 Actions 触发。原版 yt-dlp 下载，Faster-Whisper CPU 转写。仅上传 transcript.json（含源媒体 SHA-256、时长及逐段时间轴），不上传原视频。若下载被拒绝，不绕过限制。
-3. 读取真实 transcript.json。ChatGPT/Codex Cloud 选 1–3 个有完整上下文的片段，逐句翻译；render 计划使用原始秒级起止时间，字幕用相对于原视频的时间，保留原声。必要时进一步审查画面，无法查看则明确说明。把 render 计划写入 requests/current.json（参考 requests/render.example.json）；避免相同内容重复提交，可手动 Run workflow。
-4. Actions 重新下载同一源，核对媒体 SHA-256；调用 FFmpeg 按计划裁切并烧录双语字幕，默认保留完整画面置于 9:16 画布（不声称具有人物跟踪）。输出 MP4、独立 SRT、FFprobe 结果。若媒体变动，拒绝渲染，重新准备转录。
-5. 读取真实 Actions 运行状态与 artifacts，审片、检查翻译准确性、音画同步、画面和来源标注；生成标题、封面文案、发布简介。默认不自动发布。只有验证产物后才标完成。
-
-## 云端限制
-
-需要先在 Codex 网页端创建并发布连接本仓库的 Cloud environment；Dot 可向该环境派发任务（取决于账号权限）。Actions 不会自动访问 ChatGPT 对话，也没有订阅模型 API。人工或 Agent 需要在两阶段之间实际交接转录文件和剪辑计划。公开仓库的日志、文件和 artifacts 可见，不能处理保密内容。云端下载、CPU、时限、磁盘及额度均可能限制任务。未经实际测试的模块不标记可用。
-
-原版 Skills 参考 SKILLS.md。现有两阶段工作流只有薄调用层，不是自研剪辑模型或新编辑器。
+## 边界
+Dot 需要连接 GitHub 才能访问/写入仓库，尚未在实际 Dot 环境验证。Actions 无法自动调用 Dot 或 ChatGPT；两阶段由 Agent 交接。公开日志和附件可见，模型下载、网络、CPU、时限及额度可能限制任务。未验证的功能不标记完成。

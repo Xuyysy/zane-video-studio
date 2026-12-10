@@ -4,18 +4,23 @@
   "authorized": false,
   "public_outputs": false,
   "source_sha256": "",
-  "clips": [
-    {
-      "start": 12,
-      "end": 42,
-      "subtitles": [
-        {
-          "start": 12,
-          "end": 15,
-          "en": "Example only",
-          "zh": "仅示例"
-        }
-      ]
-    }
-  ]
+  "bilingual_srt": "1\n00:00:12,000 --> 00:00:15,000\n仅示例\nExample only\n",
+  "plan": {
+    "clips": [
+      {
+        "start": 12,
+        "end": 42,
+        "title": "示例标题",
+        "hook": "示例",
+        "cover_title": "示例封面",
+        "caption": "仅用于展示格式",
+        "tags": [
+          "AI"
+        ]
+      }
+    ],
+    "platforms": [
+      "douyin"
+    ]
+  }
 }
