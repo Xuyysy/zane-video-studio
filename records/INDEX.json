@@ -4,8 +4,8 @@
   "tasks": [],
   "setup": {
     "status": "in_progress",
-    "last_verified_run": "https://github.com/Xuyysy/zane-video-studio/actions/runs/48458574521",
-    "pending_test_run": "https://github.com/Xuyysy/zane-video-studio/actions/runs/48459145721",
-    "next_action": "Check new smoke tests, then verify Dot handoff and six-tool real workflow."
+    "last_verified_run": "https://github.com/Xuyysy/zane-video-studio/actions/runs/48459145721",
+    "independent_checks": "All six independent tool checks passed; HotClip CLI only, OpenMontage demo.",
+    "next_action": "Verify integrated AutoClip-HotClip-OpenMontage-FFmpeg smoke and actual Dot/Notion handoff; then first authorized source."
   }
 }

@@ -2,7 +2,7 @@ name: Original tools smoke test
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/smoke.yml', '.gitmodules']
+    paths: ['.github/workflows/smoke.yml', '.gitmodules', 'scripts/postprocess.sh']
   workflow_dispatch:
 permissions:
   contents: read
@@ -37,7 +37,7 @@ jobs:
           retention-days: 3
   autoclip:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with:
@@ -45,6 +45,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
       - name: Original AutoClip zero-key render with synthetic media
         run: |
           git submodule update --init upstream/autoclip
@@ -62,14 +65,18 @@ jobs:
           mkdir -p smoke/outputs
           jq -r '.outputs[] | .video_path,.cover_path,.kit_path | select(type=="string" and length>0)' smoke/render.json | while IFS= read -r file; do test -s "$file"; cp "$file" smoke/outputs/; done
           test -s "$(find smoke/outputs -name '*.mp4' -print -quit)"
+      - name: Same media HotClip OpenMontage and FFmpeg finalization
+        run: bash scripts/postprocess.sh smoke/render.json smoke/final
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: autoclip-zero-key-smoke
           path: |
             smoke/outputs/
             smoke/ingest.json
             smoke/render.json
-          retention-days: 3
+            smoke/final/
+          retention-days: 14
   hotclip:
     runs-on: ubuntu-latest
     timeout-minutes: 25

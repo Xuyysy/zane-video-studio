@@ -29,3 +29,8 @@ GitHub Actions 无法自己调用 Dot；Dot 需要连接 GitHub，实际读取�
 
 ## 跨聊天与多项目同步
 先执行 [SYNC.md](SYNC.md)，从 [records/INDEX.json](records/INDEX.json) 定位任务；每个真实阶段结束立即持久化，不依赖聊天历史。保持其他项目独立。
+
+## 基础版实际执行（2026-12-10）
+优先完成可运行最小闭环，不新增框架或高级功能。现有 render Action 在 AutoClip 后调用 scripts/postprocess.sh：HotClip 原版 stitch_segments（响度规范化）→ OpenMontage 原版 ShowcaseCard（标题包装）→ FFmpeg 最终封装及 ffprobe → HotClip 原版 export_jianying。成品在 final/，AutoClip 初始发布包仅为中间产物。若该 Action 失败，由 Dot 接续实际原版工具；不能标完成。OpenMontage 完整多阶段高级 pipeline 与可编辑独立字幕留待后续优化，基础版仅调用其实际包装工具。剪映草稿引用云端绝对路径，下载后需要重新关联 final.mp4；当前未验证剪映客户端实际导入。Actions 成品保留 14 天，长期保存仍待用户允许的存储位置。先按单任务串行运行，不改 requests/current.json 单槽架构，遇到正在运行的任务不覆盖。
+
+用户入口为私有 Notion 视频任务总表：仅链接/可选备注由用户填；Agent 查询待处理行，去重、确认授权、分配内部任务 ID、映射 Notion 自动编号、更新状态与成品链接。Notion 页面 ID 不写入公开 GitHub，私有同步页保留实际定位信息。没有自动监听时由 Dot/ChatGPT 主动读取；只有实际交付才标已交付，用户确认发布才标已发布。

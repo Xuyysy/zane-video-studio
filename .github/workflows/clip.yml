@@ -111,9 +111,13 @@ jobs:
           jq -r '.outputs[] | .video_path,.cover_path,.kit_path | select(type=="string" and length>0)' "$RUNNER_TEMP/render.json" | while IFS= read -r file; do test -s "$file"; cp "$file" "$RUNNER_TEMP/outputs/"; done
           cp "$RUNNER_TEMP/bilingual.srt" "$RUNNER_TEMP/outputs/source-bilingual.srt"
           cp "$RUNNER_TEMP/render.json" "$RUNNER_TEMP/outputs/render.json"
+      - name: Original HotClip and OpenMontage finalization
+        if: env.STAGE == 'render'
+        run: bash scripts/postprocess.sh "$RUNNER_TEMP/render.json" "$RUNNER_TEMP/outputs/final"
       - uses: actions/upload-artifact@v4
+        if: always() && (env.STAGE == 'prepare' || env.STAGE == 'render')
         with:
           name: autoclip-${{ env.STAGE }}
           path: ${{ runner.temp }}/outputs/
           if-no-files-found: error
-          retention-days: 3
+          retention-days: 14
