@@ -165,7 +165,7 @@
       "If actual human voice is unavailable disclose the blocker and retain original audio or provide narration script; do not claim narration completed.",
       "Verify actual media and quality before handoff; save new delivery in existing task page alongside clearly labeled prior version; never publish."
     ],
-    "next_action": "Review the 29.15-second reference-led original-audio edit. Prior versions are retained as comparisons; do not publish automatically.",
+    "next_action": "Review the 21.6-second HotClip variant using a verified 21-second 9:16 short as the reference. Prior versions remain.",
     "verified_delivery": {
       "date": "2026-12-10",
       "seconds": 35.468767,
@@ -244,6 +244,39 @@
         "render": "Pinned HotClip af2fbabd0cc92c164df3ce908a9b49f4638765ee cutClip and concatClips under Node; system FFmpeg backend. Whisper.cpp for checking speech boundaries.",
         "reference": "Bilibili BV1uGW4zYEFi, sampled 5.45, 10.18, 15.95 seconds of the public preview; clean closeups and fixed white dialogue captions. No reference assets reused.",
         "notes": "Original interview audio and original on-camera footage only, no synthetic narration, intro animation, editorial overlays or end card. Full decode, ASR and portrait UI simulation performed. Previous files retained; not published."
+      },
+      {
+        "revision": "short-02-verified-vertical-reference",
+        "status": "waiting_approval",
+        "seconds": 21.5755,
+        "width": 1080,
+        "height": 1920,
+        "bytes": 19872931,
+        "sha256": "84f29f048be0c062d4969b744c6e963302cbd03c4df435e52bfb7723ec442457",
+        "refs": [
+          {
+            "url": "https://www.bilibili.com/video/BV1U4421c7aV/",
+            "seconds": 20.766,
+            "observed_video_dims": [
+              360,
+              640
+            ],
+            "visible_views_approx": 177000,
+            "likes": 1170,
+            "observed": "Decoded playback sampled at 1, 6, 11, 16 seconds and at end; single speaker, opening proposition, compact captions."
+          }
+        ],
+        "segments": [
+          [
+            457.99,
+            467.9
+          ],
+          [
+            861.01,
+            872.59
+          ]
+        ],
+        "render": "HotClip pinned af2fbabd, cutClip and concatClips, FFmpeg, and final English ASR. No copied reference assets; original interview audio, no extra narration or animations. No publication."
       }
     ]
   }
