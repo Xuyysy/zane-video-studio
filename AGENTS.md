@@ -9,3 +9,6 @@ MVP: use the private Notion video task table from the private sync hub; user onl
 
 
 Latest creative gate: user and ChatGPT agree on the per-video creative brief; read its approved revision in the private Notion task row before production. Dot may optimize implementation based on actual footage but must not change the approved creative direction. Source inspection may precede approval. See WORKFLOW.md and records/creative-brief.example.md. Do not assume automatic Dot invocation.
+
+
+Mandatory independent online research: before editing each source, Dot must open the exact post, search related authoritative sources, verify facts and actual footage, and save compact evidence in the private task row. ChatGPT's approved brief fixes creative direction, not a substitute for Dot's own research. See WORKFLOW.md research gate; material factual conflicts require clarification, routine execution optimization is autonomous.
