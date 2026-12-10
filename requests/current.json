@@ -5,7 +5,7 @@
   "authorized": true,
   "public_outputs": true,
   "source_sha256": "5a95a879989594cc37c6562a41c208c719104ba94dd715bb74ea39aad01b2850",
-  "bilingual_srt": "1\n00:00:15,480 --> 00:00:20,000\n它会追踪你的眼睛，模拟全息效果\nIt tracks your eyes and simulates a hologram.\n\n2\n00:00:20,000 --> 00:00:24,920\n再变形 3D 网格，模拟视差\nIt distorts a mesh to simulate parallax.\n\n3\n00:00:24,920 --> 00:00:34,410\n比如这个 R2-D2，看起来就像浮在你面前\nHere, R2-D2 looks like it's floating in front of you.\n\n4\n00:00:34,410 --> 00:00:38,610\n但角色一越过屏幕边缘，错觉就消失了\nThe illusion breaks when the character goes off the edge.\n\n5\n00:00:38,610 --> 00:00:43,410\n只要还在画面里，效果就很逼真\nWithin the frame, it looks pretty convincing.\n",
+  "bilingual_srt": "1\n00:00:15,480 --> 00:00:20,000\n它会追踪你的眼睛，模拟全息效果\n\n2\n00:00:20,000 --> 00:00:24,920\n再变形 3D 网格，模拟视差\n\n3\n00:00:24,920 --> 00:00:34,410\n比如这个 R2-D2，看起来就像浮在你面前\n\n4\n00:00:34,410 --> 00:00:38,610\n但角色一越过屏幕边缘，错觉就消失了\n\n5\n00:00:38,610 --> 00:00:43,410\n只要还在画面里，效果就很逼真\n",
   "plan": {
     "clips": [
       {
@@ -26,5 +26,7 @@
     "platforms": [
       "douyin"
     ]
-  }
+  },
+  "subtitle_burn_in": "zh-CN",
+  "render_revision": 2
 }
