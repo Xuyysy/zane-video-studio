@@ -25,7 +25,7 @@
       "task_id": "VID-20261210-004",
       "status": "waiting_approval",
       "checkpoint": "records/VID-20261210-004/checkpoint.json",
-      "next_action": "Review the verified 40.2-second version with an explicitly disclosed synthesized Mandarin cold open against the unchanged original-audio cuts. See checkpoint.pending_revision. No automatic publication."
+      "next_action": "Review the verified 29-second reference-led original-audio portrait edit; prior revisions remain as comparisons."
     }
   ],
   "setup": {
