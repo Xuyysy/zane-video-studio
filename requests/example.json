@@ -1,6 +1,6 @@
 {
+  "stage": "prepare",
   "source": "",
   "authorized": false,
-  "public_outputs": false,
-  "translate": true
+  "public_outputs": false
 }

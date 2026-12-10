@@ -1,0 +1,21 @@
+{
+  "stage": "render",
+  "source": "",
+  "authorized": false,
+  "public_outputs": false,
+  "source_sha256": "",
+  "clips": [
+    {
+      "start": 12,
+      "end": 42,
+      "subtitles": [
+        {
+          "start": 12,
+          "end": 15,
+          "en": "Example only",
+          "zh": "仅示例"
+        }
+      ]
+    }
+  ]
+}
