@@ -21,5 +21,5 @@
 
 默认流程见 WORKFLOW.md。使用原版 AutoClip 零 Key Skill，不要求购买 API。保留所有原版引用，未实测模块按需验证。
 
-## Mandatory production chain
-See WORKFLOW.md: yt-dlp → Faster-Whisper → AutoClip → HotClip → OpenMontage → FFmpeg. All six must execute on the same task. HotClip and OpenMontage may run on Dot cloud, not optional skips. Use original upstream skill and exact tool schemas; no API-dependent paths. Record actual execution evidence.
+## 自主选用工具库（最新规则）
+所有列出的项目及原版 Skills 都是可选能力，不强制串联。Dot 自主研究、下载、安装和组合可信的免费/开源工具或现有云端能力；必要时自主编写轻量代码。选择最适合素材的技术路径，保留原版来源、版本与真实执行证据。稳定有效的新工具可补充本索引。无需调用未选用的项目。

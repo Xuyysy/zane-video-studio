@@ -5,71 +5,13 @@
   "source_sha256": "",
   "steps": [
     {
-      "project": "yt-dlp",
+      "project": "",
       "status": "pending",
       "environment": null,
       "upstream_commit": null,
+      "version": null,
       "command_or_tool": null,
-      "run_url": null,
-      "input_artifact": null,
-      "output_artifacts": [],
-      "validation": null,
-      "blocker": null
-    },
-    {
-      "project": "faster-whisper",
-      "status": "pending",
-      "environment": null,
-      "upstream_commit": null,
-      "command_or_tool": null,
-      "run_url": null,
-      "input_artifact": null,
-      "output_artifacts": [],
-      "validation": null,
-      "blocker": null
-    },
-    {
-      "project": "autoclip",
-      "status": "pending",
-      "environment": null,
-      "upstream_commit": null,
-      "command_or_tool": null,
-      "run_url": null,
-      "input_artifact": null,
-      "output_artifacts": [],
-      "validation": null,
-      "blocker": null
-    },
-    {
-      "project": "hotclip",
-      "status": "pending",
-      "environment": null,
-      "upstream_commit": null,
-      "command_or_tool": null,
-      "run_url": null,
-      "input_artifact": null,
-      "output_artifacts": [],
-      "validation": null,
-      "blocker": null
-    },
-    {
-      "project": "OpenMontage",
-      "status": "pending",
-      "environment": null,
-      "upstream_commit": null,
-      "command_or_tool": null,
-      "run_url": null,
-      "input_artifact": null,
-      "output_artifacts": [],
-      "validation": null,
-      "blocker": null
-    },
-    {
-      "project": "FFmpeg",
-      "status": "pending",
-      "environment": null,
-      "upstream_commit": null,
-      "command_or_tool": null,
+      "selection_reason": null,
       "run_url": null,
       "input_artifact": null,
       "output_artifacts": [],
@@ -79,5 +21,7 @@
   ],
   "final_mp4": null,
   "review": null,
-  "next_action": null
+  "next_action": null,
+  "tool_selection": "Add one entry per actually selected tool/stage; no mandatory tool count. Remove example row. Do not claim unselected tools executed.",
+  "research": null
 }

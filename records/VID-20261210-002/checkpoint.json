@@ -8,13 +8,14 @@
   "public_outputs": true,
   "related_task_id": "VID-20261210-001",
   "creative_brief": {
-    "version": 1,
+    "version": "1.2",
     "status": "approved",
     "location": "Private Notion task row (look up using internal task ID or source URL)",
-    "direction": "Visual-first: prioritize the surprising stereoscopic demonstration; preserve subject and spatial motion, avoid forced interview-style edits."
+    "direction": "Visual-first: prioritize the surprising stereoscopic demonstration; preserve subject and spatial motion, avoid forced interview-style edits.",
+    "director_autonomy": "Full creative and tool-selection authority within authorized task; no mandatory six-tool chain. See latest WORKFLOW.md."
   },
   "research": {
     "status": "pending"
   },
-  "next_action": "Dot independently verifies original post, creator, facts and real moving images; optimize approved creative direction, then run six upstream tools. No production run or outputs yet."
+  "next_action": "Dot researches source and real viral references, autonomously directs, selects/installs tools and produces. No production run or outputs recorded yet."
 }

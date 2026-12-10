@@ -1,14 +1,12 @@
 # Zane Video Studio
 
-海外商业、科技、AI 内容的纯云端对话式剪辑仓库。复用固定版本的原版开源项目，不开发独立工作台，不要求本机安装软件或购买额外模型 API。
+纯云端对话式视频创作项目。Dot 是独立导演：自行联网研究真实素材和优秀案例，自主创作、选择、下载、安装及使用可信工具、软件、Skills 或代码，按最终作品质量交付。已有12个固定上游项目与 Actions 保留为可选工具库，不要求六工具机械串联。无需用户本机安装或额外付费模型 API。
 
 - [WORKFLOW.md](WORKFLOW.md)：唯一当前执行规范
-- [SKILLS.md](SKILLS.md)：原版项目及 Skills 索引
-- [AGENTS.md](AGENTS.md)：Codex Cloud 入口
-- [Actions](https://github.com/Xuyysy/zane-video-studio/actions)：实际执行及产物
+- [SKILLS.md](SKILLS.md)：可选原版工具及 Skills
+- [AGENTS.md](AGENTS.md)：导演入口
+- [SYNC.md](SYNC.md)：跨聊天恢复
+- [任务索引](records/INDEX.json) · [真实执行证据模板](records/task-evidence.example.json)
+- [Actions](https://github.com/Xuyysy/zane-video-studio/actions)：可复用云端生产路径
 
-公开仓库仅处理获授权且允许公开任务文件、转录文本与成品的素材；不提交密钥、Cookie、原始视频或私人链接。每次发布前人工审核。
-完整生产必须实际执行 yt-dlp、Faster-Whisper、AutoClip、HotClip、OpenMontage、FFmpeg 六个项目。Actions 无法完成的阶段由 Dot 云端继续；[执行证据模板](records/task-evidence.example.json)。
-
-## 跨聊天恢复
-新聊天先读取 [SYNC.md](SYNC.md) 和 [任务索引](records/INDEX.json)，再按 [WORKFLOW.md](WORKFLOW.md) 执行；项目 ID 固定为 `zane-video-studio`。
+仅授权素材、尊重事实和隐私、人工审核后发布；真实成品和质量检查为准。项目 ID：zane-video-studio。
