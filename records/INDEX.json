@@ -4,8 +4,23 @@
   "tasks": [],
   "setup": {
     "status": "in_progress",
-    "last_verified_run": "https://github.com/Xuyysy/zane-video-studio/actions/runs/48459145721",
-    "independent_checks": "All six independent tool checks passed; HotClip CLI only, OpenMontage demo.",
-    "next_action": "Verify integrated AutoClip-HotClip-OpenMontage-FFmpeg smoke and actual Dot/Notion handoff; then first authorized source."
+    "last_verified_run": "https://github.com/Xuyysy/zane-video-studio/actions/runs/48462375815",
+    "commit": "e6c0a17912873d74d34a2d285ddc04c89bad694c",
+    "independent_checks": "Prior run 48459145721: all five jobs passed (yt-dlp version only; HotClip CLI only; OpenMontage demo). Latest run: four jobs passed, standalone OpenMontage demo pending at check; ShowcaseCard completed successfully in the integrated job.",
+    "integrated_smoke": {
+      "status": "passed",
+      "artifact_id": 16362616393,
+      "artifact_sha256": "67823769360dee3e8cf45aa2a53e6432e30b9ebf15dcb5faee4044a16930bc14",
+      "final_mp4_sha256": "691a6746b579adccd292e5d291b7ff670df52e5eccac1ca03e48558bffca020e",
+      "expires_at": "2026-12-24T03:12:40Z",
+      "evidence": "Synthetic input: AutoClip zero model calls, HotClip stitching, OpenMontage ShowcaseCard, FFmpeg muxing, HotClip draft. Verified 1080x1920 H.264/AAC 6.014 s by full decode on Dot cloud after artifact transfer. Original pinned yt-dlp separately fetched those exact test MP4 bytes from an isolated local HTTP fixture."
+    },
+    "known_gaps": [
+      "Faster-Whisper tiny.en integration smoke asserts text is non-empty but misrecognized the fixture phrase Artificial intelligence as Our official intelligence; production small not assessed.",
+      "YouTube/X downloading and deterministic source hash across prepare/render unverified. Node is installed, but the yt-dlp invocation does not explicitly select the Node JS runtime.",
+      "Draft refers to an absolute runner media path and has no editable subtitle track; native import unverified.",
+      "Actions-to-Dot artifact read verified; Dot-to-Actions production continuation and real-source six-tool workflow not yet validated."
+    ],
+    "next_action": "Read final standalone demo result. For the first explicitly authorized short source, verify remote download, transcript against source audio, stable source bytes, six-tool render chain and handoff. Do not mark a synthetic test as a production task."
   }
 }
