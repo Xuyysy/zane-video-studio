@@ -165,7 +165,7 @@
       "If actual human voice is unavailable disclose the blocker and retain original audio or provide narration script; do not claim narration completed.",
       "Verify actual media and quality before handoff; save new delivery in existing task page alongside clearly labeled prior version; never publish."
     ],
-    "next_action": "Review the re-edit alongside the previous portrait version; do not publish automatically.",
+    "next_action": "Compare the 40.2-second explicitly synthesized Mandarin hook version, the 35.5-second original-audio edit, and historical 54-second edition; do not publish.",
     "verified_delivery": {
       "date": "2026-12-10",
       "seconds": 35.468767,
@@ -205,6 +205,22 @@
       "audio": "Original authorized interview only; no authorized separate human narration obtained. An unrecorded narration script is included privately; no synthetic substitute.",
       "delivery": "New private copy; old assets unchanged. Review via established private handoff. Not published.",
       "reference_limits": "Domestic preview sampled; overseas metadata verified, playback did not start."
-    }
+    },
+    "variants": [
+      {
+        "revision": "short-02-synth-narration",
+        "status": "waiting_approval",
+        "seconds": 40.206833,
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "bytes": 37951369,
+        "sha256": "af8ba99578e7a011f0117a269b280614960ddc8fd62e14336eabd73801277293",
+        "audio": "4.738-second Mandarin cold open synthesized offline by Kokoro 82M v1.1 zh / sherpa-onnx, explicitly approved as synthetic for this clip. No voice cloning. Original English audio remains afterward, remuxed with two AAC channels.",
+        "verification": "Full decode passed; Chinese ASR matched both added lines; subsequent 1,063 decoded frames exactly matched the 35.5-second original-audio edit.",
+        "distribution": "Private delivery only; previous editions retained; not published."
+      }
+    ]
   }
 }
