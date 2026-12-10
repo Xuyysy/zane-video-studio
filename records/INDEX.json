@@ -25,7 +25,7 @@
       "task_id": "VID-20261210-004",
       "status": "waiting_approval",
       "checkpoint": "records/VID-20261210-004/checkpoint.json",
-      "next_action": "Owner review of the verified 1080p long-form cut. No automatic publication."
+      "next_action": "Approved re-edit pending for interview thematic short 02 only; retain existing outputs and review status until new verified delivery. See checkpoint.pending_revision."
     }
   ],
   "setup": {

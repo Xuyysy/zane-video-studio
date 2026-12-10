@@ -148,5 +148,23 @@
       }
     ],
     "delivery": "Owner-only; original links now point to new revisions. Previews refreshed. No publication."
+  },
+  "pending_revision": {
+    "revision": "short-02-retention-reedit-v1",
+    "target": "VID-20261210-004 / thematic short 02",
+    "theme": "AI 还能给人留多少反应时间？",
+    "status": "pending",
+    "approved": true,
+    "scope": "Only portrait short 02; keep all existing short versions and long Bilibili video intact.",
+    "prior_short_seconds_approx": 54,
+    "output_target": "9:16 1080x1920 portrait; one best version, with subtitles in safe zone.",
+    "requirements": [
+      "Read latest WORKFLOW.md and private task brief; independently watch comparable domestic and international successful interview edits and apply relevant craft.",
+      "Review original footage/context; design a truthful hook, selective human-recorded authorized narration, original-audio interplay, pacing, visual enhancement and payoff.",
+      "Preserve the distinction between a prediction and established fact; no robotic or unapproved synthetic narration, no unauthorized external footage, no extra costs.",
+      "If actual human voice is unavailable disclose the blocker and retain original audio or provide narration script; do not claim narration completed.",
+      "Verify actual media and quality before handoff; save new delivery in existing task page alongside clearly labeled prior version; never publish."
+    ],
+    "next_action": "Dot reads approved pending revision and produces new portrait cut. No new render started or outputs recorded."
   }
 }
