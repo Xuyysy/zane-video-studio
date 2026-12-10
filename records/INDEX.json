@@ -14,6 +14,12 @@
       "status": "waiting_approval",
       "checkpoint": "records/VID-20261210-002/checkpoint.json",
       "next_action": "Review visual-first final cut; do not publish automatically."
+    },
+    {
+      "task_id": "VID-20261210-003",
+      "status": "waiting_approval",
+      "checkpoint": "records/VID-20261210-003/checkpoint.json",
+      "next_action": "Review original animation; no Mazda footage; no automatic publication."
     }
   ],
   "setup": {
