@@ -5,7 +5,7 @@
 纯云端，不要求用户本地安装，不新增付费服务/API。保持项目隔离、授权素材、事实准确、凭据安全；不擅自扩大账号权限、花费、换源、发布或修改其他项目。交付前实际审片、验证可播放与结果，诚实记录选用工具及缺失项；更新对应 Notion 任务行和 GitHub 检查点，不虚报完成。历史规则若冲突，以最新 WORKFLOW.md 为准。不能假定 ChatGPT 自动唤起 Dot。
 
 
-Daily topic radar: Dot runs its own recurring daily discovery task per WORKFLOW.md; prioritize newest 24h overseas video/podcast clips, verify sources and rank concise recommendations. Candidate discovery is not authorization to produce or publish. Do not claim a schedule is enabled without actual confirmation.
+Daily topic radar: Dot runs its own recurring daily discovery task per WORKFLOW.md; prioritize newest 24h domestic Chinese and international video interviews, video podcasts, and other suitable clips, verify sources and rank concise recommendations. Candidate discovery is not authorization to produce or publish. Do not claim a schedule is enabled without actual confirmation.
 
 
 HD quality gate: daily recommendations normally require verified native Full HD (1080p) or higher source availability. Deliver at least 1920x1080 landscape or 1080x1920 portrait, verify actual source and output stream dimensions and visual quality. Do not misrepresent upscaled low-resolution footage as native HD; disclose limitations and obtain approval for exceptions. See WORKFLOW.md. Existing finished tasks are not automatically rerendered.
