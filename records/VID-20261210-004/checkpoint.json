@@ -165,7 +165,7 @@
       "If actual human voice is unavailable disclose the blocker and retain original audio or provide narration script; do not claim narration completed.",
       "Verify actual media and quality before handoff; save new delivery in existing task page alongside clearly labeled prior version; never publish."
     ],
-    "next_action": "Compare the 40.2-second explicitly synthesized Mandarin hook version, the 35.5-second original-audio edit, and historical 54-second edition; do not publish.",
+    "next_action": "Review the 29.15-second reference-led original-audio edit. Prior versions are retained as comparisons; do not publish automatically.",
     "verified_delivery": {
       "date": "2026-12-10",
       "seconds": 35.468767,
@@ -220,6 +220,30 @@
         "audio": "4.738-second Mandarin cold open synthesized offline by Kokoro 82M v1.1 zh / sherpa-onnx, explicitly approved as synthetic for this clip. No voice cloning. Original English audio remains afterward, remuxed with two AAC channels.",
         "verification": "Full decode passed; Chinese ASR matched both added lines; subsequent 1,063 decoded frames exactly matched the 35.5-second original-audio edit.",
         "distribution": "Private delivery only; previous editions retained; not published."
+      },
+      {
+        "revision": "short-02-reference-led-original-audio",
+        "status": "waiting_approval",
+        "seconds": 29.1501,
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "bytes": 28126466,
+        "sha256": "7a5d4fe0b7ebc345623192f4e7ae6058ffd2ccfa264b654d2ea72b385eceb499",
+        "source_spans_seconds": [
+          [
+            457.99,
+            467.94
+          ],
+          [
+            853.44,
+            872.59
+          ]
+        ],
+        "render": "Pinned HotClip af2fbabd0cc92c164df3ce908a9b49f4638765ee cutClip and concatClips under Node; system FFmpeg backend. Whisper.cpp for checking speech boundaries.",
+        "reference": "Bilibili BV1uGW4zYEFi, sampled 5.45, 10.18, 15.95 seconds of the public preview; clean closeups and fixed white dialogue captions. No reference assets reused.",
+        "notes": "Original interview audio and original on-camera footage only, no synthetic narration, intro animation, editorial overlays or end card. Full decode, ASR and portrait UI simulation performed. Previous files retained; not published."
       }
     ]
   }
