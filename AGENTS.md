@@ -12,3 +12,6 @@ Latest creative gate: user and ChatGPT agree on the per-video creative brief; re
 
 
 Mandatory independent online research: before editing each source, Dot must open the exact post, search related authoritative sources, verify facts and actual footage, and save compact evidence in the private task row. ChatGPT's approved brief fixes creative direction, not a substitute for Dot's own research. See WORKFLOW.md research gate; material factual conflicts require clarification, routine execution optimization is autonomous.
+
+
+Creative autonomy update: user approves the central theme and communication goal, not a rigid script. Dot independently researches real high-performing comparable clips and adapts their editing methods; freely choose hooks, narrative structure, pace, composition, captions, audio, packaging, title/cover/copy without additional approval unless core facts/theme, source authorization, costs or publishing change. Learn techniques, never copy unauthorized third-party assets. See latest WORKFLOW.md; record verified references and choices, review actual final video.
