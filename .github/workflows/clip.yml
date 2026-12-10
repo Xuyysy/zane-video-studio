@@ -56,13 +56,34 @@ jobs:
           mkdir -p "$RUNNER_TEMP/media" "$RUNNER_TEMP/outputs"
           "$RUNNER_TEMP/downloader/bin/yt-dlp" --no-playlist --restrict-filenames -f 'bv*[height<=1080]+ba/b[height<=1080]' --merge-output-format mp4 --remux-video mp4 -o "$RUNNER_TEMP/media/source.%(ext)s" -- "$SOURCE_URL"
           test -s "$RUNNER_TEMP/media/source.mp4"
+      - name: Original Faster-Whisper full source transcription
+        if: env.STAGE == 'prepare'
+        run: |
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          from faster_whisper import WhisperModel
+          root=Path(os.environ['RUNNER_TEMP'])
+          model=WhisperModel("small",device="cpu",compute_type="int8")
+          segments,info=model.transcribe(str(root/'media/source.mp4'),language="en",beam_size=5,vad_filter=True)
+          def stamp(t):
+              ms=round(t*1000)
+              h,ms=divmod(ms,3600000); m,ms=divmod(ms,60000); s,ms=divmod(ms,1000)
+              return f"{h:02}:{m:02}:{s:02},{ms:03}"
+          cues=[]
+          for s in segments:
+              if s.text.strip() and s.end>s.start:
+                  cues.append(f"{len(cues)+1}\n{stamp(s.start)} --> {stamp(s.end)}\n{s.text.strip()}\n")
+          assert cues, 'No recognized speech'
+          (root/'source.srt').write_text("\n".join(cues),encoding='utf-8')
+          PY
       - name: Original AutoClip ingest and transcript
         if: env.STAGE == 'prepare'
         run: |
-          autoclip --data-dir "$RUNNER_TEMP/autoclip" ingest "$RUNNER_TEMP/media/source.mp4" --keyframes > "$RUNNER_TEMP/prepare.json"
+          autoclip --data-dir "$RUNNER_TEMP/autoclip" ingest "$RUNNER_TEMP/media/source.mp4" --srt "$RUNNER_TEMP/source.srt" --keyframes > "$RUNNER_TEMP/prepare.json"
           jq -e '.ok and .llm_calls == 0 and .cue_count > 0' "$RUNNER_TEMP/prepare.json" >/dev/null
           cp "$(jq -r .srt_path "$RUNNER_TEMP/prepare.json")" "$RUNNER_TEMP/outputs/source.srt"
-          jq --arg hash "$(sha256sum "$RUNNER_TEMP/media/source.mp4" | cut -d' ' -f1)" --arg source "$SOURCE_URL" '{source:$source,source_sha256:$hash,duration_sec,cue_count,transcription_engine,llm_calls}' "$RUNNER_TEMP/prepare.json" > "$RUNNER_TEMP/outputs/source.json"
+          jq --arg hash "$(sha256sum "$RUNNER_TEMP/media/source.mp4" | cut -d' ' -f1)" --arg source "$SOURCE_URL" '{source:$source,source_sha256:$hash,duration_sec,cue_count,transcription_engine:"faster-whisper",llm_calls}' "$RUNNER_TEMP/prepare.json" > "$RUNNER_TEMP/outputs/source.json"
           mkdir -p "$RUNNER_TEMP/outputs/keyframes"
           jq -r '.keyframes[]' "$RUNNER_TEMP/prepare.json" | while IFS= read -r frame; do cp "$frame" "$RUNNER_TEMP/outputs/keyframes/"; done
       - name: Pass approved bilingual subtitles and original plan to AutoClip

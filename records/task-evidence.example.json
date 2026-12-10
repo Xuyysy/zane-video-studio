@@ -1,0 +1,83 @@
+{
+  "task_id": "",
+  "status": "blocked",
+  "source_url": "",
+  "source_sha256": "",
+  "steps": [
+    {
+      "project": "yt-dlp",
+      "status": "pending",
+      "environment": null,
+      "upstream_commit": null,
+      "command_or_tool": null,
+      "run_url": null,
+      "input_artifact": null,
+      "output_artifacts": [],
+      "validation": null,
+      "blocker": null
+    },
+    {
+      "project": "faster-whisper",
+      "status": "pending",
+      "environment": null,
+      "upstream_commit": null,
+      "command_or_tool": null,
+      "run_url": null,
+      "input_artifact": null,
+      "output_artifacts": [],
+      "validation": null,
+      "blocker": null
+    },
+    {
+      "project": "autoclip",
+      "status": "pending",
+      "environment": null,
+      "upstream_commit": null,
+      "command_or_tool": null,
+      "run_url": null,
+      "input_artifact": null,
+      "output_artifacts": [],
+      "validation": null,
+      "blocker": null
+    },
+    {
+      "project": "hotclip",
+      "status": "pending",
+      "environment": null,
+      "upstream_commit": null,
+      "command_or_tool": null,
+      "run_url": null,
+      "input_artifact": null,
+      "output_artifacts": [],
+      "validation": null,
+      "blocker": null
+    },
+    {
+      "project": "OpenMontage",
+      "status": "pending",
+      "environment": null,
+      "upstream_commit": null,
+      "command_or_tool": null,
+      "run_url": null,
+      "input_artifact": null,
+      "output_artifacts": [],
+      "validation": null,
+      "blocker": null
+    },
+    {
+      "project": "FFmpeg",
+      "status": "pending",
+      "environment": null,
+      "upstream_commit": null,
+      "command_or_tool": null,
+      "run_url": null,
+      "input_artifact": null,
+      "output_artifacts": [],
+      "validation": null,
+      "blocker": null
+    }
+  ],
+  "final_mp4": null,
+  "review": null,
+  "next_action": null
+}

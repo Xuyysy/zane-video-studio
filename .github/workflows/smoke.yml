@@ -93,3 +93,58 @@ jobs:
           test "$code" -le 1
           grep -q 'pnpm cli transcribe' "$RUNNER_TEMP/hotclip-help.txt"
           grep -q 'pnpm cli clip' "$RUNNER_TEMP/hotclip-help.txt"
+  faster-whisper:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Actual original Faster-Whisper inference
+        run: |
+          git submodule update --init upstream/faster-whisper
+          python -m pip install ./upstream/faster-whisper
+          sudo apt-get update
+          sudo apt-get install -y espeak-ng
+          mkdir -p smoke
+          espeak-ng -v en-us -s 135 -w smoke/speech.wav 'Artificial intelligence is changing the technology industry.'
+          python - <<'PY'
+          from faster_whisper import WhisperModel
+          from pathlib import Path
+          m=WhisperModel("tiny.en",device="cpu",compute_type="int8")
+          segments,info=m.transcribe("smoke/speech.wav",language="en",beam_size=5)
+          text=" ".join(s.text.strip() for s in segments).strip()
+          assert text, "No recognized speech"
+          Path("smoke/transcript.txt").write_text(text)
+          print(text)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: faster-whisper-real-inference
+          path: smoke/transcript.txt
+          retention-days: 3
+  openmontage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Original OpenMontage zero-key demo
+        run: |
+          git submodule update --init upstream/OpenMontage
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          cd upstream/OpenMontage
+          make setup
+          make demo
+          find . -type f -name '*.mp4' -not -path './.venv/*' -not -path '*/node_modules/*' -print

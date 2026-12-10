@@ -1,17 +1,28 @@
-# Dot 主导的纯云端 AI 视频剪辑
+# Dot 主导 · 六项目必用 · 全云端 · 零额外模型 API
 
-目标：最新商业、科技、AI、访谈、播客的授权素材 → 国内平台中文短视频。仅使用原版高星项目能力，无额外模型 API，无本机安装。Dot 为主 Agent，Codex Cloud 为可选备援，GitHub Actions 为主要执行环境。
+适用：YouTube / X 最新商业、科技、AI、访谈、播客。只处理明确允许公开任务记录、字幕、画面和成品的授权素材。公开仓库禁止密钥、Cookie、私密链接、原始长视频提交。
 
-## 生产步骤
-1. Dot 搜索 YouTube/X 最新内容，核对发布时间、原作者、事件与使用许可。仅允许公开任务、字幕、关键帧及成品的素材进入本公开仓库。
-2. 读取 SKILLS.md 和 AutoClip 原版 skills/autoclip/SKILL.md 的零 API Key 配方。写入 requests/current.json（stage=prepare，参考 example.json），推送 main 触发 Actions，或网页手动运行。原版 yt-dlp 下载；原版 AutoClip ingest（使用本地 ASR）转写、抽帧。取得 source.json、source.srt、关键帧。若下载被拒绝，不绕过平台限制。
-3. Dot 阅读真实完整字幕及关键帧，完成高光筛选、中文翻译、专业术语核查及发布文案。生成源视频时间轴上的双语 SRT 和 AutoClip 原版 ExternalRenderPlan（clips/start/end/title/hook/cover_title/caption/tags、platforms、template 可选）。严禁捏造时间戳；保留原声，默认不配音。先检查选片上下文与许可。
-4. 写入 requests/current.json（stage=render，参考 render.example.json），保留源 SHA-256；Actions 重新下载、验证 SHA-256，调用原版 autoclip ingest --srt 和 autoclip render --plan。AutoClip 原版生成竖屏成片、封面、发布包。字幕用宿主翻译的源 SRT，而非内部 LLM 翻译；实际字幕布局须审片确认。
-5. 获取 Actions artifacts，检查真实成片、音画同步、双语字幕、构图、封面、事实、版权、发布包完整性。若部分产物缺失或未能检查，明确报告。人工确认后发布，不自动发布。
-6. 记录实际 run ID、结果、可公开产物和下一步，不公开秘密或原始长视频。
+## 强制执行规则
+每个完整视频任务必须实际调用下列六个原版项目，使用其真实输出参与最终成片；源码引用、安装、--help、单独演示或仅阅读 Skill 都不算生产执行。GitHub Actions 优先；若步骤失败或缺少能力，Dot 在自身云端电脑实际执行原版工具，继续后续步骤。Dot 无法执行才可委派 Codex Cloud；不要求用户本地安装或付费模型 API。不能自动把失败变成成功，不能以 FFmpeg 替代其他五项必用能力。若仍无法执行，交付已完成产物并标注任务 blocked，而非完整完成。
 
-## 工具优先级
-AutoClip 原版零 Key ingest/render 为默认。OpenMontage 原版零 Key pipeline 用于复杂包装；HotClip 原版无 LLM 工具用于辅助构图、拼接、质检、剪映草稿（运行前验证）。其他原版项目按需使用。禁止默认启用需模型 API 的功能。Codex Cloud 仅在 Dot 无法完成任务时启用。无需本地安装、无需配置 Codex 才能启动 Actions。
+## 六项目串联与证据
+| 顺序 | 项目 | 必须用于同一生产任务 | 证据 |
+|---|---|---|---|
+| 1 | yt-dlp | 下载合法授权视频（YouTube/X） | 真实源 SHA-256、媒体信息 |
+| 2 | Faster-Whisper | 原版模型实际转写，生成真实时间轴 | source.srt、模型与运行日志 |
+| 3 | AutoClip | 原版 ingest、外部选片计划、零 Key render | project_id、render.json、MP4、封面、发布包 |
+| 4 | HotClip | 原版无 LLM 的 stitch_segments 或 export_jianying；优先同时完成剪映草稿及 shot manifest | MCP 返回、草稿/manifest/拼接产物；接入同一素材或剪辑计划 |
+| 5 | OpenMontage | 原版 source-footage/edit pipeline，以 AutoClip/HotClip 产物为输入，执行真实包装或画面编辑及审查 | pipeline manifest 名、实际渲染文件、决策与 QA 记录 |
+| 6 | FFmpeg | 对最终 OpenMontage 产物执行媒体规范化或最终封装，ffprobe 检查 | 最终 MP4、probe JSON |
 
-## 边界
-Dot 需要连接 GitHub 才能访问/写入仓库，尚未在实际 Dot 环境验证。Actions 无法自动调用 Dot 或 ChatGPT；两阶段由 Agent 交接。公开日志和附件可见，模型下载、网络、CPU、时限及额度可能限制任务。未验证的功能不标记完成。
+## Actions + Dot 实际交接
+1. Dot 搜索热点、核对发布时间和事件、作者、版权授权。读取 SKILLS.md 和原版 Skill。写 requests/current.json（stage=prepare，参考 example.json）；main 推送触发 Actions 或手动执行。原版 yt-dlp 下载、Faster-Whisper CPU 实际转写、AutoClip ingest 抽帧；取得 source.json/source.srt/keyframes。若平台拒绝下载，不绕过限制；使用授权副本。
+2. Dot 阅读真实完整字幕与关键帧，做选片、中文翻译、术语核查、标题封面及发布文案。写入原始时间轴上的双语 SRT 和 AutoClip 原版 ExternalRenderPlan，禁止编造时间戳、歪曲观点。
+3. 写 requests/current.json（stage=render，参考 render.example.json），保留 SHA-256；Actions 重新下载并核对源 SHA-256，调用 AutoClip ingest --srt 与 render --plan（零 LLM 调用）。获取实际产物；原版发布包只是中间包，不得标记完整完成。
+4. Dot 读取 AutoClip/HotClip 原版 Skill，使用同一授权媒体与切片计划。HotClip 以实际 MCP tools/list 核对 schema，调用 stitch_segments 和/或 export_jianying，再调用 export_shot_manifest（可用时），优先输出可迁移剪映草稿。禁止使用需要 LLM API 的 clip_video/detect_highlights；只使用无 LLM 接口。先尝试 Actions 能力；当前尚未有生产 HotClip Action，故立即由 Dot 云端执行，不假装 Actions 已实现。
+5. Dot 初始化 OpenMontage 固定子模块，阅读 AGENT_GUIDE.md、原版 pipeline_defs 与逐阶段导演 Skill，运行 make setup（如需），检查 registry 的真实工具。选择原版 source-footage/edit 适用 pipeline，使用上一步真实 MP4 或 manifest，完成实际包装/渲染与原版 QA；不调用付费 provider。按原版要求记录选择、保留必要审批；如需用户审批则状态 waiting_approval。当前 OpenMontage 生产阶段由 Dot 云端执行，Actions 的 demo 仅测试能力。
+6. Dot 调用原版 FFmpeg 对最终视频执行媒体封装或规范化并用 ffprobe 核对音视频、时长、分辨率等；核查真实画面、字幕、原声、事实与版权。产物包含最终 MP4、字幕、封面、标题、来源与发布文案；如封面或草稿需要调整则保留最终一致版本。成片交用户审核，不自动发布。
+7. 为每个任务填写 records/task-evidence.example.json 的副本，六个项目必须全部 verified，且最终 MP4 与实际 QA、产物可访问链接齐全，才可标 completed。失败记录实际日志、环境、下一步；不得虚构。Dot 无法跨应用读取产物时使用用户授权的实际文件交接，不宣称自动连通。
+
+## 运行约束
+GitHub Actions 无法自己调用 Dot；Dot 需要连接 GitHub，实际读取状态及产物并继续。无额外模型 API 不代表无限云端资源。当前 Actions 自动化只覆盖 prepare/render，HotClip/OpenMontage/最终 FFmpeg 为 Dot 接续任务。尚未实测 Dot 云端依赖安装或跨环境文件交接，不能保证端到端无人值守。

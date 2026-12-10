@@ -8,3 +8,4 @@
 - [Actions](https://github.com/Xuyysy/zane-video-studio/actions)：实际执行及产物
 
 公开仓库仅处理获授权且允许公开任务文件、转录文本与成品的素材；不提交密钥、Cookie、原始视频或私人链接。每次发布前人工审核。
+完整生产必须实际执行 yt-dlp、Faster-Whisper、AutoClip、HotClip、OpenMontage、FFmpeg 六个项目。Actions 无法完成的阶段由 Dot 云端继续；[执行证据模板](records/task-evidence.example.json)。

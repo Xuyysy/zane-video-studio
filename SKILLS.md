@@ -20,3 +20,6 @@
 原版 Skill：[AutoClip](https://github.com/zhouxiaoka/autoclip/blob/dff692f680a611ddbf6e728834df173ed1f05e0c/skills/autoclip/SKILL.md)、[HotClip](https://github.com/xixihhhh/hotclip/blob/af2fbabd0cc92c164df3ce908a9b49f4638765ee/skills/hotclip/SKILL.md)。其他项目按其原版 README、CLI 或 API 使用；不是所有项目均有原生 Skill。HotClip 为 AGPL-3.0，独立调用仍须遵守适用许可证。未执行的工具不得宣称已运行。
 
 默认流程见 WORKFLOW.md。使用原版 AutoClip 零 Key Skill，不要求购买 API。保留所有原版引用，未实测模块按需验证。
+
+## Mandatory production chain
+See WORKFLOW.md: yt-dlp → Faster-Whisper → AutoClip → HotClip → OpenMontage → FFmpeg. All six must execute on the same task. HotClip and OpenMontage may run on Dot cloud, not optional skips. Use original upstream skill and exact tool schemas; no API-dependent paths. Record actual execution evidence.
