@@ -2,11 +2,25 @@
   "project_id": "zane-video-studio",
   "task_id": "VID-20261210-001",
   "status": "in_progress",
-  "stage": "prepare",
+  "stage": "render",
   "source": "https://x.com/upon258/status/2130561559307190759",
   "authorized": true,
   "public_outputs": true,
   "workflow_sha": "e86819b4563fc4df2315e7585caad3085bea955a",
   "run_id": 48465942224,
-  "next_action": "Read original source metadata, SRT and keyframes. Check audio language and distinguish on-screen claims from independently verified hardware facts. No automatic publication."
+  "next_action": "Verify render run at render.request_sha (do not resubmit), download output, inspect video, captions, audio and hashes, and deliver for review. If re-download hash changes, compare original-byte provenance; do not bypass hash check.",
+  "prepare": {
+    "run_id": 48465942224,
+    "artifact_id": 16363765842,
+    "source_sha256": "5a95a879989594cc37c6562a41c208c719104ba94dd715bb74ea39aad01b2850",
+    "source_duration_sec": 127.43,
+    "asr_cues": 30
+  },
+  "render": {
+    "request_sha": "b2ae25b33b6e9609f06e540d08b1cd18e3d2baac",
+    "clip_seconds": [
+      15.42,
+      43.5
+    ]
+  }
 }
