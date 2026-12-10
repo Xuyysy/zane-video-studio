@@ -1,0 +1,12 @@
+{
+  "project_id": "zane-video-studio",
+  "task_id": "VID-20261210-001",
+  "status": "in_progress",
+  "stage": "prepare",
+  "source": "https://x.com/upon258/status/2130561559307190759",
+  "authorized": true,
+  "public_outputs": true,
+  "workflow_sha": "e86819b4563fc4df2315e7585caad3085bea955a",
+  "run_id": 48465942224,
+  "next_action": "Read original source metadata, SRT and keyframes. Check audio language and distinguish on-screen claims from independently verified hardware facts. No automatic publication."
+}
