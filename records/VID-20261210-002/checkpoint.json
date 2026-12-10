@@ -1,8 +1,8 @@
 {
   "project_id": "zane-video-studio",
   "task_id": "VID-20261210-002",
-  "status": "pending",
-  "stage": "research",
+  "status": "waiting_approval",
+  "stage": "review",
   "source": "https://x.com/dhaveedsc3/status/2130281279275082098",
   "authorized": true,
   "public_outputs": true,
@@ -15,7 +15,39 @@
     "director_autonomy": "Full creative and tool-selection authority within authorized task; no mandatory six-tool chain. See latest WORKFLOW.md."
   },
   "research": {
-    "status": "pending"
+    "status": "verified_source",
+    "post_id": "2130281279275082098",
+    "media_id": "2130281173352099840",
+    "source_duration_sec": 127.389,
+    "source_sha256": "97af2517bea386332e0a75516b9fcd39f171fdcf68d663e4963cae6f2610c4b8",
+    "note": "Exact authorized X post and high-quality HTTP rendition. Same embedded media as #1, not same post or creative brief. Apple hardware and developer prototype corroborated; release date unverified."
   },
-  "next_action": "Dot researches source and real viral references, autonomously directs, selects/installs tools and produces. No production run or outputs recorded yet."
+  "next_action": "Await user editorial review. Do not publish automatically.",
+  "render": {
+    "execution": "Dot cloud",
+    "tools": [
+      "yt-dlp pinned 518fb6b14aceebb8c674a93946150ae71ff01b06",
+      "FFmpeg 7.1.6",
+      "Python with NumPy and Pillow"
+    ],
+    "span_seconds": [
+      [
+        18.27,
+        20.5
+      ],
+      [
+        34.93,
+        41.33
+      ],
+      [
+        113.2,
+        121.2
+      ]
+    ],
+    "resolution": "720x1280",
+    "cfr_fps": 30,
+    "duration_sec_approx": 16.6,
+    "sha256": "af42cbb9147be0351c24bebbb81e719c6aab6bf56f28be37b388ecd82a9e419c",
+    "qa": "Two cut variants compared, selected hybrid C. Original composition retained, sampled dense source and final sequences; H.264/AAC fully decoded cleanly; -22.78 LUFS and -3.45 dBTP. Original synthesized score; no speech captions or third-party inserts. Timeline and ASS separate; no native Jianying project claimed."
+  }
 }
