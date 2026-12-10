@@ -20,6 +20,12 @@
       "status": "waiting_approval",
       "checkpoint": "records/VID-20261210-003/checkpoint.json",
       "next_action": "Review original animation; no Mazda footage; no automatic publication."
+    },
+    {
+      "task_id": "VID-20261210-004",
+      "status": "waiting_approval",
+      "checkpoint": "records/VID-20261210-004/checkpoint.json",
+      "next_action": "Owner review of the verified 1080p long-form cut. No automatic publication."
     }
   ],
   "setup": {
