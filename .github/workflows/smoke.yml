@@ -1,0 +1,68 @@
+name: Original tools smoke test
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/smoke.yml', '.gitmodules']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  media:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install pinned original yt-dlp and FFmpeg
+        run: |
+          git submodule update --init upstream/yt-dlp
+          python -m pip install ./upstream/yt-dlp
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          yt-dlp --version
+          ffmpeg -version
+      - name: Render synthetic test video
+        run: |
+          mkdir -p smoke
+          ffmpeg -hide_banner -loglevel error -f lavfi -i testsrc2=size=640x360:rate=25 -f lavfi -i sine=frequency=440 -t 3 -c:v libx264 -c:a aac -pix_fmt yuv420p smoke/test.mp4
+          ffprobe -v error -show_streams -show_format -of json smoke/test.mp4 > smoke/probe.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: synthetic-media-smoke
+          path: smoke/
+          retention-days: 3
+  autoclip:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          git submodule update --init upstream/autoclip
+          python -m pip install ./upstream/autoclip
+          autoclip --version
+          autoclip produce --help
+  hotclip:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          git submodule update --init upstream/hotclip
+          npm install -g pnpm@10
+          cd upstream/hotclip
+          pnpm install --frozen-lockfile
+          pnpm cli --help

@@ -1,0 +1,164 @@
+name: Authorized video clipping
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        description: 'Authorized public YouTube or X URL'
+        required: true
+        type: string
+      authorized:
+        description: 'Permission to download, edit and translate'
+        type: boolean
+        required: true
+        default: false
+      public_outputs:
+        description: 'Permission to expose clips and logs publicly'
+        type: boolean
+        required: true
+        default: false
+      translate:
+        description: 'Run VideoLingo Chinese localization'
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths: ['requests/current.json']
+permissions:
+  contents: read
+concurrency:
+  group: authorized-video
+  cancel-in-progress: false
+jobs:
+  clip:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate explicit permission and public source
+        env:
+          EVENT_PATH: ${{ github.event_path }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          python - <<'PY'
+          import os,json
+          from urllib.parse import urlsplit
+          from pathlib import Path
+          event=json.loads(Path(os.environ['EVENT_PATH']).read_text())
+          req=event['inputs'] if os.environ['EVENT_NAME']=='workflow_dispatch' else json.loads(Path('requests/current.json').read_text())
+          yes=lambda x: x is True or x=='true'
+          assert yes(req.get('authorized')) and yes(req.get('public_outputs')), 'Both permissions are required for this public repository'
+          url=req['source']
+          p=urlsplit(url)
+          assert p.scheme=='https' and p.hostname in {'youtube.com','www.youtube.com','m.youtube.com','youtu.be','x.com','www.x.com','twitter.com','www.twitter.com'} and not p.username and not p.password and not any(c.isspace() for c in url), 'Only public YouTube/X links'
+          with open(os.environ['GITHUB_ENV'],'a') as f:
+              f.write('SOURCE_URL='+url+'\n')
+              f.write('TRANSLATE='+str(yes(req.get('translate',True))).lower()+'\n')
+          PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install original tools
+        run: |
+          git submodule update --init upstream/yt-dlp upstream/hotclip
+          python -m pip install './upstream/yt-dlp[default]'
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-cjk
+          npm install -g pnpm@10
+          cd upstream/hotclip
+          pnpm install --frozen-lockfile
+      - name: Download authorized source
+        run: |
+          mkdir -p "$RUNNER_TEMP/media"
+          yt-dlp --no-playlist --restrict-filenames -f 'bv*[height<=1080]+ba/b[height<=1080]' --merge-output-format mp4 --remux-video mp4 -o "$RUNNER_TEMP/media/source.%(ext)s" -- "$SOURCE_URL"
+          test -s "$RUNNER_TEMP/media/source.mp4"
+      - name: Original HotClip pipeline
+        env:
+          HOTCLIP_LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+          HOTCLIP_LLM_MODEL: ${{ vars.LLM_MODEL }}
+          HOTCLIP_LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+        run: |
+          test -n "$HOTCLIP_LLM_BASE_URL" && test -n "$HOTCLIP_LLM_MODEL" && test -n "$HOTCLIP_LLM_API_KEY"
+          mkdir -p "$RUNNER_TEMP/clips"
+          cd upstream/hotclip
+          pnpm cli doctor --download
+          pnpm cli clip "$RUNNER_TEMP/media/source.mp4" --genre-custom 'Select independently understandable, accurate business, AI and technology insights for Chinese viewers. Preserve context and exact quotes; do not sensationalize.' --clip-length long --max-clips 3 --no-captions --out "$RUNNER_TEMP/clips" --json > "$RUNNER_TEMP/clip-result.json"
+          find "$RUNNER_TEMP/clips" -type f -name '*.mp4' | grep -q .
+      - name: Original VideoLingo localization API
+        if: env.TRANSLATE == 'true'
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+        run: |
+          git submodule update --init upstream/VideoLingo
+          python -m pip install uv pyyaml
+          cd upstream/VideoLingo
+          python - <<'PY'
+          import yaml,os
+          p='config.yaml'
+          with open(p) as f: cfg=yaml.safe_load(f)
+          cfg['api'].update(key=os.environ['LLM_API_KEY'],base_url=os.environ['LLM_BASE_URL'],model=os.environ['LLM_MODEL'])
+          cfg['target_language']='简体中文'
+          cfg['subtitle']['sub_video_subtitles']='bilingual'
+          cfg['pause_before_translate']=False
+          cfg['pause_after_translate']=False
+          cfg['whisper']['qwen_model']='0.6b'
+          cfg['burn_subtitles']=True
+          cfg['ffmpeg_gpu']=False
+          with open(p,'w') as f: yaml.safe_dump(cfg,f,allow_unicode=True)
+          PY
+          uv run start.py --api > "$RUNNER_TEMP/videolingo-service.log" 2>&1 &
+          service=$!
+          trap 'kill "$service" 2>/dev/null || true' EXIT
+          for i in $(seq 1 180); do
+            if curl -fsS http://127.0.0.1:8000/status >/dev/null; then break; fi
+            kill -0 "$service" || exit 1
+            sleep 10
+          done
+          curl -fsS http://127.0.0.1:8000/status >/dev/null
+          wait_done() {
+            for i in $(seq 1 600); do
+              status=$(curl -fsS http://127.0.0.1:8000/status)
+              state=$(jq -r .state <<< "$status")
+              active=$(jq -r .active <<< "$status")
+              if [ "$active" = false ]; then
+                [ "$state" = completed ] && return 0
+                return 1
+              fi
+              sleep 5
+            done
+            return 1
+          }
+          n=0
+          while IFS= read -r -d '' clip; do
+            n=$((n+1))
+            jq -nc --arg source "$clip" '{source:$source,existing:"archive"}' | curl -fsS -X POST -H 'Content-Type: application/json' --data-binary @- http://127.0.0.1:8000/input >/dev/null
+            wait_done
+            curl -fsS -X POST -H 'Content-Type: application/json' -d '{"stage":"all","source_language":"en","target_language":"zh","dubbing":false}' http://127.0.0.1:8000/run >/dev/null
+            wait_done
+            dest="$RUNNER_TEMP/localized/clip-$n"
+            mkdir -p "$dest"
+            find output -maxdepth 1 -type f \( -name '*.srt' -o -name '*.mp4' \) -exec cp {} "$dest/" \;
+            test -s "$dest/trans.srt"
+          done < <(find "$RUNNER_TEMP/clips" -type f -name '*.mp4' -print0)
+      - name: Collect explicitly public deliverables only
+        if: always()
+        run: |
+          mkdir -p "$RUNNER_TEMP/deliverables"
+          if [ -d "$RUNNER_TEMP/clips" ]; then
+            find "$RUNNER_TEMP/clips" -type f \( -name '*.mp4' -o -name '*.jpg' -o -name '*.srt' -o -name '*.post.txt' -o -name 'clips.json' \) -exec cp {} "$RUNNER_TEMP/deliverables/" \;
+          fi
+          if [ -d "$RUNNER_TEMP/localized" ]; then cp -r "$RUNNER_TEMP/localized" "$RUNNER_TEMP/deliverables/"; fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: public-review-clips
+          path: ${{ runner.temp }}/deliverables/
+          if-no-files-found: warn
+          retention-days: 3
