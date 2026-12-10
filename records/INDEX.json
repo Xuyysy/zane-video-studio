@@ -6,7 +6,7 @@
     "status": "in_progress",
     "last_verified_run": "https://github.com/Xuyysy/zane-video-studio/actions/runs/48462375815",
     "commit": "e6c0a17912873d74d34a2d285ddc04c89bad694c",
-    "independent_checks": "Prior run 48459145721: all five jobs passed (yt-dlp version only; HotClip CLI only; OpenMontage demo). Latest run: four jobs passed, standalone OpenMontage demo pending at check; ShowcaseCard completed successfully in the integrated job.",
+    "independent_checks": "Latest run 48462375815: all five jobs passed. Standalone OpenMontage demo rendered five MP4s in about ten minutes (job 148865685318). The integrated job separately verified ShowcaseCard; standalone yt-dlp job checked installation/version only.",
     "integrated_smoke": {
       "status": "passed",
       "artifact_id": 16362616393,
@@ -21,6 +21,6 @@
       "Draft refers to an absolute runner media path and has no editable subtitle track; native import unverified.",
       "Actions-to-Dot artifact read verified; Dot-to-Actions production continuation and real-source six-tool workflow not yet validated."
     ],
-    "next_action": "Read final standalone demo result. For the first explicitly authorized short source, verify remote download, transcript against source audio, stable source bytes, six-tool render chain and handoff. Do not mark a synthetic test as a production task."
+    "next_action": "For the first explicitly authorized short source, verify remote download, transcript against source audio, stable source bytes, six-tool render chain and handoff. Do not mark a synthetic test as a production task."
   }
 }
