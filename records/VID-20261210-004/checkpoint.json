@@ -1,0 +1,60 @@
+{
+  "project_id": "zane-video-studio",
+  "task_id": "VID-20261210-004",
+  "status": "waiting_approval",
+  "editorial_version": "long-v1",
+  "source": {
+    "original": "https://www.youtube.com/watch?v=JtqP8AufO64",
+    "official_same_episode": "https://x.com/Timcast/status/2129742690116149433",
+    "sha256": "ccbdcee77dfcf2eea9863a26687537fc1fc131622e6c73f309ded4be3d7c7e1c",
+    "width": 1920,
+    "height": 1080,
+    "duration_seconds": 5641.67,
+    "source_native_full_hd": true,
+    "upscaled": false
+  },
+  "output": {
+    "duration_seconds": 450.849767,
+    "width": 1920,
+    "height": 1080,
+    "bytes": 233523030,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "audio_channels": 2,
+    "sha256": "1cfde1768417ef2dc6b114092497c2140a78236c3cd63a6ef1eb60604243e4af",
+    "captions_sha256": "fd5a92df303ef74ce1587e7039a44f37f5d5f9c2ac288aa3791afa29610bdf9b",
+    "caption_count": 93,
+    "package_sha256": "442f8ee593a7e36caaeebb0912ac6ff7c61371fa815a58276a81e7d1a56a6611",
+    "reported_lufs": -16.4,
+    "true_peak_dbtp": -0.7,
+    "storage": "Owner-only delivery; no raw footage or media published in repository."
+  },
+  "processing": {
+    "environment": "Dot cloud",
+    "actual_tools": [
+      "FFmpeg and ffprobe",
+      "whisper.cpp v1.8.3 + locally verified base.en-q5_1 model",
+      "Pillow"
+    ],
+    "source_ranges_s": [
+      [
+        586.72,
+        673.35
+      ],
+      [
+        826.32,
+        897.25
+      ],
+      [
+        2345.55,
+        2482.25
+      ],
+      [
+        4791.55,
+        4940.12
+      ]
+    ],
+    "notes": "Thematic interview edit, native 16:9 framing, original dialogue, manually translated burned-in Chinese captions timed against local audio transcription; section breaks identify jumps. No external score. Full-stream decode completed with exit 0 and eight visual sample points inspected."
+  },
+  "next_action": "Wait for owner review. Do not publish automatically."
+}
