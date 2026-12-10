@@ -4,9 +4,10 @@
   "tasks": [
     {
       "task_id": "VID-20261210-001",
-      "status": "in_progress",
+      "status": "waiting_approval",
       "checkpoint": "records/VID-20261210-001/checkpoint.json",
-      "next_action": "Verify prepare run 48465942224, then select and render the clip."
+      "next_action": "User review of verified V2; do not publish automatically.",
+      "render_run_id": 48466783012
     }
   ],
   "setup": {
@@ -28,6 +29,14 @@
       "Draft refers to an absolute runner media path and has no editable subtitle track; native import unverified.",
       "Actions-to-Dot artifact read verified; Dot-to-Actions production continuation and real-source six-tool workflow not yet validated."
     ],
-    "next_action": "For the first explicitly authorized short source, verify remote download, transcript against source audio, stable source bytes, six-tool render chain and handoff. Do not mark a synthetic test as a production task."
+    "next_action": "For the first explicitly authorized short source, verify remote download, transcript against source audio, stable source bytes, six-tool render chain and handoff. Do not mark a synthetic test as a production task.",
+    "first_real_source": {
+      "task_id": "VID-20261210-001",
+      "verified_runs": [
+        48465942224,
+        48466783012
+      ],
+      "validation": "Same authorized X video downloaded and passed reproducible source hash gate; six-tool chain and Actions/Dot artifact transfer verified for this task only."
+    }
   }
 }
