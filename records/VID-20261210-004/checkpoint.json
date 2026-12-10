@@ -153,7 +153,7 @@
     "revision": "short-02-retention-reedit-v1",
     "target": "VID-20261210-004 / thematic short 02",
     "theme": "AI 还能给人留多少反应时间？",
-    "status": "pending",
+    "status": "waiting_approval",
     "approved": true,
     "scope": "Only portrait short 02; keep all existing short versions and long Bilibili video intact.",
     "prior_short_seconds_approx": 54,
@@ -165,6 +165,46 @@
       "If actual human voice is unavailable disclose the blocker and retain original audio or provide narration script; do not claim narration completed.",
       "Verify actual media and quality before handoff; save new delivery in existing task page alongside clearly labeled prior version; never publish."
     ],
-    "next_action": "Dot reads approved pending revision and produces new portrait cut. No new render started or outputs recorded."
+    "next_action": "Review the re-edit alongside the previous portrait version; do not publish automatically.",
+    "verified_delivery": {
+      "date": "2026-12-10",
+      "seconds": 35.468767,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "bytes": 36103803,
+      "sha256": "670f2e2cf3b1b16a98fa1120731e0ba5a832662b900f11fd738049be33d4230a",
+      "codecs": [
+        "H.264",
+        "AAC"
+      ],
+      "tools": [
+        "FFmpeg 7.1.6",
+        "Pillow / NumPy",
+        "whisper.cpp 1.8.3"
+      ],
+      "source_spans_seconds": [
+        [
+          457.91,
+          467.94
+        ],
+        [
+          853.44,
+          872.59
+        ],
+        [
+          890.98,
+          897.3
+        ]
+      ],
+      "full_decode": "passed",
+      "loudness_lufs": -16.4,
+      "true_peak_dbtp": -1.3,
+      "subtitle_check": "20 decoded frames with simulated portrait UI, estimated glyph bounds x=146–815 and y=1304–1355 on 1080x1920; no device UI or audience retention tested.",
+      "audio": "Original authorized interview only; no authorized separate human narration obtained. An unrecorded narration script is included privately; no synthetic substitute.",
+      "delivery": "New private copy; old assets unchanged. Review via established private handoff. Not published.",
+      "reference_limits": "Domestic preview sampled; overseas metadata verified, playback did not start."
+    }
   }
 }
