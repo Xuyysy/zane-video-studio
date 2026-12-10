@@ -26,3 +26,6 @@
 
 ## 运行约束
 GitHub Actions 无法自己调用 Dot；Dot 需要连接 GitHub，实际读取状态及产物并继续。无额外模型 API 不代表无限云端资源。当前 Actions 自动化只覆盖 prepare/render，HotClip/OpenMontage/最终 FFmpeg 为 Dot 接续任务。尚未实测 Dot 云端依赖安装或跨环境文件交接，不能保证端到端无人值守。
+
+## 跨聊天与多项目同步
+先执行 [SYNC.md](SYNC.md)，从 [records/INDEX.json](records/INDEX.json) 定位任务；每个真实阶段结束立即持久化，不依赖聊天历史。保持其他项目独立。

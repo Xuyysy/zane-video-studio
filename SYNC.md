@@ -1,0 +1,25 @@
+# 跨会话恢复与多项目隔离
+
+项目 ID：zane-video-studio；所属仓库：Xuyysy/zane-video-studio。新聊天启动词：同步 AI 剪辑项目。
+
+## 启动与路由
+1. 明确 project_id，不能把其他项目的规则/文件/记忆套入本项目；在 Dot 的项目专用工作目录使用本仓库。逻辑隔离不代表权限沙箱。
+2. 读取 main 最新 WORKFLOW.md（执行规则唯一来源）、SYNC.md、records/INDEX.json；按需加载 SKILLS.md 中原版 Skill。AGENTS.md 为通用 Agent 入口。仅恢复选定 task_id。
+3. 核对 task_id、最近 checkpoint、真实 Actions run、可访问产物及权限；不要把过期附件、旧聊天推测当作真实产物。重新核验状态后继续首个未完成步骤，已验证且输入与版本未变的阶段不重复执行。
+4. 未找到任务、存在冲突或缺失时标 blocked，先核对来源，不能捏造状态。
+
+## 持久化契约
+- 任务编号 VID-YYYYMMDD-NNN，每天从已存在编号的下一号分配，不复用；同时分配时重新核对提交，避免冲突。
+- records/INDEX.json 仅放可公开的任务 ID、状态、checkpoint 路径及下一步；任务文件 records/<task_id>/checkpoint.json 从 task-evidence.example.json 起步，含项目 ID、版本、执行环境、真实六项目证据、输入输出、审批、失败原因、下次动作。
+- 每个关键阶段开始、完成、失败、等待审核、规则变更、会话交接立即提交真实 checkpoint，并更新索引；保留 Git 历史。OpenMontage 原版 checkpoint 文件使用其原版位置和结构，公开可保存的部分随任务记录索引。
+- 生产 Actions 暂用 requests/current.json 单槽触发。提交任务前先检查 Actions 是否还有在运行的生产任务；不覆盖其他任务的请求，等待结束再提交。按任务编号独立保存获授权的请求与结果索引，不在公开仓库保存原始长视频或私人内容。
+- 状态：pending / in_progress / waiting_approval / blocked / completed；完成必须六项目真实证据齐全，最终 MP4 与 QA 可核验。
+- 文件与运行日志：记录真实位置、哈希（可用时）、过期时间、重建条件；Actions 附件通常按配置保留三天，不是永久存储。对于有权保存的成品，确认用户允许后另存合适云端位置；无法访问则标缺失，不自动宣称可恢复。
+- GitHub 为公开规则及可公开执行记录的权威来源；用户私有 Notion 视频剪辑同步页为导航、摘要和非公开上下文的入口。每阶段完成由当前 Agent 同步两处；若一边失败记录待同步。为保护隐私不在公开库写入私有 Notion URL、敏感上下文或未经授权的内容。
+- 不自动运行新的同步服务；新会话必须通过入口主动读取。ChatGPT 项目指令及 Dot 项目路由由用户在产品界面配置，不能假设已配置。
+
+## 借鉴的上游原版机制
+- OpenClaw: https://docs.openclaw.ai/concepts/multi-agent — 独立 workspace / session scope。
+- LangGraph: https://langchain-ai.github.io/langgraph/concepts/persistence/ — thread_id 与 checkpoint。
+- OpenMontage: https://github.com/OpenMontageInc/OpenMontage/blob/main/skills/meta/checkpoint-protocol.md — 原版阶段恢复与审批。
+仅借鉴机制，不部署额外 Agent 框架；OpenMontage 使用原版 checkpoint。
