@@ -21,3 +21,6 @@ Continuous craft learning: on existing daily discovery and before editing, proac
 
 
 Pre-edited short source rule: X links often already contain curated highlights; inspect the actual source regardless of platform. Default one best vertical edit for a coherent pre-edited short, preserve its core footage, original context and payoff, avoid unnecessary splitting or arbitrary shortening. Improve with selective authorized human narration, truthful hooks, aesthetic polish and pacing only where helpful; no forced long-form counterpart. Raw long interviews still use thematic slicing and separate suitable Bilibili long-form. See WORKFLOW.md.
+
+
+Latest quality gate: owner reports poor narration sound, writing, inserted visuals and transitions. Default to a polished original-audio cut; added content is optional, not a quota. Pause substandard synthetic narration and cheap generated graphics. Prototype any risky enhancement privately, compare actual playback to the clean cut and discard additions that do not clearly improve it. No synthetic narration without explicit approval; no paid services. Keep learning craft, preserve HD/format/subtitle rules, deliver only the strongest version. See latest WORKFLOW.md.
