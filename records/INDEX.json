@@ -8,6 +8,12 @@
       "checkpoint": "records/VID-20261210-001/checkpoint.json",
       "next_action": "User review of verified V2; do not publish automatically.",
       "render_run_id": 48466783012
+    },
+    {
+      "task_id": "VID-20261210-002",
+      "status": "pending",
+      "checkpoint": "records/VID-20261210-002/checkpoint.json",
+      "next_action": "Dot independently researches exact user-specified X source, reviews actual complete short clip, reads approved private creative brief, then optimizes and renders."
     }
   ],
   "setup": {

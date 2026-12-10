@@ -1,0 +1,20 @@
+{
+  "project_id": "zane-video-studio",
+  "task_id": "VID-20261210-002",
+  "status": "pending",
+  "stage": "research",
+  "source": "https://x.com/dhaveedsc3/status/2130281279275082098",
+  "authorized": true,
+  "public_outputs": true,
+  "related_task_id": "VID-20261210-001",
+  "creative_brief": {
+    "version": 1,
+    "status": "approved",
+    "location": "Private Notion task row (look up using internal task ID or source URL)",
+    "direction": "Visual-first: prioritize the surprising stereoscopic demonstration; preserve subject and spatial motion, avoid forced interview-style edits."
+  },
+  "research": {
+    "status": "pending"
+  },
+  "next_action": "Dot independently verifies original post, creator, facts and real moving images; optimize approved creative direction, then run six upstream tools. No production run or outputs yet."
+}
