@@ -24,3 +24,6 @@ Pre-edited short source rule: X links often already contain curated highlights; 
 
 
 Latest quality gate: owner reports poor narration sound, writing, inserted visuals and transitions. Default to a polished original-audio cut; added content is optional, not a quota. Pause substandard synthetic narration and cheap generated graphics. Prototype any risky enhancement privately, compare actual playback to the clean cut and discard additions that do not clearly improve it. No synthetic narration without explicit approval; no paid services. Keep learning craft, preserve HD/format/subtitle rules, deliver only the strongest version. See latest WORKFLOW.md.
+
+
+Current phase — original-source highlight editing only: pause added-content innovation research and experiments until the owner explicitly resumes. Use authorized original footage and audio, truthful cold opens, strong selections, clean pacing, subtitles and reframing; no new narration, external inserts, generated animations, decorative effects or added music by default. Keep topic discovery, comparable highlight-edit study, 1080p, portrait shorts, separate suitable Bilibili long-form and manual publication rules. See latest WORKFLOW.md.
