@@ -165,7 +165,7 @@
       "If actual human voice is unavailable disclose the blocker and retain original audio or provide narration script; do not claim narration completed.",
       "Verify actual media and quality before handoff; save new delivery in existing task page alongside clearly labeled prior version; never publish."
     ],
-    "next_action": "Review the 21.6-second HotClip variant using a verified 21-second 9:16 short as the reference. Prior versions remain.",
+    "next_action": "Review the 40.24-second version with a worked example. Unchanged original-audio edition remains for comparison.",
     "verified_delivery": {
       "date": "2026-12-10",
       "seconds": 35.468767,
@@ -277,6 +277,26 @@
           ]
         ],
         "render": "HotClip pinned af2fbabd, cutClip and concatClips, FFmpeg, and final English ASR. No copied reference assets; original interview audio, no extra narration or animations. No publication."
+      },
+      {
+        "revision": "short-02-interpretation-with-worked-example",
+        "status": "waiting_approval",
+        "duration": 40.239833,
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "bytes": 23377963,
+        "sha256": "11b859bb933395ecaa718fe8c012df27bc106e3a9a816a05f3248d786a54ddd1",
+        "input_sha256": "84f29f048be0c062d4969b744c6e963302cbd03c4df435e52bfb7723ec442457",
+        "tools": [
+          "Pinned HotClip for retained source edit",
+          "Kokoro v1.1-zh / sherpa-onnx synthesized the approved Mandarin narration for this clip",
+          "FFmpeg 7.1.6 final mux and decode",
+          "whisper.cpp checked the transcript from the actual final MP4"
+        ],
+        "new_content": "After 21.55 seconds, add Mandarin editorial guidance and a worked example correcting an illustrative AI draft that converts a possibility into a guarantee, plus A/B end-to-end timing with review included. Illustrative draft, not a claimed live model result.",
+        "qa": "Full H.264/AAC decode; checked narration extracted from final MP4; sampled original and tutorial visuals under a 9:16 UI mock; asset ZIP integrity confirmed. Not published."
       }
     ]
   }
