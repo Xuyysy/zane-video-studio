@@ -17,11 +17,11 @@
     "duration_seconds": 439.593467,
     "width": 1920,
     "height": 1080,
-    "bytes": 230380489,
+    "bytes": 230565218,
     "video_codec": "h264",
     "audio_codec": "aac",
     "audio_channels": 2,
-    "sha256": "35b2b61d6e6c70fff897a0425e89b68aaf331d4958b546442d2939139d8c75df",
+    "sha256": "82a869e690efbc8f7cc7365733d3ad6810cee9c1c873d04433ebe1cbf24a9fe9",
     "captions_sha256": "6289f048655bd168b351a74bc9d752937bc7ea765081cea41d8cb8652e36ab4f",
     "caption_count": 92,
     "package_sha256": "969a892bfe21d98fce6daf97c536c6a2cd0428817825510972b1af2b9369985d",
@@ -87,5 +87,66 @@
     "checkpoint": "records/VID-20261210-004/thematic-companion-v1.json",
     "status": "waiting_approval",
     "notes": "Original long V2 remains intact. No publication."
+  },
+  "clean_footage_revision": {
+    "status": "waiting_approval",
+    "scope": "Current long 1080p cut plus five companion cuts. Removed editorial titles, badges, and chapter labels from footage; covers and captions unaffected.",
+    "verified": [
+      {
+        "id": "01",
+        "new_sha256": "76cd6bdcbfb43e1b6509f8b1068a6a010c0345c234a17c5331a43d237cb96556",
+        "previous_sha256": "b87d3f8488b6b47669511a43cbd26bde71b405276d4d0daeedc85f86f89f3992",
+        "bytes": 64719240,
+        "seconds": 141.996167,
+        "same_audio_bitstream": true,
+        "same_srt": true
+      },
+      {
+        "id": "02",
+        "new_sha256": "25b92b5b312985f60e15cfeba57aae065a43ce98eaba6ca3effed6b2d320cc64",
+        "previous_sha256": "ada1c139d74ae21100656e4c2489835018e88685cf2496775b73546dd72e7a57",
+        "bytes": 36866215,
+        "seconds": 84.038267,
+        "same_audio_bitstream": true,
+        "same_srt": true
+      },
+      {
+        "id": "03",
+        "new_sha256": "ea1c785ea66f041aca676fffe12cb9d804286620f9db280914d0dbb355e137f1",
+        "previous_sha256": "fc6ce8e3dc8ae20d8302d1c12558548ad64f659862a90c4892baf0cf824eb70b",
+        "bytes": 64690645,
+        "seconds": 145.199367,
+        "same_audio_bitstream": true,
+        "same_srt": true
+      },
+      {
+        "id": "04",
+        "new_sha256": "009a54f4ab4f1aacb1489c0eaff500833dd77ff6ebe4b4838eae9f860be213fe",
+        "previous_sha256": "35fa7a71100dc9057882dcf74dba8003b279881e9fda7858d725ead52dadf063",
+        "bytes": 40635348,
+        "seconds": 93.981533,
+        "same_audio_bitstream": true,
+        "same_srt": true
+      },
+      {
+        "id": "05",
+        "new_sha256": "a392102b9d0735745b03d21baebcfe0e78622860c21a699cb50eb11bf5dcc959",
+        "previous_sha256": "11dc59cfbcc02ff66e9511ccf3f2c3d3891661e80484e8d1236879235c1bda34",
+        "bytes": 21312272,
+        "seconds": 49.437033,
+        "same_audio_bitstream": true,
+        "same_srt": true
+      },
+      {
+        "id": "long",
+        "new_sha256": "82a869e690efbc8f7cc7365733d3ad6810cee9c1c873d04433ebe1cbf24a9fe9",
+        "previous_sha256": "35b2b61d6e6c70fff897a0425e89b68aaf331d4958b546442d2939139d8c75df",
+        "bytes": 230565218,
+        "seconds": 439.593467,
+        "same_audio_bitstream": true,
+        "same_srt": true
+      }
+    ],
+    "delivery": "Owner-only; original links now point to new revisions. Previews refreshed. No publication."
   }
 }
