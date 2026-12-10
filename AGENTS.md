@@ -12,3 +12,6 @@ HD quality gate: daily recommendations normally require verified native Full HD 
 
 
 Subtitle safe area: raise all future captions above conventional bottom placement, especially portrait video. Start near 65–75% frame height with the entire subtitle block above the bottom 25% where practical; adjust for actual target-platform UI, faces, product subjects and side controls. Validate rendered longest captions against real or simulated platform overlays before delivery. See WORKFLOW.md; no automatic rerender of previous deliveries.
+
+
+Latest retention and deliverable rule: use engaging truthful hooks, selective real-human recorded narration (authorized; no robotic TTS or synthetic voice falsely claimed human; if unavailable disclose and preserve original audio unless user approves a synthetic alternative), aesthetic editing and payoff. Default one selected 9:16 Full HD short per topic; no duplicate landscape short. Separately direct a 16:9 Full HD Bilibili long-form video when the authorized source supports it; not a stretched/stitched short. Review audio, retention-oriented storytelling and platform subtitle safe zones. Learn from actual user-provided retention data, never invent it. See latest WORKFLOW.md.
