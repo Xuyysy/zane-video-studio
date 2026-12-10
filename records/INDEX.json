@@ -11,9 +11,9 @@
     },
     {
       "task_id": "VID-20261210-002",
-      "status": "pending",
+      "status": "waiting_approval",
       "checkpoint": "records/VID-20261210-002/checkpoint.json",
-      "next_action": "Dot independently researches exact source and viral references, then directs the film and chooses/downloads/uses any suitable authorized free cloud tools. Review and deliver actual outputs."
+      "next_action": "Review visual-first final cut; do not publish automatically."
     }
   ],
   "setup": {
