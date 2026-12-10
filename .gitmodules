@@ -1,0 +1,47 @@
+[submodule "upstream/autoclip"]
+	path = upstream/autoclip
+	url = https://github.com/zhouxiaoka/autoclip.git
+
+[submodule "upstream/hotclip"]
+	path = upstream/hotclip
+	url = https://github.com/xixihhhh/hotclip.git
+
+[submodule "upstream/VideoLingo"]
+	path = upstream/VideoLingo
+	url = https://github.com/Huanshere/VideoLingo.git
+
+[submodule "upstream/yt-dlp"]
+	path = upstream/yt-dlp
+	url = https://github.com/yt-dlp/yt-dlp.git
+
+[submodule "upstream/faster-whisper"]
+	path = upstream/faster-whisper
+	url = https://github.com/SYSTRAN/faster-whisper.git
+
+[submodule "upstream/whisperX"]
+	path = upstream/whisperX
+	url = https://github.com/m-bain/whisperX.git
+
+[submodule "upstream/pyvideotrans"]
+	path = upstream/pyvideotrans
+	url = https://github.com/jianchang512/pyvideotrans.git
+
+[submodule "upstream/FireRed-OpenStoryline"]
+	path = upstream/FireRed-OpenStoryline
+	url = https://github.com/FireRedTeam/FireRed-OpenStoryline.git
+
+[submodule "upstream/OpenMontage"]
+	path = upstream/OpenMontage
+	url = https://github.com/OpenMontageInc/OpenMontage.git
+
+[submodule "upstream/open-edit"]
+	path = upstream/open-edit
+	url = https://github.com/veedstudio/open-edit.git
+
+[submodule "upstream/FFmpeg"]
+	path = upstream/FFmpeg
+	url = https://github.com/FFmpeg/FFmpeg.git
+
+[submodule "upstream/pyJianYingDraft"]
+	path = upstream/pyJianYingDraft
+	url = https://github.com/GuanYixuan/pyJianYingDraft.git
