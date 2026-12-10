@@ -9,3 +9,6 @@ Daily topic radar: Dot runs its own recurring daily discovery task per WORKFLOW.
 
 
 HD quality gate: daily recommendations normally require verified native Full HD (1080p) or higher source availability. Deliver at least 1920x1080 landscape or 1080x1920 portrait, verify actual source and output stream dimensions and visual quality. Do not misrepresent upscaled low-resolution footage as native HD; disclose limitations and obtain approval for exceptions. See WORKFLOW.md. Existing finished tasks are not automatically rerendered.
+
+
+Subtitle safe area: raise all future captions above conventional bottom placement, especially portrait video. Start near 65–75% frame height with the entire subtitle block above the bottom 25% where practical; adjust for actual target-platform UI, faces, product subjects and side controls. Validate rendered longest captions against real or simulated platform overlays before delivery. See WORKFLOW.md; no automatic rerender of previous deliveries.
