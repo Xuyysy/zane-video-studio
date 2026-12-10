@@ -80,5 +80,12 @@
     "version": "long-v1",
     "mp4_sha256": "1cfde1768417ef2dc6b114092497c2140a78236c3cd63a6ef1eb60604243e4af",
     "duration_seconds": 450.849767
+  },
+  "companions": {
+    "version": "thematic-companion-v1",
+    "count": 5,
+    "checkpoint": "records/VID-20261210-004/thematic-companion-v1.json",
+    "status": "waiting_approval",
+    "notes": "Original long V2 remains intact. No publication."
   }
 }
