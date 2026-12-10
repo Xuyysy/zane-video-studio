@@ -1,7 +1,14 @@
 {
   "schema_version": 1,
   "project_id": "zane-video-studio",
-  "tasks": [],
+  "tasks": [
+    {
+      "task_id": "VID-20261210-001",
+      "status": "in_progress",
+      "checkpoint": "records/VID-20261210-001/checkpoint.json",
+      "next_action": "Verify prepare run 48465942224, then select and render the clip."
+    }
+  ],
   "setup": {
     "status": "in_progress",
     "last_verified_run": "https://github.com/Xuyysy/zane-video-studio/actions/runs/48462375815",
