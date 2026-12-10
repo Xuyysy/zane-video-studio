@@ -27,3 +27,6 @@ Latest quality gate: owner reports poor narration sound, writing, inserted visua
 
 
 Current phase — original-source highlight editing only: pause added-content innovation research and experiments until the owner explicitly resumes. Use authorized original footage and audio, truthful cold opens, strong selections, clean pacing, subtitles and reframing; no new narration, external inserts, generated animations, decorative effects or added music by default. Keep topic discovery, comparable highlight-edit study, 1080p, portrait shorts, separate suitable Bilibili long-form and manual publication rules. See latest WORKFLOW.md.
+
+
+Latest owner-approved on-screen text exception: a concise top-of-frame hook may summarize the whole short clip using an accurate quote, faithful key insight, or a specific question answered by the clip. Keep it readable, unobtrusive and truthful; distinguish editorial wording from quotes, respect top UI and lower subtitle safe zones, choose duration according to the content. This does not resume narration, inserted footage, animations or other decorative labels. See latest WORKFLOW.md.
