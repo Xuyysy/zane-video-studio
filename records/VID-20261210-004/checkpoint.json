@@ -2,7 +2,7 @@
   "project_id": "zane-video-studio",
   "task_id": "VID-20261210-004",
   "status": "waiting_approval",
-  "editorial_version": "long-v1",
+  "editorial_version": "long-v2",
   "source": {
     "original": "https://www.youtube.com/watch?v=JtqP8AufO64",
     "official_same_episode": "https://x.com/Timcast/status/2129742690116149433",
@@ -14,19 +14,19 @@
     "upscaled": false
   },
   "output": {
-    "duration_seconds": 450.849767,
+    "duration_seconds": 439.593467,
     "width": 1920,
     "height": 1080,
-    "bytes": 233523030,
+    "bytes": 230380489,
     "video_codec": "h264",
     "audio_codec": "aac",
     "audio_channels": 2,
-    "sha256": "1cfde1768417ef2dc6b114092497c2140a78236c3cd63a6ef1eb60604243e4af",
-    "captions_sha256": "fd5a92df303ef74ce1587e7039a44f37f5d5f9c2ac288aa3791afa29610bdf9b",
-    "caption_count": 93,
-    "package_sha256": "442f8ee593a7e36caaeebb0912ac6ff7c61371fa815a58276a81e7d1a56a6611",
+    "sha256": "35b2b61d6e6c70fff897a0425e89b68aaf331d4958b546442d2939139d8c75df",
+    "captions_sha256": "6289f048655bd168b351a74bc9d752937bc7ea765081cea41d8cb8652e36ab4f",
+    "caption_count": 92,
+    "package_sha256": "969a892bfe21d98fce6daf97c536c6a2cd0428817825510972b1af2b9369985d",
     "reported_lufs": -16.4,
-    "true_peak_dbtp": -0.7,
+    "true_peak_dbtp": -0.3,
     "storage": "Owner-only delivery; no raw footage or media published in repository."
   },
   "processing": {
@@ -38,7 +38,11 @@
     ],
     "source_ranges_s": [
       [
-        586.72,
+        4936.34,
+        4940.2
+      ],
+      [
+        596.9,
         673.35
       ],
       [
@@ -54,7 +58,27 @@
         4940.12
       ]
     ],
-    "notes": "Thematic interview edit, native 16:9 framing, original dialogue, manually translated burned-in Chinese captions timed against local audio transcription; section breaks identify jumps. No external score. Full-stream decode completed with exit 0 and eight visual sample points inspected."
+    "notes": "Thematic interview edit, native 16:9 framing, original dialogue, manually translated burned-in Chinese captions timed against local audio transcription; section breaks identify jumps. No external score. Full-stream decode completed with exit 0 and eight visual sample points inspected.",
+    "v2_methods": {
+      "reference_skills": [
+        "AutoClip planning and hook",
+        "HotClip timestamped cold open",
+        "OpenMontage Video Editing Skill, medium-form pacing and photo-safe overlays"
+      ],
+      "render_engine": "FFmpeg; upstream full pipelines were not invoked on this version.",
+      "choices": [
+        "Original-audio opening hook, explicitly marked as preview",
+        "Remove introductory preamble and silent internal chapter cards",
+        "Timed 20-year typography without obscuring faces",
+        "Maintain original context at closing payoff and preserve responses"
+      ],
+      "qa": "Full output decode exit 0; 92 subtitle cues ordered and in-bounds; first 10 seconds checked with output ASR and timed frames; no publication or retention data."
+    }
   },
-  "next_action": "Wait for owner review. Do not publish automatically."
+  "next_action": "Wait for owner review. Do not publish automatically.",
+  "previous_version": {
+    "version": "long-v1",
+    "mp4_sha256": "1cfde1768417ef2dc6b114092497c2140a78236c3cd63a6ef1eb60604243e4af",
+    "duration_seconds": 450.849767
+  }
 }
