@@ -70,3 +70,5 @@ Mac仅临时发布，不长期保存任何视频、封面、项目资料或平�
 - Automatic scheduled polling is paused. Publishing runs only on demand after an explicit batch instruction or a valid checkbox approval; no background run should invent authorization.
 - Check prior progress and platform state before submitting. Never resubmit a successfully submitted/scheduled work. For partial success, continue only platforms not already submitted. Verify actual results and links, write back exceptions and available analytics, and sync every related task.
 - Keep the Mac as a temporary execution endpoint and remove only task-created temporary media when safe. End-to-end publication remains unverified until the first explicitly authorized ready batch.
+## 最新智能排期：用户指定当天全部发完（2026-12-11）
+用户要求每次智能排期均在其设置的当天发布完毕，不自动跨日。沿用Notion配置「开始时间」字段作为目标发布日期（北京时间Asia/Shanghai），智能排期必须填写该日期；若包含具体时刻，从该时刻之后安排。Codex收到明确批次发布授权后，在目标日00:00至23:59内为全部获批视频及选定平台自主安排具体时刻和合理间隔，优先使用平台支持的定时发布。旧的每日一条试验或跨日分散排期不再适用。每日每平台上限及时间段留空则无需人为固定上限；用户明确填写的限制若与同日发完冲突，或平台审核、频率、权限、素材有效期等导致无法完成，报告实际未完成项，不擅自改日期或绕过限制。目标日期未填则仅缺此必要配置，向用户补充确认；已过去的日期不自动改为今天。提交/定时/审核中不等于实际发布，按平台回查并记录真实时刻。保持按编号授权、双向关联、72小时清理和其他最新规则。本次只更新长期规则，不设本批日期或启动发布。

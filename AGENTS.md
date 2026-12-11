@@ -56,3 +56,6 @@ Latest publishing preference: unify both WeChat Channels and Xiaohongshu on the 
 
 
 Latest role allocation and trigger: local Codex is the sole publisher; Dot produces and links delivery to the Notion batch. Read WORKFLOW.md latest section. An explicit owner instruction `发布 <batch ID>` is an alternative to owner checkbox approval for the exact ready batch/version and configured accounts; log actual authorization, do not fabricate owner checkbox. No new polling; respect pause/revocation and deduplicate. Bidirectional Notion relations link source and delivery tasks to batches.
+
+
+Latest smart scheduling: all approved items on selected platforms must go live within the user-specified Beijing calendar date in Notion 开始时间 (required for smart scheduling). Optimize times within that day, not across days; no default one-post-per-day cap. Respect explicit user limits and platform capabilities; report infeasible or unfinished items without silently rescheduling. See latest WORKFLOW.md.
