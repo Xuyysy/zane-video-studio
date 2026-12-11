@@ -9,4 +9,4 @@
 - [任务索引](records/INDEX.json) · [真实执行证据模板](records/task-evidence.example.json)
 - [Actions](https://github.com/Xuyysy/zane-video-studio/actions)：可复用云端生产路径
 
-仅授权素材、尊重事实和隐私、人工审核后发布；真实成品和质量检查为准。项目 ID：zane-video-studio。
+仅授权素材、尊重事实和隐私、按最新 Notion 批次审核授权发布；真实成品和质量检查为准。项目 ID：zane-video-studio。
