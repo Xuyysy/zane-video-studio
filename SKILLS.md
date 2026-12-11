@@ -1,5 +1,15 @@
 # 原版项目索引
 
+## 高星优先的原版模板入口（2026-12-11）
+
+优先以下已在项目工具库中的高星项目及官方模板，不新增重复工具：
+- [OpenMontage](https://github.com/OpenMontageInc/OpenMontage)（约87k）：直接读 [Short-form](https://github.com/OpenMontageInc/OpenMontage/blob/main/skills/creative/short-form.md)、[Podcast Script Director](https://github.com/OpenMontageInc/OpenMontage/blob/main/skills/pipelines/podcast-repurpose/script-director.md)，用于开头、节奏、选段、传播潜力评估；上游具体统计数字须独立核实，不当作本账号真实数据。
+- [HyperFrames](https://github.com/heygen-com/hyperframes)（约98.6k）：[官方 Catalog](https://hyperframes.heygen.com/catalog) 与 [原版组件发现指南](https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-registry/references/discovery.md)，实际选择并复用合适组件。
+- [Remotion](https://github.com/remotion-dev/remotion)（约78.9k）与[官方Skills](https://github.com/remotion-dev/skills)（约9.1k）：[官方Elements](https://www.remotion.dev/docs/elements)，许可合规时复用。
+- [AutoClip](https://github.com/zhouxiaoka/autoclip)（约23.8k）：原版访谈高光选段、候选筛选与剪辑能力。
+
+星数为本次查询近似值，非效果证明。以下旧章节中的三个小型社区项目仅备选，不再强制使用。优先以原有工具库验证实际钩子模板，不为高星引入不适合的项目；上游最新文档如与已固定版本不兼容，记录版本差异并使用适配版本。禁止启用自动发布及新增费用。
+
 ## 最新原版钩子及短视频模板入口（待Dot实际应用验证）
 
 - [HyperFrames 官方 Catalog](https://hyperframes.heygen.com/catalog)：原版可复用组件，优先按实际主题使用 Camera Punch-In、Editorial Emphasis、Freeze-Frame Dressing、Count-Up Stat Card、Data Chart 等；以单项官方文档的实际命令为准。
