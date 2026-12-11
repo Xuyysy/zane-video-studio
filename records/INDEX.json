@@ -32,6 +32,12 @@
       "status": "waiting_approval",
       "checkpoint": "records/VID-20261211-001/checkpoint.json",
       "next_action": "Owner reviews complete clip 17, cover and two platform copy sets; no release until verified approval."
+    },
+    {
+      "task_id": "VID-20261211-002",
+      "status": "pending",
+      "checkpoint": "records/VID-20261211-002/checkpoint.json",
+      "next_action": "Verify official source, reuse authorization and 1080p availability; complete director research and selection before production. No automatic publication."
     }
   ],
   "setup": {
