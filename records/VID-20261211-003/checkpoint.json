@@ -3,7 +3,7 @@
   "project_id": "zane-video-studio",
   "task_id": "VID-20261211-003",
   "notion_task_code": "VID-6",
-  "status": "in_progress",
+  "status": "waiting_approval",
   "source": "https://www.youtube.com/watch?v=NDv2pe5dN9w",
   "source_use": "research only; no source audio or video used",
   "stage": {
@@ -34,5 +34,17 @@
       "perceptual_review": "Not supported in this session; no blind preference or full perceptual approval."
     }
   },
-  "next_action": "Await independent authorized perception/approval and any corrective changes; do not publish or present checkpoint as an approved release."
+  "next_action": "Await the user's listening and review of V2. No platform submission or automatic publishing.",
+  "v2": {
+    "status": "user_review_not_publishable",
+    "title": "代码写完了，为什么交不了？",
+    "hook_experiments": "Three structures considered; number-first and failing-test-first actually rendered. Failing test first selected.",
+    "source": "Normal metadata probe saw 1080p/2160p formats. Reuse rights not established. No interview media downloaded or used in V2; paraphrase only.",
+    "artifacts": "User-specific private project locations recorded privately, no media in public repository.",
+    "edits": "Actual local Python compile 0/test failure 1/repaired tests 0; original code and terminal output in render. HyperFrames Count Up adapted from upstream; retained Qwen narration, edited",
+    "spec": "1080x1920 24fps H.264 AAC, 73.792 sec, 1771 frames, 27 cues; −15 LUFS / −1.7 dBTP",
+    "sha256": "f61a37448a9084cd514a04ca74acd1e8a636a2aa081fcc042f6d3388a430b52b",
+    "qa": "Full technical decode, per-second frames and ASR; no human listening signoff. Qwen Vivian female CPU 12.40s, same Mandarin script, −20 LUFS, provided separately for listening.",
+    "published": false
+  }
 }
