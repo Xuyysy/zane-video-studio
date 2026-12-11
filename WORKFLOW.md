@@ -1,5 +1,9 @@
 # Dot 全权导演 · 作品效果优先 · 云端制作
 
+## 最新选型原则｜高星原版钩子与视频模板优先（2026-12-11）
+
+用户明确优先高星成熟项目。覆盖此前将低星社区钩子Skills列为必读依赖的条款：先直接复用现有高星 OpenMontage 的原版 skills/creative/short-form.md 与 skills/pipelines/podcast-repurpose/script-director.md 等相关知识文件，结合 AutoClip 原版高光选段能力及 HyperFrames 官方 Catalog、Remotion 官方 Elements/Skills 实际可用组件，完成钩子、叙事与视觉模板选择。按原版具体版本兼容性和许可运行；不照搬上游统计数字为已证实的本账号数据，不强制整套上游流程、审批或自动发布。小型社区 Video Agent Skills、Viral Hooks、Remotion Shorts Skill 仅为可选补充，不强制安装或调用。高星不是效果保证，实际相关性、许可、稳定性及作品观看体验优先；不新增无用依赖。原有三种钩子构思、至少两种真实开头预览、兑现钩子、实际质检及用户待审门槛不变。
+
 ## 最新最高创作优先级｜吸引观看与原版钩子模板（2026-12-11）
 
 用户明确：第一目标是让目标观众停下来并愿意继续观看；视觉工具、动画、配音服务于此目标，不以技术数量或画面复杂度为成功。必须在选段/创意阶段直接复用成熟原版钩子与叙事模板：阅读 Video Agent Skills 的 hooks.md、script-rules.md 与 Vyral 的 viral-hooks/viral-short-form 原版 Skill；选用适合真实题材的结构（反常识、利益冲突、具体数字、悬念、结果前置、真人金句等），使用 HyperFrames 官方 Catalog 或 Remotion 官方 Elements 的实际可用原版组件，必要时采用 Remotion Shorts Skill 的场景。不要从零重复发明已有模板，不整套照搬相同风格，不复制其他创作者素材。社区项目在隔离环境检查许可、依赖、安全及真实适配，禁用所有自动发布、付费API及与本项目无关的功能；若有阻塞记录并使用原版文档/模板的可用部分。
