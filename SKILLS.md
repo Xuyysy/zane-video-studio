@@ -1,5 +1,14 @@
 # 原版项目索引
 
+## 高星原版｜真实 B-roll 规划与检索（2026-12-11）
+
+优先复用已有 [OpenMontage](https://github.com/OpenMontageInc/OpenMontage)（本次约87k）：
+- [B-roll planning](https://github.com/OpenMontageInc/OpenMontage/blob/main/skills/creative/broll-planning.md)
+- [Documentary asset director](https://github.com/OpenMontageInc/OpenMontage/blob/main/skills/pipelines/documentary-montage/asset-director.md)：direct_clip_search快速多源搜索与人工视觉匹配，或corpus_builder + clip_search的CLIP候选检索。
+- [Documentary edit director](https://github.com/OpenMontageInc/OpenMontage/blob/main/skills/pipelines/documentary-montage/edit-director.md)：实际镜头编排及节奏。
+
+本次已读取上述原版文件，具体版本的工具实际可用性仍待Dot验证。以访谈原声替代上游旁白，不强制生成视频或调用付费API，来源逐项核验。AutoClip负责原声选段，HyperFrames/Remotion/FFmpeg负责真实音画组合。高星[MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)仅为素材搜索备选；不引入低星AutoBroll作为必需依赖。先验证一条实际样片。
+
 ## 高星优先的原版模板入口（2026-12-11）
 
 优先以下已在项目工具库中的高星项目及官方模板，不新增重复工具：
