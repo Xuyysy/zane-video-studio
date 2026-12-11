@@ -60,3 +60,11 @@ Mac仅临时发布，不长期保存任何视频、封面、项目资料或平�
 - 未上传、排期或发布任何作品。现有 Notion 任务状态存在属性与页面内容不一致，且没有核实到已批准发布批次，需发布时先确认目标批次与平台现状。
 - 交互式本机浏览器登录和状态检查已验证；普通受限执行环境启动 Chromium 曾崩溃，因此无人值守后台执行尚未验证。发布前应在当前 Mac 运行环境重新检查登录状态；若浏览器启动限制仍在，则须在该环境修复后再执行。
 - 安装目录、版本、命令及限制见项目本地 README。
+
+## Current publishing automation status (2026-12-11)
+
+- A dedicated Notion table is the sole approval/configuration source. The local Codex publishing task is active and checks it hourly; runs may be delayed while the Mac is offline. This is periodic checking, not a real-time webhook.
+- A live read through the connected Notion integration succeeded. The current queue has no approved, executable batch, so no upload, draft, schedule, or test post was created.
+- Both platform login checks returned valid in the local environment. The project uses its isolated browser runtime; credentials and machine-specific paths are intentionally omitted from this public record.
+- Each run must require explicit batch approval, respect the pause flag, match the approved batch version to the final media and copy, validate account and platform state, and prevent duplicate submissions. If any check is uncertain, stop and record the actual reason.
+- End-to-end execution on a newly approved batch, result write-back, temporary-file cleanup, and 24/72-hour metrics collection remain unverified until the first eligible batch is supplied and approved.
