@@ -1,5 +1,15 @@
 # 原版项目索引
 
+## 最新原版钩子及短视频模板入口（待Dot实际应用验证）
+
+- [HyperFrames 官方 Catalog](https://hyperframes.heygen.com/catalog)：原版可复用组件，优先按实际主题使用 Camera Punch-In、Editorial Emphasis、Freeze-Frame Dressing、Count-Up Stat Card、Data Chart 等；以单项官方文档的实际命令为准。
+- [Video Agent Skills 原版](https://github.com/Melvynx/video-agent-skills/tree/main/skills/studio-script)：MIT，直接读取 [22种钩子公式](https://github.com/Melvynx/video-agent-skills/blob/main/skills/studio-script/references/hooks.md) 和配套评分/脚本规则，复用结构，不复制作者文案。
+- [Vyral Viral Hooks](https://github.com/vyralcontent/content-skills/tree/main/skills/viral-hooks) 与 [Viral Short Form](https://github.com/vyralcontent/content-skills/tree/main/skills/viral-short-form)：MIT，三层钩子、叙事模板及检查清单，优先直接读取本地原版Markdown，不依赖外部付费研究服务。
+- [Remotion 官方 Elements](https://www.remotion.dev/docs/elements)：使用许可适用的原版组件。
+- [Remotion Shorts Skill](https://github.com/social-media-skills/remotion-shorts-skill)：MIT社区项目，优先复用适配的原版 hook/stat/quote 场景及检查方法；Remotion本身许可证另核实。禁止使用自动发布模块及外部API。
+
+以上是已查证的原版入口，不代表已在Dot云端安装或完成制作验证。执行时记录真实固定版本/commit、许可、使用的模板和输出预览，不自研重复钩子库；按WORKFLOW实际对比开头。
+
 ## 最新必测原创视觉工具（尚待Dot实际验证）
 
 - [HyperFrames](https://github.com/heygen-com/hyperframes)：Apache-2.0，原版README/官方Skills；免费云端CLI渲染优先，不购买托管服务。
