@@ -61,13 +61,12 @@ Mac仅临时发布，不长期保存任何视频、封面、项目资料或平�
 - 交互式本机浏览器登录和状态检查已验证；普通受限执行环境启动 Chromium 曾崩溃，因此无人值守后台执行尚未验证。发布前应在当前 Mac 运行环境重新检查登录状态；若浏览器启动限制仍在，则须在该环境修复后再执行。
 - 安装目录、版本、命令及限制见项目本地 README。
 
-## Current publishing automation status (2026-12-11)
 
-- A dedicated Notion table is the sole approval/configuration source. The local Codex publishing task is active and checks it hourly; runs may be delayed while the Mac is offline. This is periodic checking, not a real-time webhook.
-- A live read through the connected Notion integration succeeded. The current queue has no approved, executable batch, so no upload, draft, schedule, or test post was created.
-- Both platform login checks returned valid in the local environment. The project uses its isolated browser runtime; credentials and machine-specific paths are intentionally omitted from this public record.
-- Each run must require explicit batch approval, respect the pause flag, match the approved batch version to the final media and copy, validate account and platform state, and prevent duplicate submissions. If any check is uncertain, stop and record the actual reason.
-- End-to-end execution on a newly approved batch, result write-back, temporary-file cleanup, and 24/72-hour metrics collection remain unverified until the first eligible batch is supplied and approved.
 
-## 最新按需触发
-以本地Codex为唯一发布端，用户明确指令「发布 批次编号」与表内本人勾选等效，不新增定时轮询。实际记录授权、唯一版本、平台账号、状态及结果；未实际上传/发布不标成功。详见WORKFLOW最新节。
+## Current authorization and execution rule (2026-12-11; supersedes earlier polling status)
+
+- A direct user instruction `发布 <批次编号>` in the active Codex conversation authorizes only that exact batch; an approval checkbox in its configuration row remains an alternative authorization source. Do not request a second confirmation or fabricate a checkbox state.
+- The dedicated publishing configuration table remains the sole source for batch ID/version, target platforms, accounts, scheduling limits, pause state, delivery links, and per-platform progress. Log the authorization source, batch ID, time, and version in its authorization record before execution.
+- Automatic scheduled polling is paused. Publishing runs only on demand after an explicit batch instruction or a valid checkbox approval; no background run should invent authorization.
+- Check prior progress and platform state before submitting. Never resubmit a successfully submitted/scheduled work. For partial success, continue only platforms not already submitted. Verify actual results and links, write back exceptions and available analytics, and sync every related task.
+- Keep the Mac as a temporary execution endpoint and remove only task-created temporary media when safe. End-to-end publication remains unverified until the first explicitly authorized ready batch.
