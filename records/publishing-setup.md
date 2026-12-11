@@ -80,3 +80,7 @@ Mac仅临时发布，不长期保存任何视频、封面、项目资料或平�
 - For intelligent scheduling, use the configured start date and place all items within that same China Standard Time calendar day. Do not roll the batch into another day or silently replace a missing/past date; ask for the missing date/configuration.
 - A command authorizes only the current frozen batch version and configured, confirmed accounts/platforms. A successful, submitted, scheduled, or under-review work is already processed for deduplication purposes.
 - One-time 24-hour and 72-hour analytics follow-ups may be scheduled after publication; no recurring approval polling is enabled.
+
+## 最新发布环境偏好：Space云端优先（2026-12-11）
+用户希望Codex在可行时直接通过ChatGPT Space/Library取得云端成品并在受支持的Codex云端执行环境完成发布，不经用户Mac、不要求电脑开机。Space是文件协作入口，不等于发布运行环境；先实际验证云端执行能力、私有成品读取及校验、平台正常授权与账号会话、上传和定时支持、结果回查与Notion写回。不假定云端已具备本地登录状态，不转移本地凭据或绕过平台/产品访问限制。验证成功的平台优先云端；不具备正常云端发布条件时保留现有已授权Mac本地方案作为备用，切换前核对实际后台状态及去重记录，避免双端重复提交。云端失败/受限如实记录，不虚报接通。若云端与本地均不可用，告知具体障碍。
+现有Notion配置表和原生关联保持不变，以同一批次编号/版本、用户授权、逐平台发布状态为准。继续按需由Codex执行，用户指定当天全部发完，保留72小时云端媒体生命周期（Space引用不延长原文件到期时间；不创建无用副本），本地备用时只按需临时取件、用完即清。不新增收费服务或重复发布任务。当前仅变更优先级和授权评估方向，尚未验证云端发布链路，不启动任何批次。
