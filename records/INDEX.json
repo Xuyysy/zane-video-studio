@@ -41,9 +41,9 @@
     },
     {
       "task_id": "VID-20261211-003",
-      "status": "in_progress",
+      "status": "waiting_approval",
       "checkpoint": "records/VID-20261211-003/checkpoint.json",
-      "next_action": "Private 91-second technical render saved; native model comparisons and objective QA recorded. Full perceptual listening, originality gates and owner review not passed. Do not deliver as release master or publish."
+      "next_action": "Await the user's listening and review of V2. No platform submission or automatic publishing."
     }
   ],
   "setup": {
