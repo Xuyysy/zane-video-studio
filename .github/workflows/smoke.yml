@@ -76,7 +76,7 @@ jobs:
             smoke/ingest.json
             smoke/render.json
             smoke/final/
-          retention-days: 14
+          retention-days: 3
   hotclip:
     runs-on: ubuntu-latest
     timeout-minutes: 25
