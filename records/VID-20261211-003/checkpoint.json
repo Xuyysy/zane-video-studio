@@ -14,8 +14,17 @@
       "remotion": "4.0.549, original 1080x1920 five-second comparison rendered and decoded",
       "manim": "0.19.0, original 1080x1920 6.433s review queue animation rendered and decoded"
     },
-    "voice": "Qwen3-TTS original CPU voiced common audition text; long segments in progress; alternate-model and subjective review gates not passed",
-    "final": "not finished"
+    "voice": "Qwen3-TTS 0.6B CustomVoice and VoxCPM1.5 both synthesized the same original test line on CPU. Level-matched preview, ASR and loudness comparison exist; no subjective listening claimed. Narration in the technical render uses a stock Qwen voice, not a custom identity.",
+    "final": {
+      "state": "rendered_not_cleared",
+      "seconds": 90.833,
+      "dimensions": "1080x1920",
+      "frames": 2180,
+      "render_time_seconds": 130,
+      "video_sha256": "746bc776fcc60ae211b5287d985bfc5a91109d947499a6932bf917736c9326f1",
+      "technical_qa": "full decode without error; frame samples across duration; 33 timed subtitles; -14.9 LUFS; -1.8 dBTP; mixed-script name and nearby words require perceptual review",
+      "release_gate": "not passed; no delivery or platform upload"
+    }
   },
-  "next_action": "Complete voice clips, test another official model within free resources, sync animation/audio, validate and record limitations. Do not publish."
+  "next_action": "Finish bounded native-model diagnostics, preserve private evidence, then only reconsider release after an independent authorized complete AV listening review and any resulting fixes."
 }
