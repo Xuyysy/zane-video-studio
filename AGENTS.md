@@ -44,3 +44,6 @@ Owner approved evaluation and setup of a compliant free cloud publishing path fo
 
 
 Latest execution environment: owner chose cloud editing and Mac-local publishing for WeChat Channels and Xiaohongshu only. Use the official Dot desktop connection and normal creator dashboards; owner grants access on Mac, completes login if needed, and keeps it online with ChatGPT open. Verify private transfer of approved media and actual platform status. No assumption of active connection or unattended capability; keep all batch approvals and no-source-URL/Channels punctuation-free titles. Cloud editing remains unchanged.
+
+
+Latest owner storage requirement: Mac is a temporary publishing terminal only. Keep all media, analytics, publishing records and project data in authorized private cloud/Notion. Download only the current necessary asset to a dedicated task temporary directory; reuse across platforms if possible. After verified transfer/submission and no active upload, remove only task-created temporary files; also clean failed/cancelled jobs when safe and retrieve originals from cloud for retries. Never delete unrelated user files, shared caches, login sessions or the sole cloud copy. Verify cleanup and record residuals; normal browser/app storage is not guaranteed zero. See WORKFLOW.md.
