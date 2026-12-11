@@ -30,3 +30,6 @@ Current phase — original-source highlight editing only: pause added-content in
 
 
 Latest owner-approved on-screen text exception: a concise top-of-frame hook may summarize the whole short clip using an accurate quote, faithful key insight, or a specific question answered by the clip. Keep it readable, unobtrusive and truthful; distinguish editorial wording from quotes, respect top UI and lower subtitle safe zones, choose duration according to the content. This does not resume narration, inserted footage, animations or other decorative labels. See latest WORKFLOW.md.
+
+
+Analytics feedback: use actual owner-provided per-platform data privately, match published versions and observation windows, separate packaging CTR from retention and engagement, and do not infer exact drop-off or causality without evidence. Favor concrete, personally relevant and counterintuitive single-topic original-audio clips; test roughly 25–45s where context allows, improve truthful top hook, pacing and payoff. No forced shortening, no added narration/inserts, no auto-publication. See WORKFLOW.md.
