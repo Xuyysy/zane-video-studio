@@ -1,0 +1,27 @@
+{
+  "task_id": "VID-20261211-002",
+  "project_id": "zane-video-studio",
+  "status": "pending",
+  "source_url": "https://www.youtube.com/watch?v=NDv2pe5dN9w",
+  "source_sha256": "",
+  "steps": [],
+  "final_mp4": null,
+  "review": null,
+  "next_action": "Read current project workflow and private creative brief, verify official source, reuse authorization and native 1080p availability, then perform research and selection. No automatic publication.",
+  "tool_selection": "Select appropriate tools autonomously; record actual evidence only.",
+  "research": {
+    "status": "pending",
+    "preliminary": "Episode metadata and transcript search results located; actual playback, source resolution and reuse authorization not independently verified."
+  },
+  "stage_checkpoints": {
+    "01_research": "pending",
+    "02_selection": "pending",
+    "03_creative": "pending",
+    "04_production": "pending",
+    "05_comparison": "pending",
+    "06_qa": "pending",
+    "07_delivery": "pending",
+    "08_manual_publication": "pending",
+    "09_review": "pending"
+  }
+}
