@@ -41,3 +41,6 @@ The first full video must be playable in Notion or via a verified private full-l
 
 
 Owner approved evaluation and setup of a compliant free cloud publishing path for Channels and Xiaohongshu. See records/publishing-setup.md. Prefer official/authorized interfaces, never enable anti-detection or bypass controls, keep sessions private, use only approved batches for any real upload, verify actual execution and persistent availability. Tool choice remains autonomous; registration is not installation or activation.
+
+
+Latest execution environment: owner chose cloud editing and Mac-local publishing for WeChat Channels and Xiaohongshu only. Use the official Dot desktop connection and normal creator dashboards; owner grants access on Mac, completes login if needed, and keeps it online with ChatGPT open. Verify private transfer of approved media and actual platform status. No assumption of active connection or unattended capability; keep all batch approvals and no-source-URL/Channels punctuation-free titles. Cloud editing remains unchanged.
