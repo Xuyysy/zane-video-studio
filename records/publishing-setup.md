@@ -68,3 +68,6 @@ Mac仅临时发布，不长期保存任何视频、封面、项目资料或平�
 - Both platform login checks returned valid in the local environment. The project uses its isolated browser runtime; credentials and machine-specific paths are intentionally omitted from this public record.
 - Each run must require explicit batch approval, respect the pause flag, match the approved batch version to the final media and copy, validate account and platform state, and prevent duplicate submissions. If any check is uncertain, stop and record the actual reason.
 - End-to-end execution on a newly approved batch, result write-back, temporary-file cleanup, and 24/72-hour metrics collection remain unverified until the first eligible batch is supplied and approved.
+
+## 最新按需触发
+以本地Codex为唯一发布端，用户明确指令「发布 批次编号」与表内本人勾选等效，不新增定时轮询。实际记录授权、唯一版本、平台账号、状态及结果；未实际上传/发布不标成功。详见WORKFLOW最新节。

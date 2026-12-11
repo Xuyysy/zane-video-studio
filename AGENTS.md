@@ -53,3 +53,6 @@ Latest retention policy: project-generated temporary media and raw analytics exp
 
 
 Latest publishing preference: unify both WeChat Channels and Xiaohongshu on the owner-authorized Mac using the ChatGPT desktop app's built-in local browser in local Work (no Chrome extension or cloud-browser publishing), with one approved-batch queue and temporary file/cleanup/Notion workflow. Verify session access separately; preserve per-platform account identity, copy fields and idempotent outcome records. Owner creates collections; Dot may only select a suitable existing collection at approved publishing time, otherwise leave unset. No creating, renaming, deleting, reordering or moving historical posts. No assumption of actual browser access or publishing success; see WORKFLOW.md.
+
+
+Latest role allocation and trigger: local Codex is the sole publisher; Dot produces and links delivery to the Notion batch. Read WORKFLOW.md latest section. An explicit owner instruction `发布 <batch ID>` is an alternative to owner checkbox approval for the exact ready batch/version and configured accounts; log actual authorization, do not fabricate owner checkbox. No new polling; respect pause/revocation and deduplicate. Bidirectional Notion relations link source and delivery tasks to batches.
