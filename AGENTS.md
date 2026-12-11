@@ -67,3 +67,5 @@ Latest execution preference: prefer a verified cloud Codex route reading authori
 Latest smart scheduling: in one authorized Codex run, upload and submit all approved items as platform-hosted scheduled posts on the selected Beijing date; verify each receipt, deduplicate, clean temporary files after acceptance, and report blocked items without silently rolling over. Do not require Codex/Mac to wait for each posting time. Space cloud experiment paused. Existing batch authorization and pause state unchanged. See latest WORKFLOW.md.
 
 Latest owner decision: self-developed automatic uploading and publishing is cancelled. The owner publishes manually or chooses an existing product. Old batch approvals do not trigger execution. Keep cloud production, delivery, historical records and 72-hour cleanup. See WORKFLOW.md.
+
+Latest manual publishing register: maintain one record per finished clip in the private Notion manual publishing database linked to production tasks. Owner publishes; never infer actual publication. Old automated publishing database is historical only. See WORKFLOW.md.
