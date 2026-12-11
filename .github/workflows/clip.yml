@@ -120,4 +120,4 @@ jobs:
           name: autoclip-${{ env.STAGE }}
           path: ${{ runner.temp }}/outputs/
           if-no-files-found: error
-          retention-days: 14
+          retention-days: 3
