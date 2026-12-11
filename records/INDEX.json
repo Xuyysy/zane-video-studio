@@ -43,7 +43,7 @@
       "task_id": "VID-20261211-003",
       "status": "in_progress",
       "checkpoint": "records/VID-20261211-003/checkpoint.json",
-      "next_action": "Complete voice clips, test another official model within free resources, sync animation/audio, validate and record limitations. Do not publish."
+      "next_action": "Private 91-second technical render saved; native model comparisons and objective QA recorded. Full perceptual listening, originality gates and owner review not passed. Do not deliver as release master or publish."
     }
   ],
   "setup": {
