@@ -38,6 +38,12 @@
       "status": "pending",
       "checkpoint": "records/VID-20261211-002/checkpoint.json",
       "next_action": "Verify official source, reuse authorization and 1080p availability; complete director research and selection before production. No automatic publication."
+    },
+    {
+      "task_id": "VID-20261211-003",
+      "status": "in_progress",
+      "checkpoint": "records/VID-20261211-003/checkpoint.json",
+      "next_action": "Complete voice clips, test another official model within free resources, sync animation/audio, validate and record limitations. Do not publish."
     }
   ],
   "setup": {
