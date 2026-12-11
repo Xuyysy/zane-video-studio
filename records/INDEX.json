@@ -26,6 +26,12 @@
       "status": "waiting_approval",
       "checkpoint": "records/VID-20261210-004/checkpoint.json",
       "next_action": "Review the 40.24-second commentary cut with a worked AI-draft verification example. No automatic publication."
+    },
+    {
+      "task_id": "VID-20261211-001",
+      "status": "waiting_approval",
+      "checkpoint": "records/VID-20261211-001/checkpoint.json",
+      "next_action": "Owner reviews complete clip 17, cover and two platform copy sets; no release until verified approval."
     }
   ],
   "setup": {
