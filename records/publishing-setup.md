@@ -1,0 +1,17 @@
+# 双平台发布工具选型与实施交接
+状态：approved_for_evaluation（用户已同意研究和按需配置；尚未在Dot环境安装、登录、测试或启用）
+范围：仅视频号、小红书，B站手动。依据最新WORKFLOW.md及私有Notion首条完整成片、封面、双平台文案的批次审批。
+## 原版候选（2026-12-11核对上游文档）
+- [social-auto-upload](https://github.com/dreammis/social-auto-upload/tree/ea113097bd14956975129f0008ecccd221d02218) MIT，GitHub 17447 stars；上游README声明两平台视频及定时发布、CLI和Skill，安装文档包含Linux/macOS环境。优先评估其可合规使用的功能，不默认安装。其安装文档依赖patchright浏览器，必须核查是否涉及规避检测；不得启用反检测或绕过平台验证功能。如不能合规使用即排除。
+  - [总入口Skill](https://github.com/dreammis/social-auto-upload/blob/ea113097bd14956975129f0008ecccd221d02218/skills/social-auto-upload/SKILL.md)
+  - [视频号Skill](https://github.com/dreammis/social-auto-upload/blob/ea113097bd14956975129f0008ecccd221d02218/skills/tencent-upload/SKILL.md)
+  - [小红书Skill](https://github.com/dreammis/social-auto-upload/blob/ea113097bd14956975129f0008ecccd221d02218/skills/xiaohongshu-upload/SKILL.md)
+  - 上游视频号Skill明确短标题、描述、话题、封面、草稿、定时参数；小红书独立登录/检查/视频上传。按原版真实帮助确认参数，勿猜测。上游功能不代表真实账号可用。
+- [MatrixMedia](https://github.com/hanliang97/MatrixMedia/tree/bae502ab8bef78488fd477c137ef4096b5e2c222) GPL-2.0，GitHub 1976 stars；Electron/CLI/HTTP/MCP，文档声称两平台发布、账号和历史查询。视频号CLI扫码、小红书需GUI首次登录；README列Windows/macOS/CLI，不保证Linux云端适配。README存在小红书规避自动化检测的功能说明，不得启用此功能或同类路径。仅考虑平台明确允许的正常方式，否则排除。
+- 官方后台备选：视频号助手 https://channels.weixin.qq.com/；小红书创作服务平台 https://creator.xiaohongshu.com/。优先核验平台授权能力及规则，不能凭开源README推定允许自动化。
+## Dot 执行任务
+1. 实际读取上游对应版本说明、许可证、依赖和安全相关代码，比较官方/获准路径、云端可用性、持久会话、双平台字段、状态回查、去重、维护成本；可自行另选更好的合规免费工具。只安装必要且安全的组件，隔离于生产剪辑和公开仓库。不得使用反检测、私有逆向API、验证码绕过或获取他人凭据。
+2. 验证可持久私有环境、账号身份和正常登录入口，首次登录由用户亲自在安全界面完成。仅请用户必要扫码/验证，不要求Mac安装，不向公开仓库、Notion或日志写入账号凭据、会话文件。
+3. 离线/只读验证Notion批次批准绑定、撤回、实际媒体文件、无来源URL及视频号无标点短标题校验、失败回查和唯一键去重。未获批准的清单不得上传或发布。
+4. 首次真实测试使用下一批用户已审核批准的首条完整成片及文案，不额外发测试作品；若允许先存草稿则区分草稿、提交审核、定时、已发布。两个平台分别确认真实作品状态，遇登录异常/风控/授权不清停止。
+5. 实测后才配置Dot自身可用的获批队列执行机制；核对每次审批、撤销、账号、去重和结果。保留现有每日选题任务，勿重复建立无关定时任务。按真实状态写回私有Notion。记录工具版本、执行环境、测试结果、限制和实际启用状态，不把登记、安装或help成功当成发布成功。
