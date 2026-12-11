@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "project_id": "zane-video-studio",
+  "task_id": "VID-20261211-003",
+  "notion_task_code": "VID-6",
+  "status": "in_progress",
+  "source": "https://www.youtube.com/watch?v=NDv2pe5dN9w",
+  "source_use": "research only; no source audio or video used",
+  "stage": {
+    "research": "original player chapter/subtitle and transcript checked; stream playback blocked; three public examples played and opening motion observed",
+    "creative": "explain difference between coding time and delivered tasks; original 10+12 vs 3+12 hypothetical",
+    "visual_experiments": {
+      "hyperframes": "0.10.34, original dual-hook 7.625 sec rendered; sample frames reviewed",
+      "remotion": "4.0.549, original 1080x1920 five-second comparison rendered and decoded",
+      "manim": "0.19.0, original 1080x1920 6.433s review queue animation rendered and decoded"
+    },
+    "voice": "Qwen3-TTS original CPU voiced common audition text; long segments in progress; alternate-model and subjective review gates not passed",
+    "final": "not finished"
+  },
+  "next_action": "Complete voice clips, test another official model within free resources, sync animation/audio, validate and record limitations. Do not publish."
+}
