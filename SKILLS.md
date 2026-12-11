@@ -1,5 +1,14 @@
 # 原版项目索引
 
+## 最新必测原创视觉工具（尚待Dot实际验证）
+
+- [HyperFrames](https://github.com/heygen-com/hyperframes)：Apache-2.0，原版README/官方Skills；免费云端CLI渲染优先，不购买托管服务。
+- [Remotion](https://github.com/remotion-dev/remotion) 与 [官方 Agent Skills](https://github.com/remotion-dev/skills)：使用原版，先核对固定版本[许可](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md)，仅在免费资格范围内实际渲染。
+- [Manim Community](https://github.com/ManimCommunity/manim)：MIT，原版官方文档及CLI，解释性动画。
+- [Motion Canvas](https://github.com/motion-canvas/motion-canvas)：后续备选，不属首轮强制三项。
+
+依WORKFLOW最新门槛，首轮三项各实际渲染与选题相关的原创场景，首条成片至少使用一个新引擎。以上是已确认的上游入口，不表示已安装、已固定版本或已测试；Dot执行时记录实际固定commit/版本、许可、真实运行证据，不自建替代项目。
+
 固定上游提交，保留原版源码、许可证及 Skill，不自研替代品。仅按需初始化子模块。
 
 | 原版项目 | 固定提交 | 角色 |
