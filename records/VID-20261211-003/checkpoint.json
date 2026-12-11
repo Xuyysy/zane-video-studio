@@ -24,7 +24,15 @@
       "video_sha256": "746bc776fcc60ae211b5287d985bfc5a91109d947499a6932bf917736c9326f1",
       "technical_qa": "full decode without error; frame samples across duration; 33 timed subtitles; -14.9 LUFS; -1.8 dBTP; mixed-script name and nearby words require perceptual review",
       "release_gate": "not passed; no delivery or platform upload"
+    },
+    "voice_models": {
+      "qwen3_tts": "Same-text WAV generated, 17.52s, CustomVoice 0.6B Apache-2.0 preset. Full production checkpoint narration created.",
+      "vox_cpm_1_5": "Same-text WAV generated, 11.68s, Apache-2.0. Normalized comparison and ASR recorded.",
+      "vox_cpm_2": "Native installed, official assets sized, local AudioVAE checkpoint missing; no WAV or designed voice.",
+      "cosy_voice": "CosyVoice3 budget blocked; first-party 300M-SFT compact resolved dependencies, SHA-verified weights loaded, native matching prompt started; 35s and 100s timeout exit 124, no WAV.",
+      "index_tts_2": "Native import advanced via isolated pinned dependencies to missing sentencepiece; official weight and authorized reference gates outstanding; no WAV.",
+      "perceptual_review": "Not supported in this session; no blind preference or full perceptual approval."
     }
   },
-  "next_action": "Finish bounded native-model diagnostics, preserve private evidence, then only reconsider release after an independent authorized complete AV listening review and any resulting fixes."
+  "next_action": "Await independent authorized perception/approval and any corrective changes; do not publish or present checkpoint as an approved release."
 }
