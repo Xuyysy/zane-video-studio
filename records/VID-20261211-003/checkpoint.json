@@ -45,6 +45,7 @@
     "spec": "1080x1920 24fps H.264 AAC, 73.792 sec, 1771 frames, 27 cues; −15 LUFS / −1.7 dBTP",
     "sha256": "f61a37448a9084cd514a04ca74acd1e8a636a2aa081fcc042f6d3388a430b52b",
     "qa": "Full technical decode, per-second frames and ASR; no human listening signoff. Qwen Vivian female CPU 12.40s, same Mandarin script, −20 LUFS, provided separately for listening.",
-    "published": false
+    "published": false,
+    "voice_review": "Delivered four same-script loudness-matched samples for user hearing: Qwen preset Uncle_Fu, VoxCPM1.5 default, Qwen Vivian 12.40s, Qwen Serena 12.24s. Vivian full ASR readback; Serena has Mandarin terminology uncertainty. Native OSS CPU inference, no cloning or paid APIs. V2 keeps Uncle_Fu pending preference."
   }
 }
