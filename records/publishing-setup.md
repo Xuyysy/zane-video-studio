@@ -27,3 +27,24 @@ Mac仅临时发布，不长期保存任何视频、封面、项目资料或平�
 
 ## 最新统一入口与合集
 用户选择两个平台共用 Mac 上 ChatGPT 桌面应用内置本地浏览器的 Work 发布入口及一套批次工作流；优先核验官方浏览器连接和用户现有会话，实际访问受限则报告，不绕过。用户自行创建合集，Dot仅匹配已有合集；不存在则留空。当前小红书本地上传入口已核验、视频号用户能登录但Dot访问失败；统一接入与真实发布待验收。
+
+
+## Mac Work 实际安装与接入检查（2026-12-11）
+
+状态：未安装、未登录、未发布；此节只记录本次实际检查，不代表发布自动化已启用。
+
+### 原版工具复核
+- 首选后续安装候选为 [social-auto-upload](https://github.com/dreammis/social-auto-upload/tree/ea113097bd14956975129f0008ecccd221d02218)：MIT，GitHub 主线命令为 `sau`，当前主线版本号 0.1.0；README、安装说明、pyproject 与三个指定 Skill 均已逐份读取。pyproject 要求 Python >=3.10,<3.13，主线固定 Patchright 1.58.2；原版 macOS 安装流程为 `uv venv`、`uv pip install -e .`、`PLAYWRIGHT_DOWNLOAD_HOST=https://npmmirror.com/mirrors/playwright patchright install chromium`，再从 `conf.example.py` 复制 `conf.py`。不需要额外购买模型 API。
+- 三个原版 Skills 当前均为 1.0.0：总入口 SHA `c9e6be269be02e09ac98625c4bcef309e523e5e9`，小红书 `c2a9a31539dd3f9db914e00bfd4e759a8c8c87fd`，视频号 `a52f5fdc43f5e62a0f394b1a3a487677f4e0fb4e`；本次已读取并按其命令流程核对。
+- 原版字段差异：上游文档明确视频号支持定时、草稿、已有合集及横/竖封面；小红书文档确认登录、状态检查和视频上传，但未在该 CLI 文档列出视频封面、定时或合集参数，不据此宣称两平台都已覆盖所有验收项。代码包含 `utils/stealth.min.js` 并在浏览器上下文初始化时加载，实际启用范围与平台规则仍需安装后源码级复查。
+- [MatrixMedia](https://github.com/hanliang97/MatrixMedia/tree/8130340d5f55e7e93d97f5dfc4ebb3020f543e3d) 最新可见版本 v0.15.7；macOS DMG、CLI、HTTP 与 MCP 能力覆盖面较宽，并列出视频号/小红书发布及统计。其许可证为 GPL-2.0，依赖 Puppeteer stealth，README 的真实 Chrome 模式明确以规避检测为目的；本项目不采用这一路径。
+- [AiToEarn](https://github.com/yikart/AiToEarn) 为高星 MIT 项目（本次 GitHub API 显示 29,224 stars），但 MCP 发布要求 API Key，Skill 标为 Proprietary；当前没有核实零成本可用的发布渠道，故不接入。
+
+### 实际环境与验收
+- Work 可见 Apple Silicon Mac、macOS 27.2；Python 3.14.4、Node 22.22.2；无 `uv`、`sau`、`matrixmedia`。当前项目执行终端可写工作目录，但网络域名解析失败；在工作目录安装 uv 的 pip 尝试因 DNS 无法连到包索引失败。Homebrew 可执行，但 `/opt/homebrew/Cellar` 不可写，故未修改系统权限、未安装半成品。
+- GitHub 与 Notion 已连接并可读；当前对项目 GitHub 的权限为 push，Notion 页面可写。本地 Chrome 可见且运行，ChatGPT、终端、访达可用。Library 直连列表可读（设置页虽显示 OpenAI Library 未安装）；文件操作限于本执行环境的工作目录，不能写入系统/用户其他目录。
+- 小红书创作服务平台实际打开后停在短信登录页面，当前未登录。视频号助手网址被 Work 站点安全策略拦截；未使用其他浏览器、命令行、扩展或网络路径重试。
+- 当前 Notion 任务总表中的视频任务仍待审核，没有可用于首次真实发布的获批批次。因此没有上传、保存草稿、设置排期或发布任何作品，也未测试封面、合集、数据采集、Mac 到期清理及平台到 Notion 的生产同步。Notion 项目页的本条技术状态同步会单独验证。
+
+### 结论与恢复条件
+当前优先安装候选仍为 social-auto-upload，但实际 CLI 与 Skills 尚未安装到 Mac；本次 Work 终端无法联网下载兼容 Python/依赖。恢复时需要具备可联网且可写的本地 Work 执行环境，再按上游文档安装并验证 `sau --help` 与两平台 `check`。小红书须由用户本人完成正常短信登录；视频号须由受支持的浏览器连接解除当前站点访问限制，禁止绕行。发布验收继续等待已获批正式批次；测试/上传不得用未批准素材代替。不得把浏览器入口可见、CLI 安装或命令启动误报为已发布。
