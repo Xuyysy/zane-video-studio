@@ -28,19 +28,22 @@ jobs:
           from ddgs import DDGS
 
           queries = [
-              'site:x.com "full interview" AI founder podcast',
-              'site:x.com "full interview" entrepreneur business billionaire',
-              'site:x.com podcast interview Sam Altman Jensen Huang Elon Musk',
-              'site:x.com 访谈 创业 孙宇晨 赵长鹏',
+              ('site:x.com "full interview"', "w"),
+              ('site:x.com a16z Sam Altman singularity', None),
+              ('site:x.com MSBIntel CZ interview', None),
+              ('site:x.com 孙宇晨 邵艾伦', None),
+              ('GitHub DDGS deedy5', None),
           ]
           out = {"observed_at": datetime.now(timezone.utc).isoformat(),
                  "source": "DDGS public web indexes, not X native API",
                  "queries": [], "leads": [], "verification": "unverified search leads only"}
           seen = set()
-          for query in queries:
-              entry = {"query": query, "results": 0, "error": None}
+          for query, window in queries:
+              entry = {"query": query, "time_limit": window, "raw_result_count": 0, "sample_domains": [], "results": 0, "error": None}
               try:
-                  rows = DDGS(timeout=12).text(query, timelimit="w", max_results=10)
+                  rows = DDGS(timeout=12).text(query, timelimit=window, max_results=10)
+                  entry["raw_result_count"] = len(rows)
+                  entry["sample_domains"] = sorted(set(urlsplit(str(r.get("href", ""))).hostname or "" for r in rows))
                   for row in rows:
                       url = str(row.get("href", ""))
                       p = urlsplit(url)
