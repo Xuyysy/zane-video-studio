@@ -1,5 +1,9 @@
 # Dot 全权导演 · 作品效果优先 · 云端制作
 
+## X检索工具真实云端验收｜2026-12-12
+
+用户明确优先选择ChatGPT可直接调用、无需本地浏览器和新增付费API的工具，可使用GitHub Actions。当前主力是ChatGPT直接公开网页搜索，围绕X原帖、名人/节目方、完整访谈和视频关键词，再交叉核实原帖与节目来源；不是X官方全量/实时检索。原版[DDGS Skill](https://github.com/deedy5/ddgs/blob/main/skills/ddgs/SKILL.md)已读取；新增[手动/变更触发的只读Actions试验](https://github.com/Xuyysy/zane-video-studio/blob/main/.github/workflows/x-public-video-search.yml)，固定ddgs 9.16.1，不用X凭据或付费API，不定时、不自动发布，日志和JSON artifact可由ChatGPT GitHub连接器直接读取，已有运行可重跑；当前连接器无新workflow_dispatch调用。首次[真实运行](https://github.com/Xuyysy/zane-video-studio/actions/runs/48949589329)成功安装、执行并导出，但4组查询均未取得X原帖，2组报告No results found；因此不能判定为可用搜索工具。第二次[诊断](https://github.com/Xuyysy/zane-video-studio/actions/runs/48949674691)增加已知帖子关键词、放宽时间和通用检索对照，结果待核查。另直接读取[Trending Hub实际数据](https://github.com/Astro2642/trending-hub/blob/main/data/trending.json)，lastUpdated 2026-12-11T21:47:53.911Z，twitter.items为空；不作为X主力。TrendRadar仅其他平台热点补充；OpenCLI与Agent-Reach因登录环境限制不作为当前ChatGPT默认。不要把技术成功当作有效搜索，不继续重复失败尝试，不增加账号权限或费用。
+
 ## 最新素材雷达｜X优先，复用成熟开源检索工具（2026-12-12）
 
 用户明确日常优先在X找热点与视频素材。先搜索X原生完整访谈、演讲、播客及高互动授权切片，同时观察名人和节目方最新动态、Explore热点、Top与Latest搜索、视频标签及中文/英文关键词；其他平台补充，不限制国内外人物和题材。优先近期24–72小时，扩大到7天及必要长尾；记录真实原帖URL、作者、发布时间、视频类型/时长、可见播放/点赞/转发/评论及观察时间，缺项不估造，区分完整视频、片段、直播回放和仅外链；按话题度、观点价值、时效、传播证据及独立切片潜力排序，与素材库去重。不以互动量单一决定质量，也不把第三方索引快照当实时X数据。
