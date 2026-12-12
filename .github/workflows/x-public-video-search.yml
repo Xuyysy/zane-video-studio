@@ -1,0 +1,75 @@
+name: X public video discovery (DDGS)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/x-public-video-search.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install upstream DDGS
+        run: python -m pip install "ddgs==9.16.1"
+      - name: Search public web indexes for X video leads
+        run: |
+          python - <<'PY'
+          import json, re, time
+          from datetime import datetime, timezone
+          from urllib.parse import urlsplit
+          from ddgs import DDGS
+
+          queries = [
+              'site:x.com "full interview" AI founder podcast',
+              'site:x.com "full interview" entrepreneur business billionaire',
+              'site:x.com podcast interview Sam Altman Jensen Huang Elon Musk',
+              'site:x.com 访谈 创业 孙宇晨 赵长鹏',
+          ]
+          out = {"observed_at": datetime.now(timezone.utc).isoformat(),
+                 "source": "DDGS public web indexes, not X native API",
+                 "queries": [], "leads": [], "verification": "unverified search leads only"}
+          seen = set()
+          for query in queries:
+              entry = {"query": query, "results": 0, "error": None}
+              try:
+                  rows = DDGS(timeout=12).text(query, timelimit="w", max_results=10)
+                  for row in rows:
+                      url = str(row.get("href", ""))
+                      p = urlsplit(url)
+                      if p.scheme != "https" or p.hostname not in ("x.com", "www.x.com", "twitter.com", "www.twitter.com"):
+                          continue
+                      match = re.search(r"/status/(\d+)", p.path)
+                      if not match:
+                          continue
+                      entry["results"] += 1
+                      post_id = match.group(1)
+                      if post_id in seen:
+                          continue
+                      seen.add(post_id)
+                      out["leads"].append({"url": "https://x.com" + p.path.split("/status/")[0] + "/status/" + post_id,
+                                           "title": str(row.get("title", ""))[:500],
+                                           "snippet": str(row.get("body", ""))[:1000],
+                                           "query": query})
+              except Exception as exc:
+                  entry["error"] = type(exc).__name__ + ": " + str(exc)[:300]
+              out["queries"].append(entry)
+              time.sleep(2)
+          out["status"] = "leads_found" if out["leads"] else "no_verified_search_leads"
+          with open("x-search-results.json", "w", encoding="utf-8") as f:
+              json.dump(out, f, ensure_ascii=False, indent=2)
+          print(json.dumps(out, ensure_ascii=False, indent=2))
+          PY
+      - name: Preserve public search results
+        uses: actions/upload-artifact@v4
+        with:
+          name: x-public-video-leads
+          path: x-search-results.json
+          retention-days: 3
