@@ -1,0 +1,33 @@
+==== stable
+stable 2026.12.06
+yt-dlp: OK
+Deno runtime OK
+metadata=1
+[debug] yt-dlp version stable@2026.12.06 from yt-dlp/yt-dlp [7912b5ffb] (zip)
+[debug] Optional libraries: certifi-2026.10.19, sqlite3-3.53.1, websockets-16.0, yt_dlp_ejs-0.9.0
+[debug] JS runtimes: deno-2.9.9
+[youtube] AMhMZsPBm-g: Downloading webpage
+[youtube] AMhMZsPBm-g: Downloading tv samsung player API JSON
+[youtube] AMhMZsPBm-g: Downloading visionos player API JSON
+ERROR: [youtube] AMhMZsPBm-g: Sign in to confirm you’re not a bot. This helps protect our community.
+==== nightly
+nightly 2026.12.10.232943
+yt-dlp: OK
+Deno runtime OK
+metadata=1
+[debug] yt-dlp version nightly@2026.12.10.232943 from yt-dlp/yt-dlp-nightly-builds [78bf75243] (zip)
+[debug] Optional libraries: certifi-2026.10.19, sqlite3-3.53.1, websockets-16.0, yt_dlp_ejs-0.9.0
+[debug] JS runtimes: deno-2.9.9
+[youtube] AMhMZsPBm-g: Downloading webpage
+[youtube] AMhMZsPBm-g: Downloading tv samsung player API JSON
+[youtube] AMhMZsPBm-g: Downloading visionos player API JSON
+ERROR: [youtube] AMhMZsPBm-g: Sign in to confirm you’re not a bot. This helps protect our community.
+==== Page-only checks
+200 text/html; charset=utf-8
+402 application/json
+==== verifier smoke test
+OBSERVED_HD_DIMENSIONS=no
+Dimensions are not proof of native resolution; verify provenance and visually inspect.
+FULL_DECODE=pass (first video and audio streams)
+SHA256=bc58171da4a7aa2648a80ccfe4a4a755bc024e01389191926db57c17782e07c6
+FAIL: requires non-cover video, audio and positive duration
