@@ -1,5 +1,9 @@
 # Dot 全权导演 · 作品效果优先 · 云端制作
 
+## 最新选题过滤｜大众吸引力优先于技术深度（2026-12-12）
+
+用户明确确认VID-8赵长鹏访谈不采用的原因是技术话题占比偏高，普通观众未必感兴趣。这是题材适配反馈，不是对人物的永久排除，也不是对剪辑画质或技术实现的评价。素材推荐前先判断非专业观众是否无需行业背景就能理解钩子、与自身利益或真实经历产生关联，并能从完整原声中获得有价值的观点。优先财富与商业逻辑、就业、创业真实故事、个人选择、人生经历、社会变化及有冲击力的反常识判断；AI与科技仍可选，但聚焦对普通人的影响、具体产品体验、实际案例，不优先密码学、基础设施、系统架构等纯专业细节。人物知名度和海外播放量不能代替选题判断。不要把技术话题强行包装成搞钱、财富或人生观点；原声不支持就淘汰。先筛独立高价值观点，再决定是否推荐整场访谈；不足五个值得剪的观点可以只推荐少量，不为数量凑题。优先X原生完整视频和真实高互动片段，国内外均可。继续遵守事实、授权、完整论述及最新增强版制作要求。
+
 ## X检索工具真实云端验收｜2026-12-12
 
 用户明确优先选择ChatGPT可直接调用、无需本地浏览器和新增付费API的工具，可使用GitHub Actions。当前主力是ChatGPT直接公开网页搜索，围绕X原帖、名人/节目方、完整访谈和视频关键词，再交叉核实原帖与节目来源；不是X官方全量/实时检索。原版[DDGS Skill](https://github.com/deedy5/ddgs/blob/main/skills/ddgs/SKILL.md)已读取；新增[手动/变更触发的只读Actions试验](https://github.com/Xuyysy/zane-video-studio/blob/main/.github/workflows/x-public-video-search.yml)，固定ddgs 9.16.1，不用X凭据或付费API，不定时、不自动发布，日志和JSON artifact可由ChatGPT GitHub连接器直接读取，已有运行可重跑；当前连接器无新workflow_dispatch调用。首次[真实运行](https://github.com/Xuyysy/zane-video-studio/actions/runs/48949589329)成功安装、执行并导出，但4组查询均未取得X原帖，2组报告No results found；因此不能判定为可用搜索工具。第二次[诊断](https://github.com/Xuyysy/zane-video-studio/actions/runs/48949674691)已完成：5组查询含1组通用对照，`site:x.com MSBIntel CZ interview` 返回10个原始结果、3条X原帖链接（2129997001723154910、2130603360655134989、2129996928813617245），通用对照返回7项；宽泛近7天完整访谈查询10个原始结果但无可解析X URL，Sam Altman与中文孙宇晨组合均无结果。说明DDGS适合指定人物/节目方的补充搜索，尚不足以独立承担每日热点雷达；3条仅索引线索，未证实媒体类型、时长、授权和可获取性。今后按需重跑已有Actions、读取真实日志与结果，主力仍为ChatGPT直接公开网页搜索，不启用定时任务。另直接读取[Trending Hub实际数据](https://github.com/Astro2642/trending-hub/blob/main/data/trending.json)，lastUpdated 2026-12-11T21:47:53.911Z，twitter.items为空；不作为X主力。TrendRadar仅其他平台热点补充；OpenCLI与Agent-Reach因登录环境限制不作为当前ChatGPT默认。不要把技术成功当作有效搜索，不继续重复失败尝试，不增加账号权限或费用。
