@@ -1,0 +1,81 @@
+{
+  "task_id": "VID-4-12",
+  "version": "v1",
+  "assets": [
+    {
+      "id": "A01",
+      "kind": "interview_video",
+      "url": "https://x.com/Timcast/status/2129742690116149433",
+      "alternate": "https://www.youtube.com/watch?v=JtqP8AufO64&t=1260s",
+      "role": "唯一主访谈引用；复用原项目合法文件优先",
+      "source_window_hint": "21:00–23:20",
+      "anchor": "upload yourself to the computer",
+      "rights_status": "需确认既有授权覆盖本次二创；未在当前聊天下载或播放",
+      "fallback": "无合法原声则标阻塞，不以假配音/纯动画替代合格成片"
+    },
+    {
+      "id": "A02",
+      "kind": "transcript_reference",
+      "url": "https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/main/TIM-POOL/context/Tim_Pool_Elon_Musk_Transcript_Clean.html",
+      "role": "实际读取的第三方转写，辅助查找原声",
+      "rights_status": "只作内部定位，勿大段复制；不能代替实际音轨"
+    },
+    {
+      "id": "A03",
+      "kind": "research_reference",
+      "url": "https://www.nature.com/articles/s41586-025-09127-3",
+      "demo_reference": "https://www.youtube.com/watch?v=JQEXpsjK40g",
+      "role": "2025 ALS脑机接口语音解码；原创示意",
+      "rights_status": "论文摘要事实可转述；临床影像未确认复用许可",
+      "fallback": "原创信号解码动画"
+    },
+    {
+      "id": "A04",
+      "kind": "research_reference",
+      "url": "https://www.nature.com/articles/s41591-026-04414-6",
+      "role": "2026实际日常电脑使用；原创研究卡和图标",
+      "rights_status": "事实可转述；附带媒体未确认复用许可",
+      "fallback": "原创光标与聊天界面示意，不伪造真实患者画面"
+    },
+    {
+      "id": "A05",
+      "kind": "open_access_visual_candidate",
+      "url": "https://www.nature.com/articles/s41586-024-07558-y",
+      "media_candidate": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41586-024-07558-y/MediaObjects/41586_2024_7558_MOESM6_ESM.mp4",
+      "role": "Supplementary Video 1 全脑神经元渲染或 Fig.1；真实论文视觉",
+      "rights_status": "论文 CC BY 4.0，排除单独注明第三方素材；具体媒体署名仍须核实；媒体未下载/审看",
+      "credit": "Dorkenwald et al., Nature 634 (2024), DOI 10.1038/s41586-024-07558-y; CC BY 4.0 https://creativecommons.org/licenses/by/4.0/; 标注实际裁剪/改编",
+      "fallback": "原创抽象神经网络示意 + 已核实数字，不冒充数据重建"
+    },
+    {
+      "id": "A06",
+      "kind": "research_reference",
+      "urls": [
+        "https://mcgovern.mit.edu/2026/09/02/can-and-should-consciousness-be-uploaded-to-a-machine/",
+        "https://plato.stanford.edu/entries/identity-personal/"
+      ],
+      "role": "研究边界及身份思想实验依据；不使用网页截图或原文长段",
+      "rights_status": "事实与观点自主转述"
+    },
+    {
+      "id": "A07",
+      "kind": "original_render_required",
+      "role": "使用已验证HyperFrames/Remotion/Manim制作原创矢量图形、解码、城市地图、身份分支动画",
+      "rights_status": "独立原创示意；生成素材按平台实际要求标识",
+      "notes": "按 DESIGN.md；不是已渲染素材。"
+    },
+    {
+      "id": "A08",
+      "kind": "voice",
+      "role": "合法中文通用旁白预设；真实原访谈音轨另保留",
+      "rights_status": "核实项目现有旁白授权覆盖本条，不克隆名人；如无许可或可用音轨标明阻塞"
+    },
+    {
+      "id": "A09",
+      "kind": "music_optional",
+      "role": "合法授权音乐或自制音效；无合适音乐则无配乐",
+      "rights_status": "按实际文件核查许可，不新增付费服务"
+    }
+  ],
+  "verification": "实际媒体均未打包；URL为已定位来源或研究入口，媒体许可及下载状态见每项；禁止虚构已取得文件。"
+}

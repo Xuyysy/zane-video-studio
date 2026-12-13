@@ -1,0 +1,169 @@
+{
+  "project_id": "zane-video-studio",
+  "task_id": "VID-4-12",
+  "version": "v1",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps_hint": 30
+  },
+  "duration_reference_seconds": 155,
+  "duration_policy": "2–3分钟为创意区间，以下时间只是分镜预算；先根据实测原声/旁白长度重排，不拉伸原声，不强删内容。",
+  "script": "SCRIPT.md",
+  "scenes": [
+    {
+      "id": "S01",
+      "script_ref": "N01",
+      "reference_start_s": 0,
+      "reference_end_s": 11,
+      "visual": "原创双身份轮廓+屏幕分身",
+      "on_screen": "复制意识 = 永生？",
+      "asset_ids": [
+        "A07"
+      ],
+      "notes": "开头A；B用文件备份动画与替换旁白；先渲两版短预览"
+    },
+    {
+      "id": "S02",
+      "script_ref": "N02",
+      "reference_start_s": 11,
+      "reference_end_s": 21,
+      "visual": "原访谈真实人物画面或真实授权截帧，叠简洁身份栏",
+      "on_screen": "马斯克｜Tim Pool 访谈",
+      "asset_ids": [
+        "A01"
+      ],
+      "notes": "先确认原片真实画面/授权；中文讲解覆盖，不让原声抢声"
+    },
+    {
+      "id": "S03",
+      "script_ref": "Q01",
+      "reference_start_s": 21,
+      "reference_end_s": 41,
+      "visual": "全屏真人原声，必要的提问/前提/限定；逐句中文字幕",
+      "on_screen": "技术持续进步的假设",
+      "asset_ids": [
+        "A01",
+        "A02"
+      ],
+      "notes": "参考源21:00–23:20；实际入出点由锚点局部校对；此20秒非锁定"
+    },
+    {
+      "id": "S04",
+      "script_ref": "N03",
+      "reference_start_s": 41,
+      "reference_end_s": 50,
+      "visual": "抽象脑轮廓、信号脉冲、电脑与声波图标",
+      "on_screen": "特定脑信号 → 特定输出",
+      "asset_ids": [
+        "A03",
+        "A07"
+      ],
+      "notes": "示意，非患者真人画面"
+    },
+    {
+      "id": "S05",
+      "script_ref": "N04",
+      "reference_start_s": 50,
+      "reference_end_s": 70,
+      "visual": "分两张研究卡：2025语音解码 / 2026日常电脑操作；图标动作与旁白同步",
+      "on_screen": "Nature 2025｜Nature Medicine 2026",
+      "asset_ids": [
+        "A03",
+        "A04",
+        "A07"
+      ],
+      "notes": "事实可用；原始患者影像仅另行核验许可才使用"
+    },
+    {
+      "id": "S06",
+      "script_ref": "N05",
+      "reference_start_s": 70,
+      "reference_end_s": 80,
+      "visual": "一条消息从手机卡片弹出，另一侧记忆/经历卡片仍隐藏",
+      "on_screen": "读取信息 ≠ 复制整个大脑",
+      "asset_ids": [
+        "A07"
+      ],
+      "notes": "原创类比，不伪装科学实验"
+    },
+    {
+      "id": "S07",
+      "script_ref": "N06",
+      "reference_start_s": 80,
+      "reference_end_s": 97,
+      "visual": "果蝇剪影、真实连接图谱（许可通过才用）或抽象神经网络；静态地图转城市流动",
+      "on_screen": "约14万神经元｜5000多万突触",
+      "asset_ids": [
+        "A05",
+        "A07"
+      ],
+      "notes": "真实果蝇图谱和抽象示意明确区分；给出CC BY署名"
+    },
+    {
+      "id": "S08",
+      "script_ref": "N07",
+      "reference_start_s": 97,
+      "reference_end_s": 111,
+      "visual": "结构网络和动态脉冲分层；再切抽象数字人轮廓",
+      "on_screen": "模拟行为 ≠ 已证明体验延续",
+      "asset_ids": [
+        "A06",
+        "A07"
+      ],
+      "notes": "问题未解决，不作绝对否定"
+    },
+    {
+      "id": "S09",
+      "script_ref": "N08",
+      "reference_start_s": 111,
+      "reference_end_s": 124,
+      "visual": "原人物与电脑里两个分支，复制共享记忆卡片，时间线出现不同经历",
+      "on_screen": "思想实验：两个数字版本",
+      "asset_ids": [
+        "A07"
+      ],
+      "notes": "清楚标注假设"
+    },
+    {
+      "id": "S10",
+      "script_ref": "N09",
+      "reference_start_s": 124,
+      "reference_end_s": 133,
+      "visual": "现实人物保持原位，双时间线逐渐分开，停在问号",
+      "on_screen": "哪一个是你？",
+      "asset_ids": [
+        "A06",
+        "A07"
+      ],
+      "notes": "不模拟伤害或真实人体试验"
+    },
+    {
+      "id": "S11",
+      "script_ref": "N10",
+      "reference_start_s": 133,
+      "reference_end_s": 146,
+      "visual": "三层概念依次显现：解码 / 模拟 / 主观延续；末层留问号",
+      "on_screen": "尚未验证完整人类意识上传",
+      "asset_ids": [
+        "A03",
+        "A05",
+        "A06",
+        "A07"
+      ],
+      "notes": "保留未知，不预测实现日期"
+    },
+    {
+      "id": "S12",
+      "script_ref": "N11",
+      "reference_start_s": 146,
+      "reference_end_s": 155,
+      "visual": "抽象家庭对话框与数字轮廓，淡入一句问题，自然留白收束",
+      "on_screen": "你认为自己还活着吗？",
+      "asset_ids": [
+        "A07"
+      ],
+      "notes": "结尾与钩子呼应，不单独插结束广告"
+    }
+  ]
+}
