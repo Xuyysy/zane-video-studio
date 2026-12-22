@@ -1,0 +1,29 @@
+{
+  "task_id": "VID-20261222-001",
+  "status": "pending",
+  "source_url": "",
+  "source_sha256": "5ac7359d1ed1b8b6e5437c23b3d77007e8f4dcf9c4afad70576ae65b8d35dfe3",
+  "steps": [
+    {
+      "project": "zane-video-studio",
+      "status": "pending",
+      "environment": null,
+      "upstream_commit": null,
+      "version": "Dot_20条视频号爆款制作执行包.zip",
+      "command_or_tool": "ChatGPT Library delivery",
+      "selection_reason": "User requested all 20 new candidates (10 domestic, 10 Elon Musk) be handed to Dot as one implementation package.",
+      "run_url": null,
+      "input_artifact": "Library: libfile_2f69c473bc04819187ebb09cdaa7d3be",
+      "output_artifacts": [
+        "/AI视频剪辑/Dot_20条视频号爆款制作执行包.zip"
+      ],
+      "validation": "ZIP CRC integrity passed; 5 files included. Library upload verified. Notion task VID-41 created with status 待处理. No Dot execution or MP4 output claimed.",
+      "blocker": null
+    }
+  ],
+  "final_mp4": null,
+  "review": null,
+  "next_action": "Dot reads the Library package and current GitHub/Notion project rules; checks source availability and overlap with VID-39/VID-40; then begins the 20-item batch and records actual per-item checkpoints. Do not mark in_progress until execution actually starts.",
+  "tool_selection": "No production tools selected or executed yet.",
+  "research": "Candidate package contains DOM-01–DOM-10 and MUSK-01–MUSK-10. Candidate URLs/hooks are creative leads, not proof of source access, original wording, timestamps or reuse rights. Current project rule: ChatGPT director, Dot implementation only; WeChat Channels only; user-facing delivery MP4, WeChat copy and cover; no automatic publication. Existing VID-39 M1220 and VID-40 CN1220 are already delivered and awaiting review; this batch is separate."
+}
