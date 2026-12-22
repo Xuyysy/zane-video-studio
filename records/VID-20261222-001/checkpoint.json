@@ -33,7 +33,7 @@
   ],
   "final_mp4": null,
   "review": null,
-  "next_action": "Continue nine production candidates; preserve DOM01 source hold. Ten actual completed clips registered privately. No automatic publication.",
+  "next_action": "Four candidates remain in render/QC, one source hold. Fifteen exports individually verified and registered privately; no publication.",
   "tool_selection": "No production tools selected or executed yet.",
   "research": "Candidate package contains DOM-01–DOM-10 and MUSK-01–MUSK-10. Candidate URLs/hooks are creative leads, not proof of source access, original wording, timestamps or reuse rights. Current project rule: ChatGPT director, Dot implementation only; WeChat Channels only; user-facing delivery MP4, WeChat copy and cover; no automatic publication. Existing VID-39 M1220 and VID-40 CN1220 are already delivered and awaiting review; this batch is separate.",
   "clips": [
@@ -49,7 +49,7 @@
         "h264"
       ],
       "asset_sha256": "dcb12562d78776df9676a5155fa4677f4faa3e38458de62ec50f7bce3c80c74f",
-      "validation": "同场2023年英首相苏纳克与马斯克真实原声；H1互动8.40–13.36秒；手机预览二次校验标题上方安全区；两个Pexels实拍；非既成事实。；最终ZIP CRC及完整解码通过。",
+      "validation": "同场2023年英首相苏纳克与马斯克真实原声；H1互动8.40–13.36秒；手机预览二次校验标题上方安全区；两个Pexels实拍；非既成事实。；ZIP CRC及完整解码通过。",
       "rights": "Owner confirmed current batch materials authorized; traceable sources recorded privately.",
       "published": false
     },
@@ -65,7 +65,7 @@
         "h264"
       ],
       "asset_sha256": "a8e9ab128a53daa284908caa04467b2cedfdba6da591b39f01c01cf19e7db42d",
-      "validation": "CGTN同场1080p真实原声，H1 5.933–10.493秒；两段Pexels授权实拍，明确资料画面；修订字幕将得州商业运营表述限定为特斯拉公司，不冒称特定车型已部署；最终手机预览/声音相关校验通过。；最终ZIP CRC及完整解码通过。",
+      "validation": "CGTN同场1080p真实原声，H1 5.933–10.493秒；两段Pexels授权实拍，明确资料画面；修订字幕将得州商业运营表述限定为特斯拉公司，不冒称特定车型已部署；最终手机预览/声音相关校验通过。；ZIP CRC及完整解码通过。",
       "rights": "Owner confirmed current batch materials authorized; traceable sources recorded privately.",
       "published": false
     },
@@ -81,7 +81,7 @@
         "h264"
       ],
       "asset_sha256": "b579f75eef68a512f829325fd60ac039d114fe6e045f46cb59019e695c7de889",
-      "validation": "2024-01-24 央视云顶对话真实480×270原声 https://finance.cctv.cn/2024/01/24/VIDEsQpCMCfEcA4YwdW8SxpP240124.shtml；开场 1126.00–1135.24s，H1 9.24–14.68s，后续1161.88–1183.64/1191.28–1202.44；同节目真实研发/组件B-roll 两段与后补组件画面1171.26–1174.34；主标题/人物裁切修订后手机复核，音轨 MD5 前后完全一致，ASR逐句、映射复核，全解码。用户本批授权。；最终ZIP CRC及完整解码通过。",
+      "validation": "2024-01-24 央视云顶对话真实480×270原声 https://finance.cctv.cn/2024/01/24/VIDEsQpCMCfEcA4YwdW8SxpP240124.shtml；开场 1126.00–1135.24s，H1 9.24–14.68s，后续1161.88–1183.64/1191.28–1202.44；同节目真实研发/组件B-roll 两段与后补组件画面1171.26–1174.34；主标题/人物裁切修订后手机复核，音轨 MD5 前后完全一致，ASR逐句、映射复核，全解码。用户本批授权。；ZIP CRC及完整解码通过。",
       "rights": "Owner confirmed current batch materials authorized; traceable sources recorded privately.",
       "published": false
     },
@@ -97,7 +97,7 @@
         "h264"
       ],
       "asset_sha256": "3505479a1e9f62cf128cf7557bbbc71ee74911b07ea15bdad46bf006d3ac163d",
-      "validation": "央视2022原声，原片480×270、竖屏真实重构；历史五年亏损预案限定明确；H1 2.700–9.980秒，两段授权实拍；最终修正CFR30双流零起点，声音波形、ASR内嵌字幕和19帧手机画面复核。；最终ZIP CRC及完整解码通过。",
+      "validation": "央视2022原声，原片480×270、竖屏真实重构；历史五年亏损预案限定明确；H1 2.700–9.980秒，两段授权实拍；最终修正CFR30双流零起点，声音波形、ASR内嵌字幕和19帧手机画面复核。；ZIP CRC及完整解码通过。",
       "rights": "Owner confirmed current batch materials authorized; traceable sources recorded privately.",
       "published": false
     },
@@ -113,7 +113,7 @@
         "h264"
       ],
       "asset_sha256": "d474eef86c397d43cca4a6e8e53597c6b39d770dd695654f1b3f447743b54794",
-      "validation": "同场《经济学人》2026年7月原声，720方形采访转载原片裁为9:16；预测五年非既成事实，保留原声限定。H1 9.3–16.02秒；两个授权实拍。原声/旁白/成片实际ASR、手机画幅、标题全帧和完整解码均复核，保留源视频少量英文字幕。；最终ZIP CRC及完整解码通过。",
+      "validation": "同场《经济学人》2026年7月原声，720方形采访转载原片裁为9:16；预测五年非既成事实，保留原声限定。H1 9.3–16.02秒；两个授权实拍。原声/旁白/成片实际ASR、手机画幅、标题全帧和完整解码均复核，保留源视频少量英文字幕。；ZIP CRC及完整解码通过。",
       "rights": "Owner confirmed current batch materials authorized; traceable sources recorded privately.",
       "published": false
     },
@@ -129,7 +129,7 @@
         "h264"
       ],
       "asset_sha256": "4d4997ea47f8b01500f1920e8373c27fef95d572eed0d4f2d5fce23fcbfc0ac0",
-      "validation": "CGTN同场1080p真实原声；准确保留通识与提问技能语境；H1 5.333–9.973秒；两段Pexels授权教室实拍，手机画幅修订后通过；波形/ASR与最终音轨对照，完整解码。；最终ZIP CRC及完整解码通过。",
+      "validation": "CGTN同场1080p真实原声；准确保留通识与提问技能语境；H1 5.333–9.973秒；两段Pexels授权教室实拍，手机画幅修订后通过；波形/ASR与最终音轨对照，完整解码。；ZIP CRC及完整解码通过。",
       "rights": "Owner confirmed current batch materials authorized; traceable sources recorded privately.",
       "published": false
     },
@@ -145,7 +145,7 @@
         "h264"
       ],
       "asset_sha256": "9a29f7e3f93168e77052a6d6d0a2c4ae5dba6f8cac19b6838e7d4b709d729cb9",
-      "validation": "重庆卫视《共同说》2025-12-08，证券时报公播 https://www.stcn.com/live/video-detail/18960.html ，真实人物原声 0–4.64 和20.28–36.43s；修订版 H1 提问 14.08s 完成，早于15.154秒中点；Pexels 38725025、6794227；手机预览去除底部旧字幕碎片，完整解码、实际混音ASR及波形比对；个人观点不做收益承诺。；最终ZIP CRC及完整解码通过。",
+      "validation": "重庆卫视《共同说》2025-12-08，证券时报公播 https://www.stcn.com/live/video-detail/18960.html ，真实人物原声 0–4.64 和20.28–36.43s；修订版 H1 提问 14.08s 完成，早于15.154秒中点；Pexels 38725025、6794227；手机预览去除底部旧字幕碎片，完整解码、实际混音ASR及波形比对；个人观点不做收益承诺。；ZIP CRC及完整解码通过。",
       "rights": "Owner confirmed current batch materials authorized; traceable sources recorded privately.",
       "published": false
     },
@@ -161,7 +161,7 @@
         "h264"
       ],
       "asset_sha256": "7d1f1b07d4948bfd39829c4ce40e6b46d84475b5461024e07c0eb26469b85235",
-      "validation": "央视财经《云顶对话》2024-12-05官方 https://finance.cctv.cn/2024/12/05/VIDE9NhDlH4KEDjz3CQteC8f241205.shtml ，原声0–2.03和9.92–28.04，H1互动8.40s前完成；Pexels实拍13929839和6324569标场景示意。输出完整解码、ASR对照原片字幕、实际波形、手机画幅审查；用户授权。；最终ZIP CRC及完整解码通过。",
+      "validation": "央视财经《云顶对话》2024-12-05官方 https://finance.cctv.cn/2024/12/05/VIDE9NhDlH4KEDjz3CQteC8f241205.shtml ，原声0–2.03和9.92–28.04，H1互动8.40s前完成；Pexels实拍13929839和6324569标场景示意。输出完整解码、ASR对照原片字幕、实际波形、手机画幅审查；用户授权。；ZIP CRC及完整解码通过。",
       "rights": "Owner confirmed current batch materials authorized; traceable sources recorded privately.",
       "published": false
     },
@@ -177,7 +177,7 @@
         "h264"
       ],
       "asset_sha256": "160a4dc655f8175f5f53d40f584f085ca6a95f55b300548b8545909670ab5aa8",
-      "validation": "2026-03-22中国发展高层论坛现场，中新网 https://www.chinanews.com/cj/shipin/cns-d/2026/03-23/news1049628.shtml ，原声15.78–46.96s，H1插在25.87源位置，成片15.56s互动结束（中点18.276）；Pexels实拍5532764/32386620。最终音画CFR30双流零起点后复查，AAC与前版字节相同；全片ASR、波形、手机画幅和完整解码通过；本批授权。；最终ZIP CRC及完整解码通过。",
+      "validation": "2026-03-22中国发展高层论坛现场，中新网 https://www.chinanews.com/cj/shipin/cns-d/2026/03-23/news1049628.shtml ，原声15.78–46.96s，H1插在25.87源位置，成片15.56s互动结束（中点18.276）；Pexels实拍5532764/32386620。最终音画CFR30双流零起点后复查，AAC与前版字节相同；全片ASR、波形、手机画幅和完整解码通过；本批授权。；ZIP CRC及完整解码通过。",
       "rights": "Owner confirmed current batch materials authorized; traceable sources recorded privately.",
       "published": false
     },
@@ -193,14 +193,94 @@
         "h264"
       ],
       "asset_sha256": "7856a17f8e9d9b6493aeeaa9320571baa352dc014c651727fe91f1fe5fc826f0",
-      "validation": "CGTN同场访谈，独立追问少数科技巨头控制资源问题，非虚构原问题；真实原声来源916.27–922.82、878.87–897.01、897.57–903.69、925.91–931.58，H1 6.567–14.887秒，Pexels 16938947/32386618。具备事实边界、真实问答、前半互动、音画零起点、全解码、1345帧标题及手机画幅QA。；最终ZIP CRC及完整解码通过。",
+      "validation": "CGTN同场访谈，独立追问少数科技巨头控制资源问题，非虚构原问题；真实原声来源916.27–922.82、878.87–897.01、897.57–903.69、925.91–931.58，H1 6.567–14.887秒，Pexels 16938947/32386618。具备事实边界、真实问答、前半互动、音画零起点、全解码、1345帧标题及手机画幅QA。；ZIP CRC及完整解码通过。",
+      "rights": "Owner confirmed current batch materials authorized; traceable sources recorded privately.",
+      "published": false
+    },
+    {
+      "id": "MUSK-06",
+      "status": "verified_export_saved_privately",
+      "duration": 26.933008,
+      "frames": 807,
+      "render": [
+        1080,
+        1920,
+        "30/1",
+        "h264"
+      ],
+      "asset_sha256": "9779e603642fa4eb578b9c6cf8c70482a7ec01a4cedb272fdd66895d6f4c6495",
+      "validation": "CGTN同场官方1080p采访原声，本人出镜开场，源81.43–85.97及104.07–121.99；H1 4.54–8.70秒；两段Pexels6450803/4482361真实实拍标资料画面；前半问答、ASR/波形、手机画面、全解码和标题检查完成。；ZIP CRC及完整解码通过。",
+      "rights": "Owner confirmed current batch materials authorized; traceable sources recorded privately.",
+      "published": false
+    },
+    {
+      "id": "DOM-07",
+      "status": "verified_export_saved_privately",
+      "duration": 29.266667,
+      "frames": 878,
+      "render": [
+        1080,
+        1920,
+        "30/1",
+        "h264"
+      ],
+      "asset_sha256": "845236c29bb810d8692db2b37ccc27ac1f89d4e0d8b12671dc2c42e11cbdf545",
+      "validation": "第一财经《改变世界》原声，用户指定BV1SUeoz1EjP，852×480；同场源109.80–116.12、116.18–131.63，H1 6.333–13.773；前半互动、两个相关授权实拍、CFR30零起点、实际ASR与波形、11手机样本和完整解码；结尾原片自然淡出但标题不消失。；ZIP CRC及完整解码通过。",
+      "rights": "Owner confirmed current batch materials authorized; traceable sources recorded privately.",
+      "published": false
+    },
+    {
+      "id": "DOM-09",
+      "status": "verified_export_saved_privately",
+      "duration": 36.533333,
+      "frames": 1096,
+      "render": [
+        1080,
+        1920,
+        "30/1",
+        "h264"
+      ],
+      "asset_sha256": "ce32984898d68e866d59deccb436a34d86b8ea03b04d268e46747d87f5b6c05a",
+      "validation": "央视网《云顶对话》2022同场官方BV1nV4y1M7W2 852×480，用五音窗同央视短版交叉核对；H1 4.400–11.533，两段授权工厂真实实拍标示非小米现场；真实原声、历史 context、CFR30双流零起点、实际ASR与波形、20手机样本及全解码。；ZIP CRC及完整解码通过。",
+      "rights": "Owner confirmed current batch materials authorized; traceable sources recorded privately.",
+      "published": false
+    },
+    {
+      "id": "MUSK-05",
+      "status": "verified_export_saved_privately",
+      "duration": 46.638,
+      "frames": 1399,
+      "render": [
+        1080,
+        1920,
+        "30/1",
+        "h264"
+      ],
+      "asset_sha256": "f1cb67aa4788090c60e11eb846fc91ddabb6faf807c4e013f2f1af9273ae3b43",
+      "validation": "CMG/CGTN同場官方原聲774–783.20s预测普遍高收入开场，757.75–772.60/784.70–800.22s解释机器人生产率。H1 9.20–16.24s；两Pexels实拍32386624/32386529，标题1399帧检查、音视频零起点、最终ASR与手机画幅复查，完整解码。与MUSK04的资源控制问答使用不同原声区间；预测不冒充收入兑现。；ZIP CRC及完整解码通过。",
+      "rights": "Owner confirmed current batch materials authorized; traceable sources recorded privately.",
+      "published": false
+    },
+    {
+      "id": "DOM-06",
+      "status": "verified_export_saved_privately",
+      "duration": 26.4,
+      "frames": 792,
+      "render": [
+        1080,
+        1920,
+        "30/1",
+        "h264"
+      ],
+      "asset_sha256": "2a021f876c30107501c4f02ce7d6d4f6fedf1a9c4004dc5d0d415a96c6de98c7",
+      "validation": "央视《对话·五十年：一片玻璃的答案》2026-12-12官方本人同场原声，开启于32.68–37.31，真实供应商38/34年案例及品控结语，H1 4.633–11.033秒，两个Pexels工业实拍。此前历史拼接素材已淘汰；最新480×270原件竖切1080p，CFR30音视频零起点，实际H1 ASR及波形，14手机样本和全解码核验。；ZIP CRC及完整解码通过。",
       "rights": "Owner confirmed current batch materials authorized; traceable sources recorded privately.",
       "published": false
     },
     {
       "id": "DOM-01",
       "status": "source_blocked",
-      "reason": "Supplied CDN timed out; same-event official video mirror storyboard only, direct legacy video and short version unavailable; no authentic synchronized speaking-video bytes. No fabricated result."
+      "reason": "Supplied CDN timed out; official same-event mirror storyboard only, legacy and short video inaccessible; no actual on-camera speech A/V. No fabricated result."
     }
   ]
 }
