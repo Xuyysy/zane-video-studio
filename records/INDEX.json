@@ -49,7 +49,7 @@
       "task_id": "VID-20261222-001",
       "status": "pending",
       "checkpoint": "records/VID-20261222-001/checkpoint.json",
-      "next_action": "Dot reads Library package and starts the new 20-item batch; do not claim production started until confirmed."
+      "next_action": "Dot verifies original source, timestamps, rights, quality and historical overlap for all 20 candidates; ChatGPT then issues final director cards; Dot implements only after receiving each card."
     }
   ],
   "setup": {
