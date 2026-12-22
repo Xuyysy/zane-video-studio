@@ -44,6 +44,12 @@
       "status": "waiting_approval",
       "checkpoint": "records/VID-20261211-003/checkpoint.json",
       "next_action": "Await the user's listening and review of V2. No platform submission or automatic publishing."
+    },
+    {
+      "task_id": "VID-20261222-001",
+      "status": "pending",
+      "checkpoint": "records/VID-20261222-001/checkpoint.json",
+      "next_action": "Dot reads Library package and starts the new 20-item batch; do not claim production started until confirmed."
     }
   ],
   "setup": {
