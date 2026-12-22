@@ -33,7 +33,57 @@
   ],
   "final_mp4": null,
   "review": null,
-  "next_action": "Implement all twenty in parallel, verifying source/audio/rights and every actual export before delivery. No individual director-card approval pauses under the latest user instruction. Continue the rest if one clip is blocked. No automatic publication.",
+  "next_action": "Continue remaining 17 candidates; verified clips preserved privately and individually registered in Notion. No automatic publication.",
   "tool_selection": "No production tools selected or executed yet.",
-  "research": "Candidate package contains DOM-01–DOM-10 and MUSK-01–MUSK-10. Candidate URLs/hooks are creative leads, not proof of source access, original wording, timestamps or reuse rights. Current project rule: ChatGPT director, Dot implementation only; WeChat Channels only; user-facing delivery MP4, WeChat copy and cover; no automatic publication. Existing VID-39 M1220 and VID-40 CN1220 are already delivered and awaiting review; this batch is separate."
+  "research": "Candidate package contains DOM-01–DOM-10 and MUSK-01–MUSK-10. Candidate URLs/hooks are creative leads, not proof of source access, original wording, timestamps or reuse rights. Current project rule: ChatGPT director, Dot implementation only; WeChat Channels only; user-facing delivery MP4, WeChat copy and cover; no automatic publication. Existing VID-39 M1220 and VID-40 CN1220 are already delivered and awaiting review; this batch is separate.",
+  "clips": [
+    {
+      "id": "MUSK-01",
+      "status": "verified_export_saved_privately",
+      "duration": 43.1,
+      "frames": 1293,
+      "render": [
+        1080,
+        1920,
+        "30/1",
+        "h264"
+      ],
+      "asset_sha256": "dcb12562d78776df9676a5155fa4677f4faa3e38458de62ec50f7bce3c80c74f",
+      "validation": "同场2023年英首相苏纳克与马斯克真实原声；H1互动8.40–13.36秒；手机预览二次校验标题上方安全区；两个Pexels实拍；非既成事实。；最终ZIP CRC及完整解码通过。",
+      "rights": "Owner confirmed current batch materials authorized; traceable sources recorded privately.",
+      "published": false
+    },
+    {
+      "id": "MUSK-07",
+      "status": "verified_export_saved_privately",
+      "duration": 27.470646,
+      "frames": 823,
+      "render": [
+        1080,
+        1920,
+        "30/1",
+        "h264"
+      ],
+      "asset_sha256": "a8e9ab128a53daa284908caa04467b2cedfdba6da591b39f01c01cf19e7db42d",
+      "validation": "CGTN同场1080p真实原声，H1 5.933–10.493秒；两段Pexels授权实拍，明确资料画面；修订字幕将得州商业运营表述限定为特斯拉公司，不冒称特定车型已部署；最终手机预览/声音相关校验通过。；最终ZIP CRC及完整解码通过。",
+      "rights": "Owner confirmed current batch materials authorized; traceable sources recorded privately.",
+      "published": false
+    },
+    {
+      "id": "DOM-03",
+      "status": "verified_export_saved_privately",
+      "duration": 47.640333,
+      "frames": 1426,
+      "render": [
+        1080,
+        1920,
+        "3565/119",
+        "h264"
+      ],
+      "asset_sha256": "b579f75eef68a512f829325fd60ac039d114fe6e045f46cb59019e695c7de889",
+      "validation": "2024-01-24 央视云顶对话真实480×270原声 https://finance.cctv.cn/2024/01/24/VIDEsQpCMCfEcA4YwdW8SxpP240124.shtml；开场 1126.00–1135.24s，H1 9.24–14.68s，后续1161.88–1183.64/1191.28–1202.44；同节目真实研发/组件B-roll 两段与后补组件画面1171.26–1174.34；主标题/人物裁切修订后手机复核，音轨 MD5 前后完全一致，ASR逐句、映射复核，全解码。用户本批授权。；最终ZIP CRC及完整解码通过。",
+      "rights": "Owner confirmed current batch materials authorized; traceable sources recorded privately.",
+      "published": false
+    }
+  ]
 }
