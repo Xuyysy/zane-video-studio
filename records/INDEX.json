@@ -47,9 +47,9 @@
     },
     {
       "task_id": "VID-20261222-001",
-      "status": "in_progress",
+      "status": "waiting_approval",
       "checkpoint": "records/VID-20261222-001/checkpoint.json",
-      "next_action": "Implement all twenty in parallel, verifying source/audio/rights and every actual export before delivery. No individual director-card approval pauses under the latest user instruction. Continue the rest if one clip is blocked. No automatic publication."
+      "next_action": "User reviews 19 verified clips for manual publishing; DOM-01 requires available authentic original media, do not invent or automatically republish."
     }
   ],
   "setup": {
