@@ -1,6 +1,6 @@
 {
   "task_id": "VID-20261222-001",
-  "status": "pending",
+  "status": "in_progress",
   "source_url": "",
   "source_sha256": "5ac7359d1ed1b8b6e5437c23b3d77007e8f4dcf9c4afad70576ae65b8d35dfe3",
   "steps": [
@@ -19,11 +19,21 @@
       ],
       "validation": "ZIP CRC integrity passed; 5 files included. Library upload verified and updated in place. Notion task VID-41 created as 待处理. Two-stage handoff documented: Dot source checks first, ChatGPT final director cards second, Dot implementation third. No Dot execution or MP4 output claimed.",
       "blocker": null
+    },
+    {
+      "project": "zane-video-studio",
+      "status": "in_progress",
+      "environment": "Dot cloud",
+      "version": "VID-41",
+      "command_or_tool": "source intake and four production groups",
+      "selection_reason": "User expressly authorized full end-to-end production, adaptations within fixed core topics, no individual approvals. User confirmed all batch materials authorized; accessibility and verification gates retained.",
+      "validation": "Input ZIP read and CRC passed; 20 candidate records inspected; production groups started. Zero confirmed final exports at start.",
+      "blocker": null
     }
   ],
   "final_mp4": null,
   "review": null,
-  "next_action": "Dot first completes the 20-item source-access, on-camera/original-audio, timestamp, quality, rights and historical-overlap checks, then reports findings to ChatGPT Director. ChatGPT issues final director cards (title, H1 script, interaction, narrative, B-roll and cover); Dot renders only after receiving each card. Do not mark in_progress until real execution begins.",
+  "next_action": "Implement all twenty in parallel, verifying source/audio/rights and every actual export before delivery. No individual director-card approval pauses under the latest user instruction. Continue the rest if one clip is blocked. No automatic publication.",
   "tool_selection": "No production tools selected or executed yet.",
   "research": "Candidate package contains DOM-01–DOM-10 and MUSK-01–MUSK-10. Candidate URLs/hooks are creative leads, not proof of source access, original wording, timestamps or reuse rights. Current project rule: ChatGPT director, Dot implementation only; WeChat Channels only; user-facing delivery MP4, WeChat copy and cover; no automatic publication. Existing VID-39 M1220 and VID-40 CN1220 are already delivered and awaiting review; this batch is separate."
 }
